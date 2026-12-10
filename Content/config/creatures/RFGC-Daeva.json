@@ -55,7 +55,7 @@
 		"abilities" : {
 			"fearless" : {
 				"type" : "FEARFUL",
-				"valueType" : "INDEPENDENT_MIN",
+				"valueType" : "AT_MOST",
 				"description" : "Immune to Fear.",
 				"val" : 0
 			},
@@ -66,12 +66,12 @@
 			"selfMorale" : {
 				"type" : "MORALE",
 				"val" : 1,
-				"valueType" : "INDEPENDENT_MAX"
+				"valueType" : "AT_LEAST"
 			},
 			"selfLuck" : {
 				"type" : "LUCK",
 				"val" : 1,
-				"valueType" : "INDEPENDENT_MAX"
+				"valueType" : "AT_LEAST"
 			},
 			"spellImmunity" : {
 				"type" : "LEVEL_SPELL_IMMUNITY",
@@ -79,12 +79,12 @@
 			},
 
 			"fireShield" : {
-				"type" : "COMBAT_EVENT_TRIGGER",
+				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "fireShield",
 				"val" : 50
 			},
 			"airShield" : {
-				"type" : "COMBAT_EVENT_TRIGGER",
+				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "enchanted",
 				"addInfo" : {
 					"spell" : "airShield"
@@ -106,7 +106,7 @@
 			},
 
 			"transmute" : {
-				"type" : "COMBAT_EVENT_TRIGGER",
+				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "transmutation",
 				"addInfo" : {
 					"transmuteBy" : "health",
@@ -204,7 +204,7 @@
 				"val" : 5
 			},
 			"deathStare" : {
-				"type" : "COMBAT_EVENT_TRIGGER",
+				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "deathStare",
 				"addInfo" : {
 					"situation" : "melee"

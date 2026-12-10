@@ -2340,7 +2340,7 @@
 			{
 				"bonus" : {
 					"type" : "FEARFUL",
-					"valueType" : "INDEPENDENT_MIN",
+					"valueType" : "AT_MOST",
 					"val" : 0
 				},
 				"values" : [
@@ -2520,7 +2520,7 @@
 			{
 				"bonus" : {
 					"type" : "FEARFUL",
-					"valueType" : "INDEPENDENT_MAX",
+					"valueType" : "AT_LEAST",
 					"val" : 0
 				},
 				"values" : [
@@ -2939,7 +2939,7 @@
 			},
 			{
 				"bonus" : {
-					"type" : "COMBAT_EVENT_TRIGGER",
+					"type" : "BATTLE_EVENT_TRIGGER",
 					"subtype" : "enchanted",
 					"addInfo" : {
 						"spell" : "airShield"

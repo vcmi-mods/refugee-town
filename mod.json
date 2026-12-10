@@ -6,8 +6,11 @@
 	"contact" : "yuya.noboru@gmail.com",
 	"modType" : "Town",
 	"compatibility" : {
-		"min" : "1.7.0"
+		"min" : "1.8.0"
 	},
+	"softDepends" : [
+		"hota.changedshootingvisuals"
+	],
 
 	"changelog" : {
 		"Note" : [

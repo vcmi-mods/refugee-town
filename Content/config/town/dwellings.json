@@ -27,6 +27,7 @@
 
 			"rfgDwelling2" : {
 				"name" : "Rogue's Cavern",
+				"bannedForRandomDwelling" : true,
 				"creatures" : [
 					[
 						"rogue"

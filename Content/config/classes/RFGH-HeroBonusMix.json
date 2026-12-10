@@ -2,8 +2,13 @@
 	"rfgh-Leyla" : {
 		"specialty" : {
 			"bonuses" : {
-				"Nonevil" : {
-					"type" : "NONEVIL_ALIGNMENT_MIX"
+				"NonevilGood" : {
+					"type" : "ALIGNMENT_MIX",
+					"subtype" : "alignmentGood"
+				},
+				"NonevilNeutral" : {
+					"type" : "ALIGNMENT_MIX",
+					"subtype" : "alignmentNeutral"
 				}
 			}
 		}
@@ -11,8 +16,13 @@
 	"rfgh-Niusha" : {
 		"specialty" : {
 			"bonuses" : {
-				"Nonevil" : {
-					"type" : "NONEVIL_ALIGNMENT_MIX"
+				"NonevilGood" : {
+					"type" : "ALIGNMENT_MIX",
+					"subtype" : "alignmentGood"
+				},
+				"NonevilNeutral" : {
+					"type" : "ALIGNMENT_MIX",
+					"subtype" : "alignmentNeutral"
 				}
 			}
 		}
@@ -20,8 +30,13 @@
 	"rfgh-Kiana" : {
 		"specialty" : {
 			"bonuses" : {
-				"Nonevil" : {
-					"type" : "NONEVIL_ALIGNMENT_MIX"
+				"NonevilGood" : {
+					"type" : "ALIGNMENT_MIX",
+					"subtype" : "alignmentGood"
+				},
+				"NonevilNeutral" : {
+					"type" : "ALIGNMENT_MIX",
+					"subtype" : "alignmentNeutral"
 				}
 			}
 		}
@@ -29,8 +44,13 @@
 	"rfgh-Soraya" : {
 		"specialty" : {
 			"bonuses" : {
-				"Nonevil" : {
-					"type" : "NONEVIL_ALIGNMENT_MIX"
+				"NonevilGood" : {
+					"type" : "ALIGNMENT_MIX",
+					"subtype" : "alignmentGood"
+				},
+				"NonevilNeutral" : {
+					"type" : "ALIGNMENT_MIX",
+					"subtype" : "alignmentNeutral"
 				}
 			}
 		}
@@ -38,8 +58,13 @@
 	"rfgh-Areman" : {
 		"specialty" : {
 			"bonuses" : {
-				"Nonevil" : {
-					"type" : "NONEVIL_ALIGNMENT_MIX"
+				"NonevilGood" : {
+					"type" : "ALIGNMENT_MIX",
+					"subtype" : "alignmentGood"
+				},
+				"NonevilNeutral" : {
+					"type" : "ALIGNMENT_MIX",
+					"subtype" : "alignmentNeutral"
 				}
 			}
 		}
@@ -47,8 +72,13 @@
 	"rfgh-Shayan" : {
 		"specialty" : {
 			"bonuses" : {
-				"Nonevil" : {
-					"type" : "NONEVIL_ALIGNMENT_MIX"
+				"NonevilGood" : {
+					"type" : "ALIGNMENT_MIX",
+					"subtype" : "alignmentGood"
+				},
+				"NonevilNeutral" : {
+					"type" : "ALIGNMENT_MIX",
+					"subtype" : "alignmentNeutral"
 				}
 			}
 		}
@@ -56,8 +86,13 @@
 	"rfgh-Mahyar" : {
 		"specialty" : {
 			"bonuses" : {
-				"Nonevil" : {
-					"type" : "NONEVIL_ALIGNMENT_MIX"
+				"NonevilGood" : {
+					"type" : "ALIGNMENT_MIX",
+					"subtype" : "alignmentGood"
+				},
+				"NonevilNeutral" : {
+					"type" : "ALIGNMENT_MIX",
+					"subtype" : "alignmentNeutral"
 				}
 			}
 		}
@@ -65,8 +100,13 @@
 	"rfgh-Yemapel" : {
 		"specialty" : {
 			"bonuses" : {
-				"Nonevil" : {
-					"type" : "NONEVIL_ALIGNMENT_MIX"
+				"NonevilGood" : {
+					"type" : "ALIGNMENT_MIX",
+					"subtype" : "alignmentGood"
+				},
+				"NonevilNeutral" : {
+					"type" : "ALIGNMENT_MIX",
+					"subtype" : "alignmentNeutral"
 				}
 			}
 		}
@@ -74,8 +114,13 @@
 	"rfgh-Mithra" : {
 		"specialty" : {
 			"bonuses" : {
-				"Nonevil" : {
-					"type" : "NONEVIL_ALIGNMENT_MIX"
+				"NonevilGood" : {
+					"type" : "ALIGNMENT_MIX",
+					"subtype" : "alignmentGood"
+				},
+				"NonevilNeutral" : {
+					"type" : "ALIGNMENT_MIX",
+					"subtype" : "alignmentNeutral"
 				}
 			}
 		}
@@ -83,8 +128,13 @@
 	"rfgh-Aran" : {
 		"specialty" : {
 			"bonuses" : {
-				"Nonevil" : {
-					"type" : "NONEVIL_ALIGNMENT_MIX"
+				"NonevilGood" : {
+					"type" : "ALIGNMENT_MIX",
+					"subtype" : "alignmentGood"
+				},
+				"NonevilNeutral" : {
+					"type" : "ALIGNMENT_MIX",
+					"subtype" : "alignmentNeutral"
 				}
 			}
 		}
@@ -92,8 +142,13 @@
 	"rfgh-Sierra" : {
 		"specialty" : {
 			"bonuses" : {
-				"Nonevil" : {
-					"type" : "NONEVIL_ALIGNMENT_MIX"
+				"NonevilGood" : {
+					"type" : "ALIGNMENT_MIX",
+					"subtype" : "alignmentGood"
+				},
+				"NonevilNeutral" : {
+					"type" : "ALIGNMENT_MIX",
+					"subtype" : "alignmentNeutral"
 				}
 			}
 		}
@@ -101,8 +156,13 @@
 	"rfgh-Aria" : {
 		"specialty" : {
 			"bonuses" : {
-				"Nonevil" : {
-					"type" : "NONEVIL_ALIGNMENT_MIX"
+				"NonevilGood" : {
+					"type" : "ALIGNMENT_MIX",
+					"subtype" : "alignmentGood"
+				},
+				"NonevilNeutral" : {
+					"type" : "ALIGNMENT_MIX",
+					"subtype" : "alignmentNeutral"
 				}
 			}
 		}
@@ -110,8 +170,13 @@
 	"rfgh-Azar" : {
 		"specialty" : {
 			"bonuses" : {
-				"Nonevil" : {
-					"type" : "NONEVIL_ALIGNMENT_MIX"
+				"NonevilGood" : {
+					"type" : "ALIGNMENT_MIX",
+					"subtype" : "alignmentGood"
+				},
+				"NonevilNeutral" : {
+					"type" : "ALIGNMENT_MIX",
+					"subtype" : "alignmentNeutral"
 				}
 			}
 		}
@@ -119,8 +184,13 @@
 	"rfgh-Keyvan" : {
 		"specialty" : {
 			"bonuses" : {
-				"Nonevil" : {
-					"type" : "NONEVIL_ALIGNMENT_MIX"
+				"NonevilGood" : {
+					"type" : "ALIGNMENT_MIX",
+					"subtype" : "alignmentGood"
+				},
+				"NonevilNeutral" : {
+					"type" : "ALIGNMENT_MIX",
+					"subtype" : "alignmentNeutral"
 				}
 			}
 		}
@@ -128,8 +198,13 @@
 	"rfgh-Bhemnesh" : {
 		"specialty" : {
 			"bonuses" : {
-				"Nonevil" : {
-					"type" : "NONEVIL_ALIGNMENT_MIX"
+				"NonevilGood" : {
+					"type" : "ALIGNMENT_MIX",
+					"subtype" : "alignmentGood"
+				},
+				"NonevilNeutral" : {
+					"type" : "ALIGNMENT_MIX",
+					"subtype" : "alignmentNeutral"
 				}
 			}
 		}
@@ -137,8 +212,13 @@
 	"rfgh-Reza" : {
 		"specialty" : {
 			"bonuses" : {
-				"Nonevil" : {
-					"type" : "NONEVIL_ALIGNMENT_MIX"
+				"NonevilGood" : {
+					"type" : "ALIGNMENT_MIX",
+					"subtype" : "alignmentGood"
+				},
+				"NonevilNeutral" : {
+					"type" : "ALIGNMENT_MIX",
+					"subtype" : "alignmentNeutral"
 				}
 			}
 		}

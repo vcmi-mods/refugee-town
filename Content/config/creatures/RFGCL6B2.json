@@ -54,7 +54,7 @@
 				"type" : "TWO_HEX_ATTACK_BREATH"
 			},
 			"fireShield" : {
-				"type" : "COMBAT_EVENT_TRIGGER",
+				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "fireShield",
 				"val" : 30
 			},
@@ -67,7 +67,7 @@
 				"type" : "MIND_IMMUNITY"
 			},
 			"deathStare" : {
-				"type" : "COMBAT_EVENT_TRIGGER",
+				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "deathStare",
 				"addInfo" : {
 					"situation" : "melee"
