@@ -39,7 +39,7 @@
 				"selfMorale" : {
 					"type" : "MORALE",
 					"val" : 0,
-					"valueType" : "INDEPENDENT_MAX"
+					"valueType" : "AT_LEAST"
 				}
 			}
 		},
