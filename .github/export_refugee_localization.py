@@ -38,9 +38,16 @@ def collect_keys(exported, edition):
         data = load_json(path)
         current = {key for key in data if not key.startswith('mod.')}
         keys.update(current)
-        parts = tuple(part.lower() for part in rel.parts)
-        if parts[:2] == ('mods', edition):
-            edition_keys.update(current)
+        # VCMI 1.8 builds differ: some flatten submod texts into the
+        # parent Content/translation/english.json. Text IDs, not file paths,
+        # identify the edition in both flat and split exports.
+        for key in current:
+            qualified = '.' + key.lower() + '.'
+            if f'.refugee-town.{edition}.' in qualified:
+                edition_keys.add(key)
+            for other in EDITIONS:
+                if other != edition and f'.refugee-town.{other}.' in qualified:
+                    raise RuntimeError(f'{edition}: foreign edition string {key}')
         files.append({'path': rel.as_posix(), 'keys': len(current)})
     if not edition_keys:
         raise RuntimeError(f'No English game strings exported from {edition}')
