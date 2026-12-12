@@ -1,0 +1,261 @@
+{
+	"rfgcDaeva": {
+		"name": {
+			"plural": "Daevas",
+			"singular": "Daeva"
+		},
+		"advMapAmount": {
+			"min": 1,
+			"max": 1
+		},
+		"faction": "refugee",
+		"special": true,
+		"level": 10,
+		"attack": 44,
+		"defense": 44,
+		"damage": {
+			"min": 44,
+			"max": 77
+		},
+		"hitPoints": 777,
+		"speed": 20,
+		"growth": 1,
+		"fightValue": 33333,
+		"aiValue": 33333,
+		"cost": {
+			"gold": 33333,
+			"gems": 7,
+			"crystal": 7,
+			"mercury": 7
+		},
+		"doubleWide": false,
+		"graphics": {
+			"animationTime": {
+				"attack": 1,
+				"idle": 10,
+				"walk": 1
+			},
+			"animation": "creatures/battle/RFGCG.def",
+			"map": "creatures/map/RFGCA-CDR.def",
+			"iconSmall": "creatures/icons/RFGCG-PS.png",
+			"iconLarge": "creatures/icons/RFGCG-PB.png",
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "CALFATTK.wav",
+			"defend": "CALFDFND.wav",
+			"killed": "CALFKILL.wav",
+			"move": "CALFMOVE.wav",
+			"shoot": "CALFSHOT.wav",
+			"wince": "CALFWNCE.wav"
+		},
+		"abilities": {
+			"fearless": {
+				"type": "FEARFUL",
+				"valueType": "AT_MOST",
+				"val": 0,
+				"description": "Immune to Fear."
+			},
+			"flying": {
+				"type": "FLYING",
+				"subtype": "movementFlying"
+			},
+			"selfMorale": {
+				"type": "MORALE",
+				"val": 1,
+				"valueType": "AT_LEAST"
+			},
+			"selfLuck": {
+				"type": "LUCK",
+				"val": 1,
+				"valueType": "AT_LEAST"
+			},
+			"spellImmunity": {
+				"type": "LEVEL_SPELL_IMMUNITY",
+				"val": 5
+			},
+			"fireShield": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"val": 50,
+				"subtype": "fireShield",
+				"stacking" : "fireShield"
+			},
+			"airShield": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "enchanted",
+				"val": 3,
+				"addInfo": {
+					"spell": "core:airShield",
+					"duration": 50
+				}
+			},
+			"extraRetaliation": {
+				"type": "ADDITIONAL_RETALIATION",
+				"val": 2
+			},
+			"regeneration": {
+				"type": "HP_REGENERATION",
+				"val": 77
+			},
+			"doubleDamage": {
+				"type": "DOUBLE_DAMAGE_CHANCE",
+				"val": 10
+			},
+			"castWeak": {
+				"type": "SPELL_AFTER_ATTACK",
+				"subtype": "spell.weakness",
+				"val": 10,
+				"addInfo": [
+					2,
+					0
+				]
+			},
+			"castCurse": {
+				"type": "SPELL_AFTER_ATTACK",
+				"subtype": "spell.curse",
+				"val": 10,
+				"addInfo": [
+					2,
+					0
+				]
+			},
+			"castForget": {
+				"type": "SPELL_AFTER_ATTACK",
+				"subtype": "spell.forgetfulness",
+				"val": 40,
+				"addInfo": [
+					2,
+					0
+				]
+			},
+			"castSlow": {
+				"type": "SPELL_AFTER_ATTACK",
+				"subtype": "spell.slow",
+				"val": 10,
+				"addInfo": [
+					2,
+					0
+				]
+			},
+			"castBerserk": {
+				"type": "SPELL_AFTER_ATTACK",
+				"subtype": "spell.berserk",
+				"val": 10,
+				"addInfo": [
+					2,
+					0
+				]
+			},
+			"castBlind": {
+				"type": "SPELL_AFTER_ATTACK",
+				"subtype": "spell.blind",
+				"val": 5,
+				"addInfo": [
+					2,
+					0
+				]
+			},
+			"castHypno": {
+				"type": "SPELL_AFTER_ATTACK",
+				"subtype": "spell.hypnotize",
+				"val": 5,
+				"addInfo": [
+					2,
+					0
+				]
+			},
+			"dispellH": {
+				"type": "SPELL_AFTER_ATTACK",
+				"subtype": "spell.dispelHelpful",
+				"val": 40
+			},
+			"disease": {
+				"type": "SPELL_AFTER_ATTACK",
+				"subtype": "spell.disease",
+				"val": 10
+			},
+			"poison": {
+				"type": "SPELL_AFTER_ATTACK",
+				"subtype": "spell.poison",
+				"val": 10
+			},
+			"age": {
+				"type": "SPELL_AFTER_ATTACK",
+				"subtype": "spell.age",
+				"val": 10
+			},
+			"petrify": {
+				"type": "SPELL_AFTER_ATTACK",
+				"subtype": "spell.stoneGaze",
+				"val": 5
+			},
+			"deathStare": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "deathStare",
+				"val": 20,
+				"addInfo": {
+					"situation": "melee"
+				}
+			},
+			"castArrow": {
+				"type": "SPELL_AFTER_ATTACK",
+				"subtype": "spell.magicArrow",
+				"val": 50,
+				"addInfo": [
+					2,
+					0
+				]
+			},
+			"castLBolt": {
+				"type": "SPELL_AFTER_ATTACK",
+				"subtype": "spell.lightningBolt",
+				"val": 30,
+				"addInfo": [
+					2,
+					0
+				]
+			},
+			"castImplose": {
+				"type": "SPELL_AFTER_ATTACK",
+				"subtype": "spell.implosion",
+				"val": 10,
+				"addInfo": [
+					2,
+					0
+				]
+			},
+			"powerImplose": {
+				"type": "SPECIFIC_SPELL_POWER",
+				"val": 300,
+				"subtype": "spell.implosion"
+			},
+			"powerLBolt": {
+				"type": "SPECIFIC_SPELL_POWER",
+				"val": 150,
+				"subtype": "spell.lightningBolt"
+			},
+			"powerArrow": {
+				"type": "SPECIFIC_SPELL_POWER",
+				"val": 75,
+				"subtype": "spell.magicArrow"
+			},
+			"powerHypnotize": {
+				"type": "SPECIFIC_SPELL_POWER",
+				"val": 30,
+				"subtype": "spell.hypnotize"
+			},
+			"spellsLth": {
+				"type": "CREATURE_ENCHANT_POWER",
+				"val": 2
+			},
+			"spellcastRng": {
+				"type": "RANDOM_SPELLCASTER",
+				"val": 2
+			},
+			"casts": {
+				"type": "CASTS",
+				"val": 30
+			}
+		}
+	}
+}

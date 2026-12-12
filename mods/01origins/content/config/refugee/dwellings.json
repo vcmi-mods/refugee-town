@@ -1,0 +1,151 @@
+{
+	"core:creatureGeneratorCommon": {
+		"types": {
+			"refugeeLevel1": {
+				"name": "Mound",
+				"creatures": [
+					[
+						"rfgPeasant"
+					]
+				],
+				"templates": {
+					"default": {
+						"animation": "refugee/creatures/dwellings/AVWCATH01",
+						"mask": [
+							"VVV",
+							"VBB",
+							"BBA"
+						]
+					}
+				},
+				"bannedForRandomDwelling": true
+			},
+			"refugeeLevel2": {
+				"name": "Execution Ground",
+				"creatures": [
+					[
+						"rfgBoar"
+					]
+				],
+				"templates": {
+					"default": {
+						"animation": "refugee/creatures/dwellings/AVWCATH02",
+						"mask": [
+							"VBB",
+							"VBA"
+						]
+					}
+				}
+			},
+			"refugeeLevel3": {
+				"name": "Hunters' Guild",
+				"creatures": [
+					[
+						"rfgSharp"
+					]
+				],
+				"templates": {
+					"default": {
+						"animation": "refugee/creatures/dwellings/AVWCATH03",
+						"mask": [
+							"VVV",
+							"VBB",
+							"VBA"
+						]
+					}
+				}
+			},
+			"refugeeLevel4": {
+				"name": "Refuse Dump",
+				"creatures": [
+					[
+						"rfgSorceress"
+					]
+				],
+				"templates": {
+					"default": {
+						"animation": "refugee/creatures/dwellings/AVWCATH04",
+						"mask": [
+							"VVV",
+							"VBB",
+							"VAB"
+						]
+					}
+				}
+			},
+			"refugeeLevel5": {
+				"name": "Auditorium",
+				"creatures": [
+					[
+						"rfgGoldGolem"
+					]
+				],
+				"guards": [
+					{
+						"amount": 9,
+						"type": "rfgGoldGolem"
+					}
+				],
+				"templates": {
+					"default": {
+						"animation": "refugee/creatures/dwellings/AVWCATH05",
+						"mask": [
+							"VVV",
+							"VBB",
+							"VAB"
+						]
+					}
+				}
+			},
+			"refugeeLevel6": {
+				"name": "Order of Templars",
+				"creatures": [
+					[
+						"rfgHorseFire"
+					]
+				],
+				"guards": [
+					{
+						"amount": 6,
+						"type": "rfgHorseFire"
+					}
+				],
+				"templates": {
+					"default": {
+						"animation": "refugee/creatures/dwellings/AVWCATH06",
+						"mask": [
+							"VVV",
+							"BBB",
+							"BAB"
+						]
+					}
+				},
+				"bannedForRandomDwelling": true
+			},
+			"refugeeLevel7": {
+				"name": "Cursed Shrine",
+				"creatures": [
+					[
+						"rfgAngraMainyu"
+					]
+				],
+				"guards": [
+					{
+						"amount": 3,
+						"type": "rfgAngraMainyu"
+					}
+				],
+				"templates": {
+					"default": {
+						"animation": "refugee/creatures/dwellings/AVWCATH07",
+						"mask": [
+							"VVV",
+							"VBB",
+							"VAB"
+						]
+					}
+				}
+			}
+		}
+	}
+}

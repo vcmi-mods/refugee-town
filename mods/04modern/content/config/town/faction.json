@@ -1,0 +1,357 @@
+{
+	"refugee" : {
+		"name" : "Refuge",
+		"nativeTerrain" : [
+			"rough"
+		],
+		"alignment" : "neutral",
+		"boat" : "boatCastle",
+		"creatureBackground" : {
+			"120px" : "RFGBCKG120.png",
+			"130px" : "RFGBCKG130.png"
+		},
+
+		"town" : {
+			"mapObject" : {
+				"filters" : {
+					"castle" : [
+						"allOf",
+						[
+							"castle"
+						],
+						[
+							"noneOf",
+							[
+								"capitol"
+							]
+						]
+					],
+					"citadel" : [
+						"allOf",
+						[
+							"citadel"
+						],
+						[
+							"noneOf",
+							[
+								"castle"
+							]
+						]
+					],
+					"fort" : [
+						"allOf",
+						[
+							"fort"
+						],
+						[
+							"noneOf",
+							[
+								"citadel"
+							]
+						]
+					]
+				},
+
+				"templates" : {
+					"village" : {
+						"animation" : "adventure-map/RFGAC0.def"
+					},
+					"fort" : {
+						"animation" : "adventure-map/RFGAC1.def"
+					},
+					"citadel" : {
+						"animation" : "adventure-map/RFGAC2.def"
+					},
+					"castle" : {
+						"animation" : "adventure-map/RFGAC3.def"
+					},
+					"capitol" : {
+						"animation" : "adventure-map/RFGAC4.def"
+					}
+				}
+			},
+
+			"defaultTavern" : 5,
+			"tavern" : {
+				"knight" : 2,
+				"cleric" : 2,
+				"ranger" : 3,
+				"druid" : 3,
+				"alchemist" : 2,
+				"wizard" : 2,
+				"demoniac" : 2,
+				"heretic" : 2,
+				"deathknight" : 2,
+				"necromancer" : 2,
+				"warlock" : 2,
+				"overlord" : 2,
+				"barbarian" : 4,
+				"battlemage" : 4,
+				"beastmaster" : 4,
+				"witch" : 4,
+				"planeswalker" : 4,
+				"elementalist" : 4,
+
+				"rfghcEnchanterF" : 20,
+				"rfghcEnchanterM" : 20,
+				"rfghcWandererF" : 20,
+				"rfghcWandererM" : 20
+			},
+
+			"tavernVideo" : "TAVERN.BIK",
+			"guildBackground" : "TPMAGERFG.png",
+			"guildSpells" : {
+				"rfgsNamburbi" : 30,
+				"rfgsSiguP" : 30,
+				"rfgsEmet" : 30,
+				"rfgsMet" : 30,
+				"rfgsAmad" : 30,
+				"rfgsDaeva" : 1,
+				"airShield" : 2,
+				"antiMagic" : 10,
+				"berserk" : 5,
+				"bless" : 20,
+				"bloodlust" : 5,
+				"chainLightning" : 10,
+				"clone" : 10,
+				"counterstrike" : 5,
+				"cure" : 9,
+				"disguise" : 2,
+				"dispel" : 10,
+				"disruptingRay" : 6,
+				"earthquake" : 8,
+				"fireShield" : 5,
+				"fireWall" : 4,
+				"fireball" : 2,
+				"forceField" : 4,
+				"forgetfulness" : 8,
+				"fortune" : 5,
+				"frenzy" : 5,
+				"frostRing" : 30,
+				"haste" : 17,
+				"hypnotize" : 4,
+				"iceBolt" : 40,
+				"inferno" : 5,
+				"landMine" : 0,
+				"lightningBolt" : 4,
+				"magicArrow" : 35,
+				"meteorShower" : 10,
+				"mirth" : 5,
+				"misfortune" : 5,
+				"prayer" : 10,
+				"precision" : 14,
+				"protectAir" : 2,
+				"protectEarth" : 4,
+				"protectFire" : 3,
+				"protectWater" : 3,
+				"quicksand" : 4,
+				"removeObstacle" : 4,
+				"resurrection" : 5,
+				"scuttleBoat" : 8,
+				"shield" : 3,
+				"slayer" : 5,
+				"slow" : 5,
+				"sorrow" : 15,
+				"stoneSkin" : 5,
+				"summonBoat" : 5,
+				"teleport" : 10,
+				"townPortal" : 10,
+				"viewAir" : 3,
+				"viewEarth" : 3,
+				"visions" : 2,
+				"waterWalk" : 10,
+				"weakness" : 8,
+				"airElemental" : 4,
+				"dimensionDoor" : 15,
+				"earthElemental" : 1,
+				"fireElemental" : 1,
+				"fly" : 15,
+				"implosion" : 15,
+				"magicMirror" : 8,
+				"sacrifice" : 11,
+				"waterElemental" : 1
+			},
+
+			"townBackground" : "RFGBCKG.png",
+			"guildWindow" : "RFGMAGERF.png",
+			"buildingsIcons" : "RFGB-Thumbnails.def",
+			"hallBackground" : "TpThBRFG.png",
+
+			"hallSlots" : [
+				[
+					[
+						"villageHall",
+						"townHall",
+						"cityHall",
+						"capitol"
+					],
+					[
+						"fort",
+						"citadel",
+						"castle"
+					],
+					[
+						"tavern"
+					],
+					[
+						"blacksmith"
+					]
+				],
+				[
+					[
+						"marketplace",
+						"resourceSilo"
+					],
+					[
+						"mageGuild1",
+						"mageGuild2",
+						"mageGuild3",
+						"mageGuild4",
+						"mageGuild5"
+					],
+					[
+						"special3"
+					]
+				],
+				[
+					[
+						"special1"
+					],
+					[
+						"special2"
+					],
+					[
+						"dwellingLvl1",
+						"dwellingUpLvl1",
+						"horde1",
+						"horde1Upgr"
+					]
+				],
+				[
+					[
+						"dwellingLvl2",
+						"dwellingUpLvl2"
+					],
+					[
+						"dwellingLvl3",
+						"dwellingUpLvl3"
+					],
+					[
+						"dwellingLvl4",
+						"dwellingUpLvl4"
+					],
+					[
+						"dwellingLvl5",
+						"dwellingUpLvl5",
+						"horde2",
+						"horde2Upgr"
+					]
+				],
+				[
+					[
+						"dwellingLvl6",
+						"dwellingUpLvl6"
+					],
+					[
+						"dwellingLvl7",
+						"dwellingUpLvl7"
+					],
+					[
+						"dwellingLvl6B",
+						"dwellingUpLvl6B"
+					],
+					[
+						"dwellingLvl7B",
+						"dwellingUpLvl7B"
+					]
+				]
+			],
+
+			"creatures" : [
+				[
+					"rfgcOvercomer",
+					"rfgcSurvivor"
+				],
+				[
+					"rogue",
+					"rfgcCutthroat"
+				],
+				[
+					"rfgcVagabond",
+					"nomad"
+				],
+				[
+					"rfgcBowman",
+					"sharpshooter"
+				],
+				[
+					"goldGolem",
+					"diamondGolem"
+				],
+				[
+					"rfgcThaumaturge",
+					"enchanter",
+					"rfgcHorseFire",
+					"rfgcHorseBlack"
+				],
+				[
+					"rfgcDragolem",
+					"rfgcDragolemUp",
+					"rfgcAngraMainyu",
+					"rfgcAhriman"
+				]
+			],
+
+			"horde" : [
+				0,
+				4
+			],
+			"moatAbility" : "rfgsMoat",
+			"icons" : {
+				"fort" : {
+					"built" : {
+						"large" : "icons/RFGT-FBB.png",
+						"small" : "icons/RFGT-FSB.png"
+					},
+					"normal" : {
+						"large" : "icons/RFGT-FB.png",
+						"small" : "icons/RFGT-FS.png"
+					}
+				},
+				"village" : {
+					"built" : {
+						"large" : "icons/RFGT-HBB.png",
+						"small" : "icons/RFGT-HSB.png"
+					},
+					"normal" : {
+						"large" : "icons/RFGT-HB.png",
+						"small" : "icons/RFGT-HS.png"
+					}
+				}
+			},
+
+			"primaryResource" : "mercury",
+			"mageGuild" : 5,
+			"musicTheme" : [
+				"music/RefugeeTown"
+			],
+			"names" : [
+				"Shahriar",
+				"Marvdasht",
+				"Kashan",
+				"Kermanshah",
+				"Persepolia",
+				"Nippur",
+				"Borsippa",
+				"Eridu",
+				"Nerebtum",
+				"Gahvareh",
+				"Mashhad",
+				"Alvand",
+				"Qom",
+				"Atashkadeh",
+				"Kerman"
+			]
+		}
+	}
+}

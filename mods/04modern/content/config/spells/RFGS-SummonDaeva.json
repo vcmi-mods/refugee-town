@@ -1,0 +1,73 @@
+{
+	"rfgsDaeva" : {
+		"name" : "Summon Daeva",
+		"type" : "combat",
+		"targetType" : "NO_TARGET",
+		"school" : {
+			"air" : false,
+			"earth" : false,
+			"fire" : false,
+			"water" : false
+		},
+		"level" : 5,
+		"power" : 1,
+		"defaultGainChance" : 0,
+		"gainChance" : {
+			"castle" : 0,
+			"rampart" : 0,
+			"tower" : 0,
+			"inferno" : 0,
+			"necropolis" : 0,
+			"dungeon" : 0,
+			"stronghold" : 0,
+			"fortress" : 0,
+			"conflux" : 0,
+			"refugee" : 1
+		},
+
+		"animation" : {
+			"cast" : [
+				2
+			]
+		},
+		"sounds" : {
+			"cast" : "HYPNOTIZ"
+		},
+		"flags" : {
+			"indifferent" : true
+		},
+
+		"graphics" : {
+			"iconBook" : "spells/Daeva0.png",
+			"iconScroll" : "spells/Daeva1.png",
+			"iconScenarioBonus" : "spells/Daeva2.png",
+			"iconEffect" : "spells/Daeva3.png"
+		},
+
+		"levels" : {
+			"base" : {
+				"description" : "{Summon Daeva}\n\nSummons Daevas to fight for your army until the end of combat. The number summoned increases with Spell Power.",
+				"cost" : 100,
+				"power" : 720,
+				//				"aiValue":				0,
+				"range" : "X",
+				"targetModifier" : {
+					"smart" : true
+				},
+				"battleEffects" : {
+					"summon" : {
+						"exclusive" : true,
+						"id" : "refugee-town.04modern:rfgcDaeva",
+						"permanent" : false,
+						"type" : "core:summon",
+						"summonByHealth" : true
+					}
+				}
+			},
+			"none" : {},
+			"basic" : {},
+			"advanced" : {},
+			"expert" : {}
+		}
+	}
+}

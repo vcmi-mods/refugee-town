@@ -1,0 +1,101 @@
+{
+	"rfgSorceress": {
+		"name": {
+			"plural": "Sorceresses",
+			"singular": "Sorceress"
+		},
+		"advMapAmount": {
+			"min": 10,
+			"max": 20
+		},
+		"faction": "refugee",
+		"upgrades": [
+			"rfgEnchanter"
+		],
+		"level": 4,
+		"attack": 10,
+		"defense": 7,
+		"damage": {
+			"min": 5,
+			"max": 7
+		},
+		"hitPoints": 25,
+		"speed": 7,
+		"shots": 32,
+		"growth": 4,
+		"fightValue": 612,
+		"aiValue": 450,
+		"cost": {
+			"gold": 350
+		},
+		"doubleWide": false,
+		"graphics": {
+			"animationTime": {
+				"attack": 1,
+				"idle": 10,
+				"walk": 1
+			},
+			"animation": "refugee/creatures/battle/REFGL4L.DEF",
+			"map": "refugee/creatures/map/AVWREFG07.DEF",
+			"iconSmall": "refugee/creatures/iconsSmall/CRRF007S.png",
+			"iconLarge": "refugee/creatures/iconsBig/CRRF007.png",
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"projectile": "refugee/creatures/projectile/CPRZEAX.def",
+				"attackClimaxFrame": 4,
+				"offset": {
+					"lowerX": 62,
+					"lowerY": -93,
+					"middleX": 62,
+					"middleY": -93,
+					"upperX": 62,
+					"upperY": -93
+				},
+				"frameAngles": [
+					90,
+					72,
+					45,
+					27,
+					0,
+					-27,
+					-45,
+					-72,
+					-90,
+					0,
+					0,
+					0
+				]
+			}
+		},
+		"sound": {
+			"attack": "PIXIATTK.wav",
+			"defend": "PIXIDFND.wav",
+			"killed": "PIXIKILL.wav",
+			"move": "VAMPMOVE.wav",
+			"wince": "PIXIWNCE.wav"
+		},
+		"abilities": {
+			"canShoot": {
+				"type": "SHOOTER"
+			},
+			"flying": {
+				"type": "FLYING"
+			},
+			"castDisease": {
+				"type": "SPELL_AFTER_ATTACK",
+				"subtype": "spell.disease",
+				"val": 25
+			},
+			"casts": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"castsWeakness": {
+				"type": "ENCHANTER",
+				"subtype": "spell.weakness",
+				"val": 3,
+				"addInfo": 3
+			}
+		}
+	}
+}

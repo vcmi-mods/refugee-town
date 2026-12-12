@@ -1,0 +1,13 @@
+{
+  "rankFear": {
+    "implements": "battleEvent",
+    "script": "battleEvent/refugeeRankFear",
+    "patches": [],
+    "priority": 100,
+    "schema": {
+      "properties": {},
+      "additionalProperties": false
+    },
+    "description": "Enemy living creatures have a 10% chance to freeze in fear."
+  }
+}

@@ -1,0 +1,155 @@
+{
+	"rfgcSpellweaver" : {
+		"name" : {
+			"plural" : "Spellweavers",
+			"singular" : "Spellweaver"
+		},
+		"advMapAmount" : {
+			"min" : 5,
+			"max" : 14
+		},
+		"faction" : "refugee",
+
+		"level" : 6,
+		"attack" : 17,
+		"defense" : 12,
+		"damage" : {
+			"min" : 14,
+			"max" : 14
+		},
+		"hitPoints" : 45,
+		"speed" : 9,
+		"shots" : 32,
+		"growth" : 2,
+		"fightValue" : 1180,
+		"aiValue" : 1380,
+		"cost" : {
+			"gold" : 900
+		},
+		"doubleWide" : false,
+
+		"graphics" : {
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
+			},
+			"animation" : "creatures/RFGCB-L6A3.def",
+			"map" : "creatures/RFGCA-L6A3.def",
+			"iconSmall" : "icons/RFGC6A3-PS.png",
+			"iconLarge" : "icons/RFGC6A3-PB.png",
+			"timeBetweenFidgets" : 1,
+			"missile" : {
+				"projectile" : "creatures/projectile/CPRZEAX.def",
+				"attackClimaxFrame" : 4,
+				"offset" : {
+					"lowerX" : 62,
+					"lowerY" : -93,
+					"middleX" : 62,
+					"middleY" : -93,
+					"upperX" : 62,
+					"upperY" : -93
+				},
+				"frameAngles" : [
+					90,
+					72,
+					45,
+					27,
+					0,
+					-27,
+					-45,
+					-72,
+					-90,
+					0,
+					0,
+					0
+				]
+			}
+		},
+
+		"sound" : {
+			"attack" : "ENCHATTK.wav",
+			"defend" : "ENCHDFND.wav",
+			"killed" : "ENCHKILL.wav",
+			"move" : "ENCHMOVE.wav",
+			"shoot" : "ENCHSHOT.wav",
+			"wince" : "ENCHWNCE.wav"
+		},
+
+		"abilities" : {
+			"canShoot" : {
+				"type" : "SHOOTER"
+			},
+			"noPenalty" : {
+				"type" : "NO_WALL_PENALTY"
+			},
+			"casts" : {
+				"type" : "CASTS",
+				"val" : 5
+			},
+			"castsTeleport" : {
+				"type" : "SPELLCASTER",
+				"subtype" : "teleport",
+				"val" : 3
+			},
+
+			"castsHaste" : {
+				"type" : "ENCHANTER",
+				"subtype" : "haste",
+				"val" : 3,
+				"addInfo" : 3
+			},
+			"castsBless" : {
+				"type" : "ENCHANTER",
+				"subtype" : "bless",
+				"val" : 3,
+				"addInfo" : 3
+			},
+			"castsStoneSkin" : {
+				"type" : "ENCHANTER",
+				"subtype" : "stoneSkin",
+				"val" : 3,
+				"addInfo" : 3
+			},
+			"castsCure" : {
+				"type" : "ENCHANTER",
+				"subtype" : "cure",
+				"val" : 3,
+				"addInfo" : 3
+			},
+			"castsSlow" : {
+				"type" : "ENCHANTER",
+				"subtype" : "slow",
+				"val" : 3,
+				"addInfo" : 3
+			},
+			"castsAirShield" : {
+				"type" : "ENCHANTER",
+				"subtype" : "airShield",
+				"val" : 3,
+				"addInfo" : 3
+			},
+			"castsBloodlust" : {
+				"type" : "ENCHANTER",
+				"subtype" : "bloodlust",
+				"val" : 3,
+				"addInfo" : 3
+			},
+			"castsWeakness" : {
+				"type" : "ENCHANTER",
+				"subtype" : "weakness",
+				"val" : 3,
+				"addInfo" : 3
+			}
+
+			// Haste		17.9%
+			// Bless		17.9%
+			// Stone Skin	11.9%
+			// Cure			11.9%
+			// Bloodlust	 6.0%
+			// Slow			11.9%
+			// Weakness		 4.8%
+			// Air Shield	11.9%
+		}
+	}
+}

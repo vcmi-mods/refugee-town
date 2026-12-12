@@ -1,0 +1,106 @@
+{
+	"rfgAhriman": {
+		"name": {
+			"plural": "Ahriman",
+			"singular": "Ahriman"
+		},
+		"advMapAmount": {
+			"max": 12,
+			"min": 10
+		},
+		"faction": "refugee",
+		"level": 7,
+		"attack": 24,
+		"defense": 28,
+		"damage": {
+			"min": 25,
+			"max": 45
+		},
+		"hitPoints": 300,
+		"speed": 15,
+		"growth": 1,
+		"fightValue": 5243,
+		"aiValue": 7215,
+		"cost": {
+			"gold": 4400,
+			"sulfur": 2
+		},
+		"doubleWide": false,
+		"graphics": {
+			"animationTime": {
+				"attack": 1,
+				"idle": 10,
+				"walk": 1
+			},
+			"animation": "refugee/creatures/battle/REFGL7U.def",
+			"map": "refugee/creatures/map/AVWREFG14.DEF",
+			"iconSmall": "refugee/creatures/iconsSmall/CRRF014S.png",
+			"iconLarge": "refugee/creatures/iconsBig/CRRF014.png",
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "ADVLATTK.wav",
+			"defend": "ADVLDFND.wav",
+			"killed": "ADVLKILL.wav",
+			"move": "ADVLMOVE.wav",
+			"wince": "ADVLWNCE.wav",
+			"startMoving": "ADVLEXT1.wav",
+			"endMoving": "ADVLEXT2.wav"
+		},
+		"abilities": {
+			"teleports": {
+				"type": "FLYING",
+				"subtype": "movementTeleporting"
+			},
+			"castGottesbriefe": {
+				"type": "SPELL_AFTER_ATTACK",
+				"subtype": "spell.gottesbriefe",
+				"val": 30,
+				"addInfo": [
+					2,
+					2
+				]
+			},
+			"castCurse": {
+				"type": "SPELL_BEFORE_ATTACK",
+				"subtype": "spell.curse",
+				"val": 10,
+				"addInfo": 1
+			},
+			"immuneToMind": {
+				"type": "MIND_IMMUNITY"
+			},
+			"selfMorale": {
+				"type": "MORALE",
+				"val": 1,
+				"valueType": "AT_LEAST"
+			},
+			"selfLuck": {
+				"type": "LUCK",
+				"val": 1,
+				"valueType": "AT_LEAST"
+			},
+			"fearless": {
+				"type": "FEARFUL",
+				"valueType": "AT_MOST",
+				"val": 0,
+				"description": "Immune to Fear."
+			},
+			"fear": {
+				"type": "FEARFUL",
+				"val": 10,
+				"valueType": "AT_LEAST",
+				"propagator": "BATTLE_WIDE",
+				"propagationUpdater": "BONUS_OWNER_UPDATER",
+				"limiters": [
+					"OPPOSITE_SIDE",
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "LIVING"
+					}
+				],
+				"description": "Enemy living creatures have a 10% chance to freeze in fear."
+			}
+		}
+	}
+}

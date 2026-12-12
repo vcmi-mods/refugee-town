@@ -1,0 +1,50 @@
+{
+	"rfghBhemnesh": {
+		"class": "rfghcEnchanter",
+		"female": false,
+		"images": {
+			"specialtySmall": "heroes/specs/spec-resurrection-small.png",
+			"specialtyLarge": "heroes/specs/spec-resurrection-large.png",
+			"small": "heroes/portraits/RFGH-Bhemnesh-small.png",
+			"large": "heroes/portraits/RFGH-Bhemnesh-big.png"
+		},
+		"army": [
+			{
+				"creature": "rfgcRogue",
+				"min": 8,
+				"max": 16
+			},
+			{
+				"creature": "rfgcVagabond",
+				"min": 3,
+				"max": 6
+			}
+		],
+		"skills": [
+			{
+				"level": "basic",
+				"skill": "earthMagic"
+			},
+			{
+				"level": "basic",
+				"skill": "wisdom"
+			}
+		],
+		"spellbook": [
+			"resurrection"
+		],
+		"specialty": {
+			"spellScalingPercentage": "resurrection",
+			"spellScalingVal": 3
+		},
+		"texts": {
+			"name": "Bhemnesh",
+			"biography": "Rumors says Bhemnesh brought Nightmares to Erathia when he attempted to resurrect a fallen unicorn into the door to hell. At least, that is what Azar believes.",
+			"specialty": {
+				"name": "Resurrection",
+				"tooltip": "speciality : Resurrection",
+				"description": "{Resurrection}\r\n\r\nCasts Resurrection with increased effect, based on his level compared to the level of the target unit."
+			}
+		}
+	}
+}

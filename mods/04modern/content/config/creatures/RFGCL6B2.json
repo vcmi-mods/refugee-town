@@ -1,0 +1,243 @@
+{
+  "rfgcHorseBlack": {
+    "name": {
+      "plural": "Nightmares",
+      "singular": "Nightmare"
+    },
+    "advMapAmount": {
+      "min": 5,
+      "max": 10
+    },
+    "faction": "refugee",
+    "level": 6,
+    "attack": 18,
+    "defense": 16,
+    "damage": {
+      "min": 20,
+      "max": 24
+    },
+    "hitPoints": 110,
+    "speed": 9,
+    "growth": 2,
+    "fightValue": 1833,
+    "aiValue": 2445,
+    "cost": {
+      "gold": 1500
+    },
+    "doubleWide": true,
+    "graphics": {
+      "animationTime": {
+        "attack": 1,
+        "idle": 10,
+        "walk": 1
+      },
+      "animation": "creatures/RFGCB-L6B2.def",
+      "map": "creatures/RFGCA-L6B2.def",
+      "iconSmall": "icons/RFGC6B2-PS.png",
+      "iconLarge": "icons/RFGC6B2-PB.png",
+      "timeBetweenFidgets": 2
+    },
+    "sound": {
+      "attack": "WUNCATTK.wav",
+      "defend": "WUNCDFND.wav",
+      "killed": "WUNCKILL.wav",
+      "move": "WUNCMOVE.wav",
+      "shoot": "WUNCSHOT.wav",
+      "wince": "WUNCWNCE.wav"
+    },
+    "abilities": {
+      "fireBreath": {
+        "type": "TWO_HEX_ATTACK_BREATH"
+      },
+      "fireShield": {
+        "type": "BATTLE_EVENT_TRIGGER",
+        "subtype": "fireShield",
+        "stacking": "fireShield",
+        "val": 30
+      },
+      "immuneToFire": {
+        "type": "SPELL_SCHOOL_IMMUNITY",
+        "subtype": "fire"
+      },
+      "immuneToMind": {
+        "type": "MIND_IMMUNITY"
+      },
+      "deathStare": {
+        "type": "BATTLE_EVENT_TRIGGER",
+        "subtype": "deathStare",
+        "addInfo": {
+          "situation": "melee"
+        },
+        "val": 6
+      }
+    },
+    "stackExperience": [
+      {
+        "bonus": {
+          "subtype": "attack",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [
+          1,
+          2,
+          3,
+          4,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "bonus": {
+          "subtype": "defence",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [
+          1,
+          2,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "bonus": {
+          "subtype": "creatureDamageMax",
+          "type": "CREATURE_DAMAGE"
+        },
+        "values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          8,
+          9
+        ]
+      },
+      {
+        "bonus": {
+          "subtype": "creatureDamageMin",
+          "type": "CREATURE_DAMAGE"
+        },
+        "values": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "bonus": {
+          "valueType": "PERCENT_TO_BASE",
+          "type": "STACK_HEALTH"
+        },
+        "values": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35,
+          40,
+          45,
+          50
+        ]
+      },
+      {
+        "bonus": {
+          "type": "STACKS_SPEED"
+        },
+        "values": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2
+        ]
+      },
+      {
+        "bonus": {
+          "type": "ADDITIONAL_RETALIATION"
+        },
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2
+        ]
+      },
+      {
+        "bonus": {
+          "type": "BATTLE_EVENT_TRIGGER",
+          "subtype": "refugee-town:rankFear",
+          "val": 10,
+          "description": "Enemy living creatures have a 10% chance to freeze in fear."
+        },
+        "values": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ]
+      },
+      {
+        "bonus": {
+          "type": "SPELL_BEFORE_ATTACK",
+          "subtype": "curse",
+          "addInfo": [
+            3,
+            2
+          ]
+        },
+        "values": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35,
+          40,
+          45,
+          50
+        ]
+      }
+    ]
+  }
+}

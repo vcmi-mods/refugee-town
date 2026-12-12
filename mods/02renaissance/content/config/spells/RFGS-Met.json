@@ -1,0 +1,88 @@
+{
+	"rfgsMet": {
+		"name": "Met",
+		"type": "combat",
+		"targetType": "CREATURE",
+		"targetCondition": {
+			"anyOf": {
+				"refugee-town.02renaissance:creature.rfgcGoldGolem": "absolute",
+				"refugee-town.02renaissance:creature.rfgcDiamondGolem": "absolute",
+				"core:creature.ironGolem": "absolute",
+				"core:creature.stoneGolem": "absolute",
+				"core:creature.goldGolem": "absolute",
+				"core:creature.diamondGolem": "absolute"
+			},
+			"noneOf": {
+				"bonus.SIEGE_WEAPON": "absolute",
+				"bonus.GARGOYLE": "absolute"
+			}
+		},
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": true,
+			"water": false
+		},
+		"level": 2,
+		"power": 3,
+		"defaultGainChance": 0,
+		"gainChance": {
+			"castle": 1,
+			"rampart": 1,
+			"tower": 10,
+			"inferno": 1,
+			"necropolis": 1,
+			"dungeon": 1,
+			"stronghold": 1,
+			"fortress": 1,
+			"conflux": 5,
+			"refugee": 25
+		},
+		"animation": {
+			"affect": [
+				"spells/MET.def"
+			]
+		},
+		"sounds": {
+			"cast": "spells/MET.WAV"
+		},
+		"flags": {
+			"negative": true,
+			"indifferent": true
+		},
+		"graphics": {
+			"iconBook": "spells/Met0.png",
+			"iconScroll": "spells/Met1.png",
+			"iconScenarioBonus": "spells/Met2.png",
+			"iconEffect": "spells/Met3.png"
+		},
+		"levels": {
+			"base": {
+				"description": "Inflicts terrible damage to the targeted golem.",
+				"cost": 14,
+				"range": "0",
+				"targetModifier": {
+					"smart": true
+				},
+				"battleEffects": {
+					"destruction": {
+						"type": "core:damage",
+						"killByCount": true
+					}
+				}
+			},
+			"none": {
+				"power": 1
+			},
+			"basic": {
+				"power": 1
+			},
+			"advanced": {
+				"power": 2
+			},
+			"expert": {
+				"power": 3
+			}
+		}
+	}
+}

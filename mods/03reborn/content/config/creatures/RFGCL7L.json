@@ -1,0 +1,252 @@
+{
+  "rfgcAngraMainyu": {
+    "name": {
+      "plural": "Angra Mainyu",
+      "singular": "Angra Mainyu"
+    },
+    "advMapAmount": {
+      "min": 4,
+      "max": 10
+    },
+    "faction": "refugee",
+    "upgrades": [
+      "rfgcAhriman"
+    ],
+    "level": 7,
+    "attack": 17,
+    "defense": 23,
+    "damage": {
+      "min": 30,
+      "max": 40
+    },
+    "hitPoints": 180,
+    "speed": 11,
+    "growth": 1,
+    "fightValue": 3659,
+    "aiValue": 4015,
+    "cost": {
+      "gold": 2222,
+      "sulfur": 1
+    },
+    "doubleWide": false,
+    "graphics": {
+      "animationTime": {
+        "attack": 1,
+        "idle": 10,
+        "walk": 1
+      },
+      "animation": "creatures/battle/RFGCL7L.def",
+      "map": "creatures/map/RFGCA-L7L.def",
+      "iconSmall": "creatures/icons/RFGC7L-PS.png",
+      "iconLarge": "creatures/icons/RFGC7L-PB.png",
+      "timeBetweenFidgets": 1
+    },
+    "sound": {
+      "attack": "ANGLATTK.wav",
+      "defend": "creatures/AHRIMANDFND.wav",
+      "killed": "creatures/AHRIMANKILL.wav",
+      "move": "ANGLMOVE.wav",
+      "wince": "creatures/AHRIMANWNCE.wav"
+    },
+    "abilities": {
+      "flying": {
+        "type": "FLYING",
+        "subtype": "movementFlying"
+      },
+      "nonliving": {
+        "type": "NON_LIVING"
+      },
+      "basicSlayer": {
+        "type": "KING",
+        "val": 2
+      },
+      "strikeFirst": {
+        "type": "FIRST_STRIKE"
+      },
+      "magicResistance": {
+        "type": "MAGIC_RESISTANCE",
+        "val": 25
+      },
+      "castGottesbriefe": {
+        "type": "SPELL_AFTER_ATTACK",
+        "subtype": "spell.rfgsSigu",
+        "val": 33,
+        "addInfo": [
+          2,
+          2
+        ]
+      },
+      "castHolyBreaker": {
+        "type": "SPELL_AFTER_ATTACK",
+        "subtype": "spell.rfgsHolybreaker",
+        "val": 100,
+        "addInfo": [
+          2,
+          2
+        ]
+      }
+    },
+    "stackExperience": [
+      {
+        "bonus": {
+          "subtype": "attack",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "bonus": {
+          "subtype": "defence",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "bonus": {
+          "subtype": "creatureDamageBoth",
+          "type": "CREATURE_DAMAGE"
+        },
+        "values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "bonus": {
+          "valueType": "PERCENT_TO_BASE",
+          "type": "STACK_HEALTH"
+        },
+        "values": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35,
+          40,
+          45,
+          50
+        ]
+      },
+      {
+        "bonus": {
+          "type": "STACKS_SPEED"
+        },
+        "values": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          2,
+          2,
+          3,
+          3,
+          4
+        ]
+      },
+      {
+        "bonus": {
+          "type": "MAGIC_RESISTANCE"
+        },
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          20,
+          30,
+          40,
+          50
+        ]
+      },
+      {
+        "bonus": {
+          "type": "RETURN_AFTER_STRIKE"
+        },
+        "values": [
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "bonus": {
+          "type": "DOUBLE_DAMAGE_CHANCE"
+        },
+        "values": [
+          0,
+          0,
+          2,
+          5,
+          7,
+          10,
+          12,
+          15,
+          17,
+          20
+        ]
+      },
+      {
+        "bonus": {
+          "type": "BATTLE_EVENT_TRIGGER",
+          "subtype": "refugee-town:rankFear",
+          "val": 10,
+          "description": "Enemy living creatures have a 10% chance to freeze in fear."
+        },
+        "values": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,261 @@
+{
+  "rfgcAhriman": {
+    "name": {
+      "plural": "Ahrimans",
+      "singular": "Ahriman"
+    },
+    "advMapAmount": {
+      "min": 3,
+      "max": 8
+    },
+    "faction": "refugee",
+    "level": 7,
+    "attack": 28,
+    "defense": 28,
+    "damage": {
+      "min": 40,
+      "max": 40
+    },
+    "hitPoints": 260,
+    "speed": 17,
+    "growth": 1,
+    "fightValue": 5243,
+    "aiValue": 8350,
+    "cost": {
+      "gold": 4600,
+      "mercury": 2
+    },
+    "doubleWide": false,
+    "graphics": {
+      "animationTime": {
+        "attack": 1,
+        "idle": 10,
+        "walk": 1
+      },
+      "animation": "creatures/RFGCB-L7B2.def",
+      "map": "creatures/RFGCA-L7B2.def",
+      "iconSmall": "icons/RFGC7B2-PS.png",
+      "iconLarge": "icons/RFGC7B2-PB.png",
+      "timeBetweenFidgets": 1
+    },
+    "sound": {
+      "attack": "creatures/AHRIATTK.wav",
+      "defend": "creatures/AHRIDFND.wav",
+      "killed": "creatures/AHRIKILL.wav",
+      "move": "creatures/AHRIMOVE.wav",
+      "wince": "creatures/AHRIWNCE.wav"
+    },
+    "abilities": {
+      "flying": {
+        "type": "FLYING",
+        "subtype": "movementFlying"
+      },
+      "nonliving": {
+        "type": "NON_LIVING"
+      },
+      "basicSlayer": {
+        "type": "KING",
+        "val": 2
+      },
+      "strikeFirst": {
+        "type": "FIRST_STRIKE"
+      },
+      "castSigu": {
+        "type": "SPELL_AFTER_ATTACK",
+        "subtype": "rfgsSigu",
+        "val": 33,
+        "addInfo": [
+          2,
+          2
+        ]
+      },
+      "castHolyBreaker": {
+        "type": "SPELL_AFTER_ATTACK",
+        "subtype": "rfgsHolybreaker",
+        "val": 100,
+        "addInfo": [
+          3,
+          2
+        ]
+      }
+    },
+    "stackExperience": [
+      {
+        "bonus": {
+          "subtype": "attack",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "bonus": {
+          "subtype": "defence",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "bonus": {
+          "subtype": "creatureDamageBoth",
+          "type": "CREATURE_DAMAGE"
+        },
+        "values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "bonus": {
+          "valueType": "PERCENT_TO_BASE",
+          "type": "STACK_HEALTH"
+        },
+        "values": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35,
+          40,
+          45,
+          50
+        ]
+      },
+      {
+        "bonus": {
+          "type": "STACKS_SPEED"
+        },
+        "values": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          2,
+          2,
+          3,
+          3,
+          4
+        ]
+      },
+      {
+        "bonus": {
+          "type": "MAGIC_RESISTANCE"
+        },
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          20,
+          30,
+          40,
+          50
+        ]
+      },
+      {
+        "bonus": {
+          "type": "RETURN_AFTER_STRIKE"
+        },
+        "values": [
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "bonus": {
+          "type": "DOUBLE_DAMAGE_CHANCE"
+        },
+        "values": [
+          0,
+          0,
+          2,
+          5,
+          7,
+          10,
+          12,
+          15,
+          17,
+          20
+        ]
+      },
+      {
+        "bonus": {
+          "type": "HP_REGENERATION"
+        },
+        "values": [
+          0,
+          0,
+          20,
+          40,
+          55,
+          70,
+          85,
+          100,
+          115,
+          130
+        ]
+      },
+      {
+        "bonus": {
+          "type": "FEARFUL",
+          "valueType": "AT_MOST",
+          "val": 0
+        },
+        "values": [
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,102 @@
+{
+	"rfgsMet" : {
+		"name" : "Met",
+		"type" : "combat",
+		"targetType" : "CREATURE",
+		"targetCondition" : {
+			"allOf" : {
+				"core:bonus.NON_LIVING" : "absolute"
+			},
+			"anyOf" : {
+				"refugee-town.04modern:creature.rfgcFleshGolem" : "absolute",
+				"core:creature.ironGolem" : "absolute",
+				"core:creature.stoneGolem" : "absolute",
+				"core:creature.goldGolem" : "absolute",
+				"core:creature.diamondGolem" : "absolute"
+			},
+			"noneOf" : {
+				"core:bonus.SIEGE_WEAPON" : "absolute",
+				"core:bonus.UNDEAD" : "absolute",
+				"core:bonus.GARGOYLE" : "absolute"
+			}
+		},
+
+		"school" : {
+			"air" : false,
+			"earth" : false,
+			"fire" : true,
+			"water" : false
+		},
+
+		"level" : 2,
+		"power" : 3,
+		"defaultGainChance" : 1,
+		"gainChance" : {
+			"castle" : 1,
+			"rampart" : 1,
+			"tower" : 10,
+			"inferno" : 1,
+			"necropolis" : 1,
+			"dungeon" : 1,
+			"stronghold" : 1,
+			"fortress" : 1,
+			"conflux" : 5,
+			"refugee" : 25
+		},
+
+		"animation" : {
+			"affect" : [
+				"spells/MET.def"
+			]
+		},
+		"sounds" : {
+			"cast" : "spells/MET.WAV"
+		},
+		"flags" : {
+			"negative" : true
+		},
+
+		"graphics" : {
+			"iconBook" : "spells/Met0.png",
+			"iconScroll" : "spells/Met1.png",
+			"iconScenarioBonus" : "spells/Met2.png",
+			"iconEffect" : "spells/Met3.png"
+		},
+
+		"levels" : {
+			"base" : {
+				"description" : "{Met}\n\nDestroys up to (3 x Spell Power + 1) creatures in the selected golem stack. Affected creatures: Flesh Golems, Stone Golems, Iron Golems, Gold Golems and Diamond Golems.",
+				"cost" : 20,
+				//				"aiValue":				14,
+				"range" : "0",
+				"targetModifier" : {
+					"smart" : true
+				},
+
+				"battleEffects" : {
+					"destruction" : {
+						"type" : "core:damage",
+						"killByCount" : true
+					}
+				}
+			},
+
+			"none" : {
+				"description" : "{Met}\n\nDestroys up to (3 x Spell Power + 1) creatures in the selected golem stack. Affected creatures: Flesh Golems, Stone Golems, Iron Golems, Gold Golems and Diamond Golems.",
+				"power" : 1
+			},
+			"basic" : {
+				"description" : "{Basic Met}\n\nDestroys up to (3 x Spell Power + 1) creatures in the selected golem stack. Affected creatures: Flesh Golems, Stone Golems, Iron Golems, Gold Golems and Diamond Golems.",
+				"power" : 1
+			},
+			"advanced" : {
+				"description" : "{Advanced Met}\n\nDestroys up to (3 x Spell Power + 2) creatures in the selected golem stack. Affected creatures: Flesh Golems, Stone Golems, Iron Golems, Gold Golems and Diamond Golems.",
+				"power" : 2
+			},
+			"expert" : {
+				"description" : "{Expert Met}\n\nDestroys up to (3 x Spell Power + 3) creatures in the selected golem stack. Affected creatures: Flesh Golems, Stone Golems, Iron Golems, Gold Golems and Diamond Golems.",
+				"power" : 3
+			}
+		}
+	}
+}

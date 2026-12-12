@@ -1,0 +1,59 @@
+{
+	"rfgDiamondGolem": {
+		"name": {
+			"plural": "Diamond Golems",
+			"singular": "Diamond Golem"
+		},
+		"advMapAmount": {
+			"min": 8,
+			"max": 12
+		},
+		"faction": "refugee",
+		"level": 5,
+		"attack": 13,
+		"defense": 15,
+		"damage": {
+			"min": 10,
+			"max": 14
+		},
+		"hitPoints": 60,
+		"speed": 5,
+		"growth": 3,
+		"horde": 2,
+		"fightValue": 775,
+		"aiValue": 810,
+		"cost": {
+			"gold": 575
+		},
+		"doubleWide": false,
+		"graphics": {
+			"animationTime": {
+				"attack": 1,
+				"idle": 10,
+				"walk": 1
+			},
+			"animation": "refugee/creatures/battle/REFGL5U.def",
+			"map": "refugee/creatures/map/AVWREFG10.def",
+			"iconSmall": "refugee/creatures/iconsSmall/CRRF010S.png",
+			"iconLarge": "refugee/creatures/iconsBig/CRRF010.png",
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "DGLMATTK.wav",
+			"defend": "DGLMDFND.wav",
+			"killed": "DGLMKILL.wav",
+			"move": "DGLMMOVE.wav",
+			"wince": "DGLMWNCE.wav"
+		},
+		"abilities": {
+			"magicResistance": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "spellSchool.any",
+				"val": 95
+			},
+			"nonliving": {
+				"type": "NON_LIVING"
+			}
+		}
+	}
+}

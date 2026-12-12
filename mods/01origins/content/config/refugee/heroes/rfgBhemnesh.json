@@ -1,0 +1,50 @@
+{
+	"rfgBhemnesh": {
+		"class": "rfgEnchanter",
+		"female": false,
+		"images": {
+			"specialtySmall": "refugee/heroes/specs/spec-resurrection-small.png",
+			"specialtyLarge": "refugee/heroes/specs/spec-resurrection-large.png",
+			"small": "refugee/heroes/portraits/rfgm5-small.png",
+			"large": "refugee/heroes/portraits/rfgm5-large.png"
+		},
+		"army": [
+			{
+				"creature": "rfgRogue",
+				"min": 5,
+				"max": 9
+			},
+			{
+				"creature": "rfgBoar",
+				"min": 3,
+				"max": 9
+			}
+		],
+		"skills": [
+			{
+				"level": "basic",
+				"skill": "earthMagic"
+			},
+			{
+				"level": "basic",
+				"skill": "wisdom"
+			}
+		],
+		"spellbook": [
+			"resurrection"
+		],
+		"specialty": {
+			"spellScalingPercentage": "resurrection",
+			"spellScalingVal": 3
+		},
+		"texts": {
+			"name": "Bhemnesh",
+			"biography": "Bhemnesh, under construction...",
+			"specialty": {
+				"name": "Resurrection",
+				"tooltip": "speciality : Resurrection",
+				"description": "{Resurrection}\r\n\r\nCasts Resurrection with increased effect, based on his level compared to the level of the target unit."
+			}
+		}
+	}
+}

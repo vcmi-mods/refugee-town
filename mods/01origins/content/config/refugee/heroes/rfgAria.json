@@ -1,0 +1,38 @@
+{
+	"rfgAria" :{
+		"class" :				"rfgEnchanter",
+		"female" :				true,
+		"images" :{
+			"specialtySmall" :	"refugee/heroes/specs/spec-gold-small.png",
+			"specialtyLarge" :	"refugee/heroes/specs/spec-gold-large.png",
+			"small" : 			"refugee/heroes/portraits/rfgf8-small.png",
+			"large" : 			"refugee/heroes/portraits/rfgf8-large.png"},
+
+		"army" :[
+				{ "creature" :	"rfgRogue",	"min" :	5,	"max" :	9 },
+				{ "creature" :	"rfgBoar",	"min" :	3,	"max" :	9 },
+				{ "creature" :	"rfgSharp",	"min" :	1,	"max" :	3 }],
+
+		"skills" :[
+				{ "level" :		"basic",	"skill" :	"airMagic" },
+				{ "level" :		"basic",	"skill" :	"wisdom" }],
+
+		"spellbook" :[ "hypnotize" ],
+		"specialty" :{
+			"bonuses" :{
+				"gold" :{
+					"subtype" :	"resource.gold",
+					"type" :	"GENERATE_RESOURCE",
+					"val" :		350
+		}}},
+
+		"texts":{
+			"name" :			"Aria",
+			"biography" :		"Aria, under construction...",
+			"specialty" :{
+				"name" :		"+350 Gold",
+				"tooltip" :		"Increases kingdom's income by 350 gold per day",
+				"description" :	"{Gold}\r\n\r\nIncreases kingdom's income by 350 gold per day."
+			}}
+	}
+}

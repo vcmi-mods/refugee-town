@@ -1,0 +1,213 @@
+{
+  "core:sharpshooter": {
+    "name": {
+      "plural": "Sharpshooters",
+      "singular": "Sharpshooter"
+    },
+    "advMapAmount": {
+      "min": 10,
+      "max": 16
+    },
+    "faction": "refugee",
+    "level": 4,
+    "attack": 12,
+    "defense": 10,
+    "damage": {
+      "min": 8,
+      "max": 10
+    },
+    "hitPoints": 15,
+    "speed": 9,
+    "shots": 32,
+    "growth": 4,
+    "fightValue": 415,
+    "aiValue": 585,
+    "cost": {
+      "gold": 400
+    },
+    "doubleWide": false,
+    "graphics": {
+      "animationTime": {
+        "attack": 1,
+        "idle": 10,
+        "walk": 1
+      },
+      "animation": "creatures/RFGCB-L4U.def",
+      "map": "creatures/RFGCA-L4U.def",
+      "iconSmall": "icons/RFGC4U-PS.png",
+      "iconLarge": "icons/RFGC4U-PB.png",
+      "timeBetweenFidgets": 1,
+      "missile": {
+        "projectile": "creatures/projectile/PPLIZAX.def",
+        "attackClimaxFrame": 4,
+        "offset": {
+          "lowerX": 62,
+          "lowerY": -93,
+          "middleX": 62,
+          "middleY": -93,
+          "upperX": 62,
+          "upperY": -93
+        },
+        "frameAngles": [
+          90,
+          72,
+          45,
+          27,
+          0,
+          -27,
+          -45,
+          -72,
+          -90,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "sound": {
+      "attack": "HCRSATTK.wav",
+      "defend": "HCRSDFND.wav",
+      "killed": "HCRSKILL.wav",
+      "move": "HCRSMOVE.wav",
+      "shoot": "HCRSSHOT.wav",
+      "wince": "HCRSWNCE.wav"
+    },
+    "abilities": {
+      "canShoot": {
+        "type": "SHOOTER"
+      },
+      "noDistancePenalty": {
+        "type": "NO_DISTANCE_PENALTY"
+      },
+      "noWallPenalty": {
+        "type": "NO_WALL_PENALTY"
+      }
+    },
+    "stackExperience": [
+      {
+        "bonus": {
+          "subtype": "attack",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [
+          1,
+          2,
+          2,
+          3,
+          4,
+          5,
+          6,
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "bonus": {
+          "subtype": "defence",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [
+          1,
+          2,
+          2,
+          3,
+          4,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "bonus": {
+          "subtype": "creatureDamageMax",
+          "type": "CREATURE_DAMAGE"
+        },
+        "values": [
+          0,
+          1,
+          1,
+          2,
+          2,
+          3,
+          3,
+          4,
+          4,
+          5
+        ]
+      },
+      {
+        "bonus": {
+          "subtype": "creatureDamageMin",
+          "type": "CREATURE_DAMAGE"
+        },
+        "values": [
+          0,
+          1,
+          1,
+          2,
+          2,
+          3,
+          3,
+          4,
+          4,
+          4
+        ]
+      },
+      {
+        "bonus": {
+          "valueType": "PERCENT_TO_BASE",
+          "type": "STACK_HEALTH"
+        },
+        "values": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35,
+          40,
+          45,
+          50
+        ]
+      },
+      {
+        "bonus": {
+          "type": "STACKS_SPEED"
+        },
+        "values": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2
+        ]
+      },
+      {
+        "bonus": {
+          "type": "FREE_SHOOTING"
+        },
+        "values": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    ]
+  }
+}
