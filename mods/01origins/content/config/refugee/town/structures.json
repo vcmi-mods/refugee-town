@@ -1,0 +1,55 @@
+{
+	"refugee" :{
+		"town" :{
+			"structures":{
+				"mageGuild1":     { "animation" : "refugee/town-screen/buildings/MAGEGUILD/RFGTS-MAGEGUILD1.def",	"x":0,"y":0,"z":1,	"border" : "refugee/town-screen/buildings-border/RFGBB-MAGEGUILD1.png", "area" : "refugee/town-screen/buildings-area/RFGBA-MAGEGUILD1.png" },
+				"mageGuild2":     { "animation" : "refugee/town-screen/buildings/MAGEGUILD/RFGTS-MAGEGUILD2.def",	"x":0,"y":0,"z":1,	"border" : "refugee/town-screen/buildings-border/RFGBB-MAGEGUILD2.png", "area" : "refugee/town-screen/buildings-area/RFGBA-MAGEGUILD2.png" },
+				"mageGuild3":     { "animation" : "refugee/town-screen/buildings/MAGEGUILD/RFGTS-MAGEGUILD3.def",	"x":0,"y":0,"z":1,	"border" : "refugee/town-screen/buildings-border/RFGBB-MAGEGUILD3.png", "area" : "refugee/town-screen/buildings-area/RFGBA-MAGEGUILD3.png" },
+				"mageGuild4":     { "animation" : "refugee/town-screen/buildings/MAGEGUILD/RFGTS-MAGEGUILD4.def",	"x":0,"y":0,"z":1,	"border" : "refugee/town-screen/buildings-border/RFGBB-MAGEGUILD4.png", "area" : "refugee/town-screen/buildings-area/RFGBA-MAGEGUILD4.png" },
+				"mageGuild5":     { "animation" : "refugee/town-screen/buildings/MAGEGUILD/RFGTS-MAGEGUILD5.def",	"x":0,"y":0,"z":1,	"border" : "refugee/town-screen/buildings-border/RFGBB-MAGEGUILD5.png", "area" : "refugee/town-screen/buildings-area/RFGBA-MAGEGUILD5.png" },
+
+				"tavern":         { "animation" : "refugee/town-screen/buildings/COMMON/RFGTS-TAVERN.def",	"x":0,"y":0, "border" : "refugee/town-screen/buildings-border/RFGBB-TAVERN.png", "area" : "refugee/town-screen/buildings-area/RFGBA-TAVERN.png" },
+
+				"fort":           { "animation" : "refugee/town-screen/buildings/CASTLE/RFGTS-CASTLE1.def",	"x":0,"y":0, "border" : "refugee/town-screen/buildings-border/RFGBB-CASTLE1.png", "area" : "refugee/town-screen/buildings-area/RFGBA-CASTLE1.png" },
+				"citadel":        { "animation" : "refugee/town-screen/buildings/CASTLE/RFGTS-CASTLE2.def",	"x":0,"y":0, "border" : "refugee/town-screen/buildings-border/RFGBB-CASTLE2.png", "area" : "refugee/town-screen/buildings-area/RFGBA-CASTLE2.png" },
+				"castle":         { "animation" : "refugee/town-screen/buildings/CASTLE/RFGTS-CASTLE3.def",	"x":0,"y":0, "border" : "refugee/town-screen/buildings-border/RFGBB-CASTLE3.png", "area" : "refugee/town-screen/buildings-area/RFGBA-CASTLE3.png" },
+
+				"villageHall":    { "animation" : "refugee/town-screen/buildings/HALL/RFGTS-HALL1.def",	"x":0,"y":0, "border" : "refugee/town-screen/buildings-border/RFGBB-HALL1.png", "area" : "refugee/town-screen/buildings-area/RFGBA-HALL1.png" },
+				"townHall":       { "animation" : "refugee/town-screen/buildings/HALL/RFGTS-HALL2.def",	"x":0,"y":0, "border" : "refugee/town-screen/buildings-border/RFGBB-HALL2.png", "area" : "refugee/town-screen/buildings-area/RFGBA-HALL2.png" },
+				"cityHall":       { "animation" : "refugee/town-screen/buildings/HALL/RFGTS-HALL3.def",	"x":0,"y":0, "border" : "refugee/town-screen/buildings-border/RFGBB-HALL3.png", "area" : "refugee/town-screen/buildings-area/RFGBA-HALL3.png" },
+				"capitol":        { "animation" : "refugee/town-screen/buildings/HALL/RFGTS-HALL4.def",	"x":0,"y":0, "border" : "refugee/town-screen/buildings-border/RFGBB-HALL4.png", "area" : "refugee/town-screen/buildings-area/RFGBA-HALL4.png" },
+
+				"marketplace":    { "animation" : "refugee/town-screen/buildings/COMMON/RFGTS-MARKET.def",	"x":0,"y":0, "border" : "refugee/town-screen/buildings-border/RFGBB-MARKET.png", "area" : "refugee/town-screen/buildings-area/RFGBA-MARKET.png" },
+				"resourceSilo":   { "animation" : "refugee/town-screen/buildings/COMMON/RFGTS-MARKETSILO.def",	"x":0,"y":0, "border" : "refugee/town-screen/buildings-border/RFGBB-MARKETSILO.png", "area" : "refugee/town-screen/buildings-area/RFGBA-MARKETSILO.png" },
+				"blacksmith":     { "animation" : "refugee/town-screen/buildings/COMMON/RFGTS-BLACKSMITH.def",	"x":0,"y":0, "border" : "refugee/town-screen/buildings-border/RFGBB-BLACKSMITH.png", "area" : "refugee/town-screen/buildings-area/RFGBA-BLACKSMITH.png" },
+
+				"special3":       { "animation" : "refugee/town-screen/buildings/OTHER/RFGTS-DUMMY.def",	"x":0,"y":0, "border" : "refugee/town-screen/buildings-border/REFG-TS-NULL.png", "area" : "refugee/town-screen/buildings-area/REFG-TS-NULL.png" },
+
+				"horde1":         { "animation" : "refugee/town-screen/buildings/DWELLINGS/RFGTS-LVL2H.def", "x":0,"y":0,"z":1,	"border" : "refugee/town-screen/buildings-border/RFGBB-LVL2H.png", "area" : "refugee/town-screen/buildings-area/RFGBA-LVL2H", "hidden" : true, "builds" : "horde1" },
+				"horde1Upgr":     { "animation" : "refugee/town-screen/buildings/DWELLINGS/RFGTS-LVL2UH.def", "x":0,"y":0,"z":1,	"border" : "refugee/town-screen/buildings-border/RFGBB-LVL2UH.png", "area" : "refugee/town-screen/buildings-area/RFGBA-LVL2UH.png", "hidden" : true, "builds" : "horde1" },
+				"horde2":         { "animation" : "refugee/town-screen/buildings/DWELLINGS/RFGTS-LVL5UH.def", "x":0,"y":0,"z":1,	"border" : "refugee/town-screen/buildings-border/RFGBB-LVL5UH.png", "area" : "refugee/town-screen/buildings-area/RFGBA-LVL5UH.png", "hidden" : true, "builds" : "horde2" },
+				"horde2Upgr":     { "animation" : "refugee/town-screen/buildings/DWELLINGS/RFGTS-LVL5UH.def", "x":0,"y":0,"z":1,	"border" : "refugee/town-screen/buildings-border/RFGBB-LVL5UH.png", "area" : "refugee/town-screen/buildings-area/RFGBA-LVL5UH.png", "hidden" : true, "builds" : "horde2" },
+
+				"special1":       { "animation" : "refugee/town-screen/buildings/OTHER/RFGTS-SPECIAL1.def",	"x":0,"y":0, "border" : "refugee/town-screen/buildings-border/RFGBB-SPECIAL1.png", "area" : "refugee/town-screen/buildings-area/RFGBA-SPECIAL1.png" },
+				"special2":       { "animation" : "refugee/town-screen/buildings/OTHER/RFGTS-DUMMY.def",	"x":0,"y":0, "border" : "refugee/town-screen/buildings-border/REFG-TS-NULL.png", "area" : "refugee/town-screen/buildings-area/REFG-TS-NULL.png" },
+				"grail":          { "animation" : "refugee/town-screen/buildings/OTHER/RFGTS-GRAIL.def",	"x":0,"y":0, "border" : "refugee/town-screen/buildings-border/RFGBB-GRAIL.png", "area" : "refugee/town-screen/buildings-area/RFGBA-GRAIL.png" },
+
+				"dwellingLvl1":   { "animation" : "refugee/town-screen/buildings/DWELLINGS/RFGTS-LVL1.def",	"x":0,"y":0, "border" : "refugee/town-screen/buildings-border/RFGBB-LVL1.png", "area" : "refugee/town-screen/buildings-area/RFGBA-LVL1.png" },
+				"dwellingLvl2":   { "animation" : "refugee/town-screen/buildings/DWELLINGS/RFGTS-LVL2.def",	"x":0,"y":0, "border" : "refugee/town-screen/buildings-border/RFGBB-LVL2.png", "area" : "refugee/town-screen/buildings-area/RFGBA-LVL2.png" },
+				"dwellingLvl3":   { "animation" : "refugee/town-screen/buildings/DWELLINGS/RFGTS-LVL3.def",	"x":0,"y":0,"z":1,	"border" : "refugee/town-screen/buildings-border/RFGBB-LVL3.png", "area" : "refugee/town-screen/buildings-area/RFGBA-LVL3.png" },
+				"dwellingLvl4":   { "animation" : "refugee/town-screen/buildings/DWELLINGS/RFGTS-LVL4.def",	"x":0,"y":0, "border" : "refugee/town-screen/buildings-border/RFGBB-LVL4.png", "area" : "refugee/town-screen/buildings-area/RFGBA-LVL4.png" },
+				"dwellingLvl5":   { "animation" : "refugee/town-screen/buildings/DWELLINGS/RFGTS-LVL5.def",	"x":0,"y":0,"z":1,	"border" : "refugee/town-screen/buildings-border/RFGBB-LVL5.png", "area" : "refugee/town-screen/buildings-area/RFGBA-LVL5.png" },
+				"dwellingLvl6":   { "animation" : "refugee/town-screen/buildings/DWELLINGS/RFGTS-LVL6.def",	"x":0,"y":0,"z":1,	"border" : "refugee/town-screen/buildings-border/RFGBB-LVL6.png", "area" : "refugee/town-screen/buildings-area/RFGBA-LVL6.png" },
+				"dwellingLvl7":   { "animation" : "refugee/town-screen/buildings/DWELLINGS/RFGTS-LVL7.def",	"x":0,"y":0, "border" : "refugee/town-screen/buildings-border/RFGBB-LVL7.png", "area" : "refugee/town-screen/buildings-area/RFGBA-LVL7.png" },
+
+				"dwellingUpLvl1": { "animation" : "refugee/town-screen/buildings/DWELLINGS/RFGTS-LVL1U.def",	"x":0,"y":0, "border" : "refugee/town-screen/buildings-border/RFGBB-LVL1U.png", "area" : "refugee/town-screen/buildings-area/RFGBA-LVL1U.png" },
+				"dwellingUpLvl2": { "animation" : "refugee/town-screen/buildings/DWELLINGS/RFGTS-LVL2U.def",	"x":0,"y":0, "border" : "refugee/town-screen/buildings-border/RFGBB-LVL2U.png", "area" : "refugee/town-screen/buildings-area/RFGBA-LVL2U.png" },
+				"dwellingUpLvl3": { "animation" : "refugee/town-screen/buildings/DWELLINGS/RFGTS-LVL3U.def",	"x":0,"y":0,"z":1,	"border" : "refugee/town-screen/buildings-border/RFGBB-LVL3U.png", "area" : "refugee/town-screen/buildings-area/RFGBA-LVL3U.png" },
+				"dwellingUpLvl4": { "animation" : "refugee/town-screen/buildings/DWELLINGS/RFGTS-LVL4U.def",	"x":0,"y":0, "border" : "refugee/town-screen/buildings-border/RFGBB-LVL4U", "area" : "refugee/town-screen/buildings-area/RFGBA-LVL4U.png" },
+				"dwellingUpLvl5": { "animation" : "refugee/town-screen/buildings/DWELLINGS/RFGTS-LVL5U.def",	"x":0,"y":0,"z":1,	"border" : "refugee/town-screen/buildings-border/RFGBB-LVL5U.png", "area" : "refugee/town-screen/buildings-area/RFGBA-LVL5U.png" },
+				"dwellingUpLvl6": { "animation" : "refugee/town-screen/buildings/DWELLINGS/RFGTS-LVL6U.def",	"x":0,"y":0,"z":1,	"border" : "refugee/town-screen/buildings-border/RFGBB-LVL6.png", "area" : "refugee/town-screen/buildings-area/RFGBA-LVL6.png" },
+				"dwellingUpLvl7": { "animation" : "refugee/town-screen/buildings/DWELLINGS/RFGTS-LVL7U.def",	"x":0,"y":0, "border" : "refugee/town-screen/buildings-border/RFGBB-LVL7", "area" : "refugee/town-screen/buildings-area/RFGBA-LVL7.png" }
+			}
+		}
+	}
+}

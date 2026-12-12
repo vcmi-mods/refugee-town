@@ -1,0 +1,206 @@
+{
+  "rfgcGoldGolem": {
+    "name": {
+      "plural": "Gold Golems",
+      "singular": "Gold Golem"
+    },
+    "advMapAmount": {
+      "min": 10,
+      "max": 20
+    },
+    "faction": "refugee",
+    "upgrades": [
+      "rfgcDiamondGolem"
+    ],
+    "level": 4,
+    "attack": 11,
+    "defense": 12,
+    "damage": {
+      "min": 8,
+      "max": 10
+    },
+    "hitPoints": 50,
+    "speed": 5,
+    "growth": 3,
+    "horde": 2,
+    "fightValue": 575,
+    "aiValue": 600,
+    "cost": {
+      "gold": 450
+    },
+    "doubleWide": false,
+    "graphics": {
+      "animationTime": {
+        "attack": 1,
+        "idle": 10,
+        "walk": 1
+      },
+      "animation": "creatures/battle/RFGCL4L.def",
+      "map": "creatures/map/RFGCA-L4L.def",
+      "iconSmall": "creatures/icons/RFGC4L-PS.png",
+      "iconLarge": "creatures/icons/RFGC4L-PB.png",
+      "timeBetweenFidgets": 1
+    },
+    "sound": {
+      "attack": "GGLMATTK.wav",
+      "defend": "GGLMDFND.wav",
+      "killed": "GGLMKILL.wav",
+      "move": "GGLMMOVE.wav",
+      "wince": "GGLMWNCE.wav"
+    },
+    "abilities": {
+      "magicResistance": {
+        "type": "SPELL_DAMAGE_REDUCTION",
+        "subtype": "spellSchool.any",
+        "val": 85
+      },
+      "nonliving": {
+        "type": "NON_LIVING"
+      }
+    },
+    "stackExperience": [
+      {
+        "bonus": {
+          "subtype": "attack",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [
+          1,
+          2,
+          2,
+          3,
+          4,
+          5,
+          6,
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "bonus": {
+          "subtype": "defence",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [
+          1,
+          2,
+          2,
+          3,
+          4,
+          5,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "bonus": {
+          "subtype": "creatureDamageMax",
+          "type": "CREATURE_DAMAGE"
+        },
+        "values": [
+          0,
+          1,
+          1,
+          2,
+          2,
+          3,
+          3,
+          4,
+          4,
+          5
+        ]
+      },
+      {
+        "bonus": {
+          "subtype": "creatureDamageMin",
+          "type": "CREATURE_DAMAGE"
+        },
+        "values": [
+          0,
+          1,
+          1,
+          2,
+          2,
+          3,
+          3,
+          4,
+          4,
+          4
+        ]
+      },
+      {
+        "bonus": {
+          "valueType": "PERCENT_TO_BASE",
+          "type": "STACK_HEALTH"
+        },
+        "values": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35,
+          40,
+          45,
+          50
+        ]
+      },
+      {
+        "bonus": {
+          "type": "STACKS_SPEED"
+        },
+        "values": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "bonus": {
+          "subtype": "spellSchool.any",
+          "type": "SPELL_DAMAGE_REDUCTION"
+        },
+        "values": [
+          87,
+          89,
+          91,
+          93,
+          95,
+          97,
+          99,
+          100,
+          100,
+          100
+        ]
+      },
+      {
+        "bonus": {
+          "type": "BLOCKS_RETALIATION"
+        },
+        "values": [
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    ]
+  }
+}

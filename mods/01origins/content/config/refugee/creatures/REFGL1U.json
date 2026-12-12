@@ -1,0 +1,72 @@
+{
+	"rfgRogue": {
+		"name": {
+			"plural": "Rogues",
+			"singular": "Rogue"
+		},
+		"advMapAmount": {
+			"min": 16,
+			"max": 25
+		},
+		"faction": "refugee",
+		"level": 1,
+		"attack": 3,
+		"defense": 2,
+		"damage": {
+			"min": 2,
+			"max": 3
+		},
+		"hitPoints": 6,
+		"speed": 6,
+		"growth": 16,
+		"horde": 6,
+		"fightValue": 135,
+		"aiValue": 90,
+		"cost": {
+			"gold": 70
+		},
+		"doubleWide": false,
+		"graphics": {
+			"animationTime": {
+				"attack": 1,
+				"idle": 10,
+				"walk": 1
+			},
+			"animation": "refugee/creatures/battle/REFGL1U.def",
+			"map": "refugee/creatures/map/AVWREFG02.def",
+			"iconSmall": "refugee/creatures/iconsSmall/CRRF002S.png",
+			"iconLarge": "refugee/creatures/iconsBig/CRRF002.png",
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "ROGUATTK.wav",
+			"defend": "ROGUDFND.wav",
+			"killed": "ROGUKILL.wav",
+			"move": "ROGUMOVE.wav",
+			"wince": "ROGUWNCE.wav"
+		},
+		"abilities": {
+			"visionsMonsters": {
+				"type": "VISIONS",
+				"subtype": "visionsMonsters",
+				"val": 3,
+				"valueType": "AT_LEAST",
+				"propagator": "HERO"
+			},
+			"visionsHeroes": {
+				"type": "VISIONS",
+				"subtype": "visionsHeroes",
+				"val": 3,
+				"valueType": "AT_LEAST",
+				"propagator": "HERO"
+			},
+			"visionsTowns": {
+				"type": "VISIONS",
+				"subtype": "visionsTowns",
+				"val": 3,
+				"valueType": "AT_LEAST",
+				"propagator": "HERO"
+			}
+		}
+	}
+}

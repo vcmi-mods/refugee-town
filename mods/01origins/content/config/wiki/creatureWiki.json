@@ -1,0 +1,47 @@
+{
+  "rfgPeasant": {
+    "description": "{Peasant}\n\nTown creature. 02 – Origins (0.2).\n\n{gold|Special abilities}\nNo intrinsic special ability."
+  },
+  "rfgRogue": {
+    "description": "{Rogue}\n\nTown creature. 02 – Origins (0.2).\n\n{gold|Special abilities}\nGrants the hero Visions for monsters at range 3 × hero Spell Power.\nGrants the hero Visions for heroes at range 3 × hero Spell Power.\nGrants the hero Visions for towns at range 3 × hero Spell Power."
+  },
+  "rfgBoar": {
+    "description": "{Boar}\n\nTown creature. 02 – Origins (0.2).\n\n{gold|Special abilities}\nNo intrinsic special ability."
+  },
+  "rfgNomad": {
+    "description": "{Nomad}\n\nTown creature. 02 – Origins (0.2).\n\n{gold|Special abilities}\nHero army ignores the movement penalty on sand."
+  },
+  "rfgSharp": {
+    "description": "{Sharpshooter}\n\nTown creature. 02 – Origins (0.2).\n\n{gold|Special abilities}\nCan attack at range while ammunition remains.\nNo ranged distance penalty."
+  },
+  "rfgSharpV": {
+    "description": "{Veteran Sharpshooter}\n\nTown creature. 02 – Origins (0.2).\n\n{gold|Special abilities}\nCan attack at range while ammunition remains.\nNo ranged distance penalty.\nDeals normal damage in melee."
+  },
+  "rfgSorceress": {
+    "description": "{Sorceress}\n\nTown creature. 02 – Origins (0.2).\n\n{gold|Special abilities}\nCan attack at range while ammunition remains.\nFlies over intervening obstacles.\n25% chance to cast Disease after an attack, if eligible.\n1 spell uses per battle (shared by casting abilities).\nAutomatically casts Weakness at expert mastery; cooldown 3 round(s)."
+  },
+  "rfgEnchanter": {
+    "description": "{Enchanter}\n\nTown creature. 02 – Origins (0.2).\n\n{gold|Special abilities}\nCan attack at range while ammunition remains.\nNo ranged damage penalty for intervening siege walls.\n5 spell uses per battle (shared by casting abilities).\nAutomatically casts Air Shield at expert mastery; cooldown 3 round(s).\nAutomatically casts Bless at expert mastery; cooldown 3 round(s).\nAutomatically casts Weakness at expert mastery; cooldown 3 round(s).\nAutomatically casts Stone Skin at expert mastery; cooldown 3 round(s).\nAutomatically casts Slow at expert mastery; cooldown 3 round(s).\nAutomatically casts Haste at expert mastery; cooldown 3 round(s)."
+  },
+  "rfgGoldGolem": {
+    "description": "{Gold Golem}\n\nTown creature. 02 – Origins (0.2).\n\n{gold|Special abilities}\n85% reduction of applicable spell damage; not immunity to all spell effects.\nNon-living: not a valid target for effects restricted to living creatures."
+  },
+  "rfgDiamondGolem": {
+    "description": "{Diamond Golem}\n\nTown creature. 02 – Origins (0.2).\n\n{gold|Special abilities}\n95% reduction of applicable spell damage; not immunity to all spell effects.\nNon-living: not a valid target for effects restricted to living creatures."
+  },
+  "rfgHorseFire": {
+    "description": "{Hell Steed}\n\nTown creature. 02 – Origins (0.2).\n\n{gold|Special abilities}\nFire Shield reflects 30% of applicable melee damage; strongest Fire Shield applies.\nBreath attack also strikes the hex behind the target, including friendly units.\nImmune to Fire Magic."
+  },
+  "rfgHorseBlack": {
+    "description": "{Nightmare}\n\nTown creature. 02 – Origins (0.2).\n\n{gold|Special abilities}\nFire Shield reflects 30% of applicable melee damage; strongest Fire Shield applies.\nBreath attack also strikes the hex behind the target, including friendly units.\nImmune to Fire Magic.\nImmune to mind spells.\nDeath Stare: 10% chance per attacker in an eligible melee attack, subject to the engine kill cap and target immunity."
+  },
+  "rfgAngraMainyu": {
+    "description": "{Angra Mainyu}\n\nTown creature. 02 – Origins (0.2).\n\n{gold|Special abilities}\nTeleports over intervening obstacles.\n30% chance to cast Gottesbriefe (basic) after a melee attack, if eligible.\n10% chance to cast Curse (basic) before an attack, if eligible.\nImmune to mind spells.\nMorale is at least +1.\nLuck is at least +1.\nImmune to Fear."
+  },
+  "rfgAhriman": {
+    "description": "{Ahriman}\n\nTown creature. 02 – Origins (0.2).\n\n{gold|Special abilities}\nTeleports over intervening obstacles.\n30% chance to cast Gottesbriefe (advanced) after a melee attack, if eligible.\n10% chance to cast Curse (basic) before an attack, if eligible.\nImmune to mind spells.\nMorale is at least +1.\nLuck is at least +1.\nImmune to Fear.\nEnemy living stacks susceptible to Fear have a 10% chance to lose their turn."
+  },
+  "rfgCommander": {
+    "description": "{Roving Enchanter}\n\nCommander (requires the Commanders game module). 02 – Origins (0.2).\n\n{gold|Special abilities}\nCan attack at range while ammunition remains.\nDeals normal damage in melee.\n5% chance to resist eligible hostile spells.\n2 spell uses per battle (shared by casting abilities).\nCreature enchantment duration: 2 round(s).\nCreature spell power: 1 per creature.\nCan cast Resurrection at advanced mastery.\nImmune to mind spells."
+  }
+}

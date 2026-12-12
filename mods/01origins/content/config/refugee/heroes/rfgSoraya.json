@@ -1,0 +1,50 @@
+{
+	"rfgSoraya": {
+		"class": "rfgWanderer",
+		"female": true,
+		"images": {
+			"specialtySmall": "refugee/heroes/specs/spec-logistic-small.png",
+			"specialtyLarge": "refugee/heroes/specs/spec-logistic-large.png",
+			"small": "refugee/heroes/portraits/rfgf7-small.png",
+			"large": "refugee/heroes/portraits/rfgf7-large.png"
+		},
+		"army": [
+			{
+				"creature": "rfgRogue",
+				"min": 5,
+				"max": 9
+			},
+			{
+				"creature": "rfgBoar",
+				"min": 3,
+				"max": 9
+			}
+		],
+		"skills": [
+			{
+				"level": "basic",
+				"skill": "logistics"
+			},
+			{
+				"level": "basic",
+				"skill": "armorer"
+			}
+		],
+		"spellbook": [
+			"haste"
+		],
+		"specialty": {
+			"secondary": "logistics",
+			"stepSize": 5
+		},
+		"texts": {
+			"name": "Soraya",
+			"biography": "Soraya, under construction...",
+			"specialty": {
+				"name": "Logistics",
+				"tooltip": "speciality : Logistics",
+				"description": "{Logistics}\r\n\r\nReceives a 5% per level bonus to Logistics skill percentage."
+			}
+		}
+	}
+}

@@ -1,0 +1,1154 @@
+{
+	"rfghLeyla": {
+		"specialty": {
+			"bonuses": {
+				"conversionRogue": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcRogue",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.rogue",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionNomad": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcNomad",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.nomad",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionSharpshooter": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcSharp",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.sharpshooter",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionEnchanter": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcEnchanter",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.enchanter",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionGoldGolem": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcGoldGolem",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.goldGolem",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionDiamondGolem": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcDiamondGolem",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.diamondGolem",
+							"includeUpgrades": false
+						}
+					]
+				}
+			}
+		}
+	},
+	"rfghNiusha": {
+		"specialty": {
+			"bonuses": {
+				"conversionRogue": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcRogue",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.rogue",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionNomad": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcNomad",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.nomad",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionSharpshooter": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcSharp",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.sharpshooter",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionEnchanter": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcEnchanter",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.enchanter",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionGoldGolem": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcGoldGolem",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.goldGolem",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionDiamondGolem": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcDiamondGolem",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.diamondGolem",
+							"includeUpgrades": false
+						}
+					]
+				}
+			}
+		}
+	},
+	"rfghKiana": {
+		"specialty": {
+			"bonuses": {
+				"conversionRogue": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcRogue",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.rogue",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionNomad": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcNomad",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.nomad",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionSharpshooter": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcSharp",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.sharpshooter",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionEnchanter": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcEnchanter",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.enchanter",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionGoldGolem": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcGoldGolem",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.goldGolem",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionDiamondGolem": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcDiamondGolem",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.diamondGolem",
+							"includeUpgrades": false
+						}
+					]
+				}
+			}
+		}
+	},
+	"rfghSoraya": {
+		"specialty": {
+			"bonuses": {
+				"conversionRogue": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcRogue",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.rogue",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionNomad": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcNomad",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.nomad",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionSharpshooter": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcSharp",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.sharpshooter",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionEnchanter": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcEnchanter",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.enchanter",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionGoldGolem": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcGoldGolem",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.goldGolem",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionDiamondGolem": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcDiamondGolem",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.diamondGolem",
+							"includeUpgrades": false
+						}
+					]
+				}
+			}
+		}
+	},
+	"rfghAreman": {
+		"specialty": {
+			"bonuses": {
+				"conversionRogue": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcRogue",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.rogue",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionNomad": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcNomad",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.nomad",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionSharpshooter": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcSharp",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.sharpshooter",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionEnchanter": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcEnchanter",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.enchanter",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionGoldGolem": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcGoldGolem",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.goldGolem",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionDiamondGolem": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcDiamondGolem",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.diamondGolem",
+							"includeUpgrades": false
+						}
+					]
+				}
+			}
+		}
+	},
+	"rfghShayan": {
+		"specialty": {
+			"bonuses": {
+				"conversionRogue": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcRogue",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.rogue",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionNomad": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcNomad",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.nomad",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionSharpshooter": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcSharp",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.sharpshooter",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionEnchanter": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcEnchanter",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.enchanter",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionGoldGolem": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcGoldGolem",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.goldGolem",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionDiamondGolem": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcDiamondGolem",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.diamondGolem",
+							"includeUpgrades": false
+						}
+					]
+				}
+			}
+		}
+	},
+	"rfghMahyar": {
+		"specialty": {
+			"bonuses": {
+				"conversionRogue": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcRogue",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.rogue",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionNomad": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcNomad",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.nomad",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionSharpshooter": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcSharp",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.sharpshooter",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionEnchanter": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcEnchanter",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.enchanter",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionGoldGolem": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcGoldGolem",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.goldGolem",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionDiamondGolem": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcDiamondGolem",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.diamondGolem",
+							"includeUpgrades": false
+						}
+					]
+				}
+			}
+		}
+	},
+	"rfghYemapel": {
+		"specialty": {
+			"bonuses": {
+				"conversionRogue": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcRogue",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.rogue",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionNomad": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcNomad",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.nomad",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionSharpshooter": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcSharp",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.sharpshooter",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionEnchanter": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcEnchanter",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.enchanter",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionGoldGolem": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcGoldGolem",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.goldGolem",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionDiamondGolem": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcDiamondGolem",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.diamondGolem",
+							"includeUpgrades": false
+						}
+					]
+				}
+			}
+		}
+	},
+	"rfghMithra": {
+		"specialty": {
+			"bonuses": {
+				"conversionRogue": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcRogue",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.rogue",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionNomad": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcNomad",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.nomad",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionSharpshooter": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcSharp",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.sharpshooter",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionEnchanter": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcEnchanter",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.enchanter",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionGoldGolem": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcGoldGolem",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.goldGolem",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionDiamondGolem": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcDiamondGolem",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.diamondGolem",
+							"includeUpgrades": false
+						}
+					]
+				}
+			}
+		}
+	},
+	"rfghAran": {
+		"specialty": {
+			"bonuses": {
+				"conversionRogue": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcRogue",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.rogue",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionNomad": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcNomad",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.nomad",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionSharpshooter": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcSharp",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.sharpshooter",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionEnchanter": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcEnchanter",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.enchanter",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionGoldGolem": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcGoldGolem",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.goldGolem",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionDiamondGolem": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcDiamondGolem",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.diamondGolem",
+							"includeUpgrades": false
+						}
+					]
+				}
+			}
+		}
+	},
+	"rfghSierra": {
+		"specialty": {
+			"bonuses": {
+				"conversionRogue": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcRogue",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.rogue",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionNomad": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcNomad",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.nomad",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionSharpshooter": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcSharp",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.sharpshooter",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionEnchanter": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcEnchanter",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.enchanter",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionGoldGolem": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcGoldGolem",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.goldGolem",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionDiamondGolem": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcDiamondGolem",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.diamondGolem",
+							"includeUpgrades": false
+						}
+					]
+				}
+			}
+		}
+	},
+	"rfghAria": {
+		"specialty": {
+			"bonuses": {
+				"conversionRogue": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcRogue",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.rogue",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionNomad": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcNomad",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.nomad",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionSharpshooter": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcSharp",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.sharpshooter",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionEnchanter": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcEnchanter",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.enchanter",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionGoldGolem": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcGoldGolem",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.goldGolem",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionDiamondGolem": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcDiamondGolem",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.diamondGolem",
+							"includeUpgrades": false
+						}
+					]
+				}
+			}
+		}
+	},
+	"rfghAzar": {
+		"specialty": {
+			"bonuses": {
+				"conversionRogue": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcRogue",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.rogue",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionNomad": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcNomad",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.nomad",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionSharpshooter": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcSharp",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.sharpshooter",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionEnchanter": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcEnchanter",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.enchanter",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionGoldGolem": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcGoldGolem",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.goldGolem",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionDiamondGolem": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcDiamondGolem",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.diamondGolem",
+							"includeUpgrades": false
+						}
+					]
+				}
+			}
+		}
+	},
+	"rfghKeyvan": {
+		"specialty": {
+			"bonuses": {
+				"conversionRogue": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcRogue",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.rogue",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionNomad": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcNomad",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.nomad",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionSharpshooter": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcSharp",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.sharpshooter",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionEnchanter": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcEnchanter",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.enchanter",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionGoldGolem": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcGoldGolem",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.goldGolem",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionDiamondGolem": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcDiamondGolem",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.diamondGolem",
+							"includeUpgrades": false
+						}
+					]
+				}
+			}
+		}
+	},
+	"rfghBhemnesh": {
+		"specialty": {
+			"bonuses": {
+				"conversionRogue": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcRogue",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.rogue",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionNomad": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcNomad",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.nomad",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionSharpshooter": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcSharp",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.sharpshooter",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionEnchanter": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcEnchanter",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.enchanter",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionGoldGolem": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcGoldGolem",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.goldGolem",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionDiamondGolem": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcDiamondGolem",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.diamondGolem",
+							"includeUpgrades": false
+						}
+					]
+				}
+			}
+		}
+	},
+	"rfghReza": {
+		"specialty": {
+			"bonuses": {
+				"conversionRogue": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcRogue",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.rogue",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionNomad": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcNomad",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.nomad",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionSharpshooter": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcSharp",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.sharpshooter",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionEnchanter": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcEnchanter",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.enchanter",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionGoldGolem": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcGoldGolem",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.goldGolem",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"conversionDiamondGolem": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "creature.rfgcDiamondGolem",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "creature.diamondGolem",
+							"includeUpgrades": false
+						}
+					]
+				}
+			}
+		}
+	}
+}

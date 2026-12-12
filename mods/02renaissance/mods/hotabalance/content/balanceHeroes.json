@@ -1,0 +1,27 @@
+{
+  "refugee-town.02renaissance:rfghAreman": {
+    "specialty": {
+      "stepSize": 20
+    }
+  },
+  "refugee-town.02renaissance:rfghMahyar": {
+    "specialty": {
+      "stepSize": 20
+    }
+  },
+  "refugee-town.02renaissance:rfghMithra": {
+    "specialty": {
+      "stepSize": 20
+    }
+  },
+  "refugee-town.02renaissance:rfghAzar": {
+    "specialty": {
+      "stepSize": 20
+    }
+  },
+  "refugee-town.02renaissance:rfghReza": {
+    "specialty": {
+      "stepSize": 20
+    }
+  }
+}

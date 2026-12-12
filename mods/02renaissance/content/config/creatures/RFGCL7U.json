@@ -1,0 +1,225 @@
+{
+	"rfgcAhriman": {
+		"name": {
+			"plural": "Ahriman",
+			"singular": "Ahriman"
+		},
+		"advMapAmount": {
+			"min": 3,
+			"max": 8
+		},
+		"faction": "refugee",
+		"level": 7,
+		"attack": 23,
+		"defense": 28,
+		"damage": {
+			"min": 30,
+			"max": 40
+		},
+		"hitPoints": 260,
+		"speed": 15,
+		"growth": 1,
+		"fightValue": 5243,
+		"aiValue": 6805,
+		"cost": {
+			"gold": 4444,
+			"sulfur": 2
+		},
+		"doubleWide": false,
+		"graphics": {
+			"animationTime": {
+				"attack": 1,
+				"idle": 10,
+				"walk": 1
+			},
+			"animation": "creatures/battle/RFGCL7U.def",
+			"map": "creatures/map/AVWREFG14.def",
+			"iconSmall": "creatures/icons/RFGC7U-PS.png",
+			"iconLarge": "creatures/icons/RFGC7U-PB.png",
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "ANGLATTK.wav",
+			"defend": "creatures/AHRIMANDFND.wav",
+			"killed": "creatures/AHRIMANKILL.wav",
+			"move": "ANGLMOVE.wav",
+			"wince": "creatures/AHRIMANWNCE.wav"
+		},
+		"abilities": {
+			"flying": {
+				"type": "FLYING",
+				"subtype": "movementFlying"
+			},
+			"immuneToMind": {
+				"type": "MIND_IMMUNITY"
+			},
+			"fearless": {
+				"type": "FEARFUL",
+				"valueType": "AT_MOST",
+				"val": 0,
+				"description": "Immune to Fear."
+			},
+			"strikeFirst": {
+				"type": "FIRST_STRIKE"
+			},
+			"selfMorale": {
+				"type": "MORALE",
+				"val": 1,
+				"valueType": "AT_LEAST"
+			},
+			"selfLuck": {
+				"type": "LUCK",
+				"val": 1,
+				"valueType": "AT_LEAST"
+			},
+			"descreaseLuck": {
+				"type": "LUCK",
+				"val": -1,
+				"stacking": "Ahrimans",
+				"propagator": "BATTLE_WIDE",
+				"propagationUpdater": "BONUS_OWNER_UPDATER",
+				"limiters": [
+					"OPPOSITE_SIDE"
+				]
+			},
+			"descreaseMorale": {
+				"type": "MORALE",
+				"val": -1,
+				"stacking": "Ahrimans",
+				"propagator": "BATTLE_WIDE",
+				"propagationUpdater": "BONUS_OWNER_UPDATER",
+				"limiters": [
+					"OPPOSITE_SIDE"
+				]
+			},
+			"castGottesbriefe": {
+				"type": "SPELL_AFTER_ATTACK",
+				"subtype": "spell.rfgsSigu",
+				"val": 33,
+				"addInfo": [
+					2,
+					2
+				]
+			},
+			"castHolyBreaker": {
+				"type": "SPELL_AFTER_ATTACK",
+				"subtype": "spell.rfgsHolybreaker",
+				"val": 100,
+				"addInfo": [
+					3,
+					2
+				]
+			},
+			"castSorrow": {
+				"type": "SPELL_BEFORE_ATTACK",
+				"subtype": "spell.sorrow",
+				"val": 15,
+				"addInfo": [
+					1,
+					2
+				]
+			},
+			"castMisfortune": {
+				"type": "SPELL_BEFORE_ATTACK",
+				"subtype": "spell.misfortune",
+				"val": 15,
+				"addInfo": [
+					1,
+					2
+				]
+			}
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"valueType": "PERCENT_TO_BASE",
+					"type": "STACK_HEALTH"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			}
+		]
+	}
+}

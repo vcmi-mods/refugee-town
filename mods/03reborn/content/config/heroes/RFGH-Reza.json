@@ -1,0 +1,32 @@
+{
+	"rfghReza" :{
+		"class" :				"rfghcEnchanterM",
+		"female" :				false,
+		"images" :{
+			"specialtySmall" :	"heroes/specs/spec-rfgcGolem-small.png",
+			"specialtyLarge" :	"heroes/specs/spec-rfgcGolem-large.png",
+			"small" : 			"heroes/portraits/RFGH-Reza-small.png",
+			"large" : 			"heroes/portraits/RFGH-Reza-big.png"},
+
+		"army" :[
+				{ "creature" :	"rfgcGoldGolem",	"min" :	1,	"max" :	2 },
+				{ "creature" :	"rfgcGoldGolem",	"min" :	1,	"max" :	1 },
+				{ "creature" :	"rfgcGoldGolem",	"min" :	1,	"max" :	1 }],
+
+		"skills" :[
+			{ "level" :		"basic",	"skill" :	"resistance" },
+			{ "level" :		"basic",	"skill" :	"intelligence" }],
+
+		"spellbook" :[ "rfgsEmet", "rfgsMet" ],
+		"specialty" : {"creature" : "rfgcGoldGolem"},
+
+		"texts":{
+			"name" :			"Reza",
+			"biography" :		"Reza holds contempt for living beings and works inside the Golem Factory where he repairs and creates golems. Being a golem himself, he understands their weaknesses and strengths.",
+			"specialty" :{
+				"name" :		"Gold Golem",
+				"tooltip" :		"Specialty bonus: Gold Golem",
+				"description" :	"{Gold Golem}\r\n\r\nIncreases the Attack and Defense skills of any Gold Golem or Diamond Golem for each level attained after 5th level."
+		}}
+	}
+}

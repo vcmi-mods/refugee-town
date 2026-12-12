@@ -1,0 +1,16 @@
+{
+	"mod.04modern.alternatemusic.description": "Nahradí hudební motiv města Útočiště motivem používaným ve verzích 0.1–0.7.",
+	"mod.04modern.alternatemusic.name": "Útočiště – alternativní hudba",
+	"mod.04modern.bhemnesh.description": "Tento submod zpřístupní Bhemneshe, hrdinu Útočiště se specializací podobnou nekromancii, která oživuje padlé nepřátele jako sešité golemy.",
+	"mod.04modern.bhemnesh.name": "Útočiště – hrdina: Bhemnesh",
+	"mod.04modern.daeva.description": "Tento submod přidává novou banku jednotek střeženou džiny a efríty. Podle počtu stráží můžeš získat mocnou jednotku zvanou Déva.",
+	"mod.04modern.daeva.name": "Útočiště – jednotka: Déva",
+	"mod.04modern.description": "Útočiště je město vytvořené Yuyou, inspirované neutrálním městem z WoG a tábory uprchlíků z Heroes 3. Jeho jednotky spojuje to, že nepatří k ostatním frakcím. Tento hrad proto pracuje s motivy nomádství, pestrých armád a provizorních řešení. Město čerpá také z mezopotámské, sumerské a akkadské mytologie. Oficiální fórum VCMI https://forum.vcmi.eu/t/new-town-mod-refugee/5002",
+	"mod.04modern.hota.description": "Zapni tento submod, pokud hraješ s rozšířením Horn of the Abyss.",
+	"mod.04modern.hota.name": "Útočiště – podpora HotA",
+	"mod.04modern.name": "04 – Modern (1.30)",
+	"mod.04modern.shapeshifters.description": "Tento submod přidává novou neutrální jednotku: měňavce. Tato jednotka se proměňuje v různé původní jednotky, proto buď opatrný při útoku na nestvůry na mapě dobrodružství.",
+	"mod.04modern.shapeshifters.name": "Útočiště – jednotka: Měňavci (neutrální)",
+	"mod.description": "Čtyři hratelné historické edice Útočiště od Yuyi Noboru a komunity VCMI. Modern (1.30) je ve výchozím nastavení aktivní; zapněte pouze jednu edici. Obsahuje encyklopedii jednotek, volitelnou kompatibilitu s vyvážením HotA a historické zkušenosti jednotek. Začněte novou hru: uložené hry z doby před kolekcí nejsou kompatibilní.",
+	"mod.name": "Útočiště – Legacy Collection"
+}

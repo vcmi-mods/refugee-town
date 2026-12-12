@@ -1,0 +1,187 @@
+{
+	"core:creatureGeneratorCommon": {
+		"types": {
+			"refugeeLevel1": {
+				"name": "Rogue's Cavern",
+				"creatures": [
+					[
+						"rfgcRogue"
+					]
+				],
+				"sounds": {
+					"ambient": [
+						"LOOPDEN.wav"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "adventure-map/RFGD1",
+						"mask": [
+							"VVV",
+							"VBB",
+							"BBA"
+						]
+					}
+				},
+				"bannedForRandomDwelling": true
+			},
+			"refugeeLevel2": {
+				"name": "Nomad's Camp",
+				"creatures": [
+					[
+						"rfgcVagabond"
+					]
+				],
+				"sounds": {
+					"ambient": [
+						"LOOPHORS"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "adventure-map/RFGD2",
+						"mask": [
+							"VBB",
+							"VBA"
+						]
+					}
+				}
+			},
+			"refugeeLevel3": {
+				"name": "Watchtower",
+				"creatures": [
+					[
+						"rfgcSagit"
+					]
+				],
+				"sounds": {
+					"ambient": [
+						"LOOPARCH"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "adventure-map/RFGD3",
+						"mask": [
+							"VVV",
+							"VBB",
+							"VBA"
+						]
+					}
+				}
+			},
+			"refugeeLevel4": {
+				"name": "Golem Factory",
+				"creatures": [
+					[
+						"rfgcGoldGolem"
+					]
+				],
+				"sounds": {
+					"ambient": [
+						"LOOPFACT"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "adventure-map/RFGD4",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VBB",
+							"VAB"
+						]
+					}
+				}
+			},
+			"refugeeLevel5": {
+				"name": "Enchanted Woods",
+				"creatures": [
+					[
+						"rfgcSorceress"
+					]
+				],
+				"sounds": {
+					"ambient": [
+						"LOOPMAGI"
+					]
+				},
+				"guards": [
+					{
+						"amount": 9,
+						"type": "rfgcSorceress"
+					}
+				],
+				"templates": {
+					"default": {
+						"animation": "adventure-map/RFGD5",
+						"mask": [
+							"VVV",
+							"VBB",
+							"VAB"
+						]
+					}
+				}
+			},
+			"refugeeLevel6": {
+				"name": "Skull Cave",
+				"creatures": [
+					[
+						"rfgcHorseFire"
+					]
+				],
+				"sounds": {
+					"ambient": [
+						"LOOPDEAD"
+					]
+				},
+				"guards": [
+					{
+						"amount": 6,
+						"type": "rfgcHorseFire"
+					}
+				],
+				"templates": {
+					"default": {
+						"animation": "adventure-map/RFGD6",
+						"mask": [
+							"VVV",
+							"BBB",
+							"BAB"
+						]
+					}
+				},
+				"bannedForRandomDwelling": true
+			},
+			"refugeeLevel7": {
+				"name": "Door to Hell",
+				"creatures": [
+					[
+						"rfgcAngraMainyu"
+					]
+				],
+				"sounds": {
+					"ambient": [
+						"LOOPVOLC"
+					]
+				},
+				"guards": [
+					{
+						"amount": 3,
+						"type": "rfgcAngraMainyu"
+					}
+				],
+				"templates": {
+					"default": {
+						"animation": "adventure-map/RFGD7",
+						"mask": [
+							"VVV",
+							"VBB",
+							"VAB"
+						]
+					}
+				}
+			}
+		}
+	}
+}

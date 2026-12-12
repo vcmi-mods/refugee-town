@@ -1,0 +1,47 @@
+{
+	"rfgYemapel": {
+		"class": "rfgWanderer",
+		"female": false,
+		"images": {
+			"specialtySmall": "refugee/heroes/specs/spec-armorer-small.png",
+			"specialtyLarge": "refugee/heroes/specs/spec-armorer-large.png",
+			"small": "refugee/heroes/portraits/rfgm8-small.png",
+			"large": "refugee/heroes/portraits/rfgm8-large.png"
+		},
+		"army": [
+			{
+				"creature": "rfgRogue",
+				"min": 5,
+				"max": 9
+			},
+			{
+				"creature": "rfgBoar",
+				"min": 3,
+				"max": 9
+			}
+		],
+		"skills": [
+			{
+				"level": "basic",
+				"skill": "armorer"
+			},
+			{
+				"level": "basic",
+				"skill": "offence"
+			}
+		],
+		"specialty": {
+			"secondary": "armorer",
+			"stepSize": 5
+		},
+		"texts": {
+			"name": "Yemapel",
+			"biography": "Yemapel, under construction...",
+			"specialty": {
+				"name": "Armorer",
+				"tooltip": "speciality : Armorer",
+				"description": "{Armorer}\r\n\r\nReceives a 5% per level bonus to Armorer skill."
+			}
+		}
+	}
+}

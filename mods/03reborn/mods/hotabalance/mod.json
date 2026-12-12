@@ -1,0 +1,20 @@
+{
+  "name": "HotA Game Balance – hero specialties",
+  "description": "Adjusts creature specialties to HotA balance (20%; Ballista 30% per 5 levels). Other specialties keep their historical scaling.",
+  "modType": "Compatibility",
+  "author": "VCMI Community",
+  "version": "1.0",
+  "depends": [
+    "hota.gamebalance.heroes"
+  ],
+  "compatibility": {
+    "min": "1.8.0"
+  },
+  "keepDisabled": false,
+  "heroes": [
+    "balanceHeroes.json"
+  ],
+  "translations": [
+    "translation/balanceEnglish.json"
+  ]
+}

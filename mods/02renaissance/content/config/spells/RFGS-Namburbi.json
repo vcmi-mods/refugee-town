@@ -1,0 +1,144 @@
+{
+	"rfgsNamburbi": {
+		"name": "Namburbi",
+		"type": "combat",
+		"targetType": "CREATURE",
+		"targetCondition": {
+			"noneOf": {
+				"bonus.SIEGE_WEAPON": "absolute"
+			}
+		},
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": true
+		},
+		"level": 3,
+		"power": 10,
+		"defaultGainChance": 0,
+		"gainChance": {
+			"castle": 3,
+			"rampart": 5,
+			"tower": 3,
+			"inferno": 0,
+			"necropolis": 0,
+			"dungeon": 0,
+			"stronghold": 5,
+			"fortress": 0,
+			"conflux": 2,
+			"refugee": 25
+		},
+		"animation": {
+			"affect": [
+				"spells/NAMBURBI.def"
+			]
+		},
+		"sounds": {
+			"cast": "spells/NAMBURBI.WAV"
+		},
+		"flags": {
+			"positive": true
+		},
+		"graphics": {
+			"iconBook": "spells/Namburbi0.png",
+			"iconScroll": "spells/Namburbi1.png",
+			"iconScenarioBonus": "spells/Namburbi2.png",
+			"iconEffect": "spells/Namburbi3.png"
+		},
+		"levels": {
+			"base": {
+				"cost": 14,
+				"power": 14,
+				"range": "0",
+				"targetModifier": {
+					"smart": true
+				}
+			},
+			"none": {
+				"description": "Increases selected's unit's luck and morale by 1.",
+				"battleEffects": {
+					"timed": {
+						"type": "core:timed",
+						"bonus": {
+							"luck": {
+								"type": "LUCK",
+								"val": 1,
+								"duration": "N_TURNS"
+							},
+							"morale": {
+								"type": "MORALE",
+								"val": 1,
+								"duration": "N_TURNS"
+							}
+						}
+					}
+				}
+			},
+			"basic": {
+				"description": "Increases selected's unit's luck and morale by 1.",
+				"battleEffects": {
+					"timed": {
+						"type": "core:timed",
+						"bonus": {
+							"luck": {
+								"type": "LUCK",
+								"val": 1,
+								"duration": "N_TURNS"
+							},
+							"morale": {
+								"type": "MORALE",
+								"val": 1,
+								"duration": "N_TURNS"
+							}
+						}
+					}
+				}
+			},
+			"advanced": {
+				"description": "Increases selected's unit's luck and morale by 2.",
+				"battleEffects": {
+					"timed": {
+						"type": "core:timed",
+						"bonus": {
+							"luck": {
+								"type": "LUCK",
+								"val": 2,
+								"duration": "N_TURNS"
+							},
+							"morale": {
+								"type": "MORALE",
+								"val": 2,
+								"duration": "N_TURNS"
+							}
+						}
+					}
+				}
+			},
+			"expert": {
+				"description": "Increases the luck and morale of all friendly units by 2.",
+				"range": "X",
+				"battleEffects": {
+					"timed": {
+						"type": "core:timed",
+						"bonus": {
+							"luck": {
+								"type": "LUCK",
+								"val": 2,
+								"duration": "N_TURNS"
+							},
+							"morale": {
+								"type": "MORALE",
+								"val": 2,
+								"duration": "N_TURNS"
+							}
+						}
+					}
+				}
+			}
+		},
+		"counters": {
+			"spell.rfgsSiguP": true
+		}
+	}
+}

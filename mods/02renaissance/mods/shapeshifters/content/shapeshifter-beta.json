@@ -1,0 +1,50 @@
+{
+	"shapeshifterBeta":{
+		"name" : {
+			"plural" :	"Shapeshifters",
+			"singular" :"Shapeshifter"},
+
+		"advMapAmount" : {"min" :2,	"max" :	4},
+		"faction":		"neutral",
+		"level" :		7,
+		"attack" :		30,
+		"defense" :		30,
+		"damage" :{		"min" : 40, "max" : 60 },
+		"hitPoints" :	350,
+		"speed" :		12,
+		"growth" :		2,
+		"fightValue" :	21580,
+		"aiValue" :		21580,
+		"cost" :{		"gold" : 12000 },
+		"doubleWide" :	true,
+
+		"graphics" :{
+			"animationTime" :	{ "attack" : 1, "idle" : 10, "walk" : 1 },
+			"animation" :		"ShapeshifterB-Battle.def",
+			"map" :				"ShapeshifterB-Map.def",
+			"iconSmall" :		"ShapeshifterB-portraitSmall.png",
+			"iconLarge" :		"ShapeshifterB-portraitBig.png",
+			"timeBetweenFidgets" : 1},
+
+		"sound" :{
+			"attack":			"SHAPESHIFTERB-ATTK.wav",
+			"defend":			"SHAPESHIFTERB-DFND.wav",
+			"killed":			"SHAPESHIFTERB-KILL.wav",
+			"move":				"SHAPESHIFTERB-MOVE.wav",
+			"wince":			"SHAPESHIFTERB-WNCE.wav",
+			"startMoving":		"SHAPESHIFTERB-MOVESTART.wav",
+			"endMoving":		"SHAPESHIFTERB-MOVESTOP.wav"},
+
+		"abilities":{
+			"nonliving":{		"type" :"NON_LIVING"},
+			"jousting" :{		"type" :"JOUSTING"},
+			"immuneToMind":{	"type" :"MIND_IMMUNITY"},
+			"extraRetaliation":{"type" :"ADDITIONAL_RETALIATION",	"val" :1},
+			"reduceDefence" :{	"type" :"ENEMY_DEFENCE_REDUCTION",	"val" :60},
+			"petrification":{	"type" :"SPELL_AFTER_ATTACK",		"subtype" :	"spell.stoneGaze",		"val" :20,	"addInfo" :[0,2]},
+			"spellResurrect" :{	"type" :"SPELLCASTER",				"subtype":	"spell.resurrection",	"val":3},
+			"spellPower" :{		"type" :"CREATURE_SPELL_POWER",		"val" :100},
+			"spellPoints" :{	"type" :"CASTS",					"val" :1}
+		}
+	}
+}

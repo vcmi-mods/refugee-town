@@ -1,0 +1,31 @@
+{
+	"rfgReza" :{
+		"class" :				"rfgEnchanter",
+		"female" :				false,
+		"images" :{
+			"specialtySmall" :	"refugee/heroes/specs/spec-rfgGolem-small.png",
+			"specialtyLarge" :	"refugee/heroes/specs/spec-rfgGolem-large.png",
+			"small" : 			"refugee/heroes/portraits/rfgm7-small.png",
+			"large" : 			"refugee/heroes/portraits/rfgm7-large.png"},
+
+		"army" :[
+				{ "creature" :	"rfgGoldGolem",	"min" :	1,	"max" :	2 },
+				{ "creature" :	"rfgRogue",		"min" :	3,	"max" :	6 }],
+
+		"skills" :[
+			{ "level" :		"basic",	"skill" :	"resistance" },
+			{ "level" :		"basic",	"skill" :	"intelligence" }],
+
+		"spellbook" :[ "forceField" ],
+		"specialty" : {"creature" : "rfgGoldGolem"},
+
+		"texts":{
+			"name" :			"Reza",
+			"biography" :		"Reza, under construction...",
+			"specialty" :{
+				"name" :		"Gold Golem",
+				"tooltip" :		"",
+				"description" :	"{Gold Golem}\r\n\r\nIncreases the Attack and Defense skills of any Gold Golem or Diamond Golem for each level attained after 5th level."
+		}}
+	}
+}

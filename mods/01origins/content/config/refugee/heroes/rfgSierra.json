@@ -1,0 +1,46 @@
+{
+	"rfgSierra": {
+		"class": "rfgEnchanter",
+		"female": true,
+		"images": {
+			"specialtySmall": "refugee/heroes/specs/spec-firstaid-small.png",
+			"specialtyLarge": "refugee/heroes/specs/spec-firstaid-large.png",
+			"small": "refugee/heroes/portraits/rfgf6-small.png",
+			"large": "refugee/heroes/portraits/rfgf6-large.png"
+		},
+		"army": [
+			{
+				"creature": "rfgRogue",
+				"min": 5,
+				"max": 9
+			},
+			{
+				"creature": "rfgBoar",
+				"min": 3,
+				"max": 9
+			}
+		],
+		"skills": [
+			{
+				"level": "advanced",
+				"skill": "firstAid"
+			}
+		],
+		"spellbook": [
+			"cure"
+		],
+		"specialty": {
+			"secondary": "firstAid",
+			"stepSize": 5
+		},
+		"texts": {
+			"name": "Sierra",
+			"biography": "Sierra, under construction...",
+			"specialty": {
+				"name": "First Aid",
+				"tooltip": "",
+				"description": "{First Aid}\r\n\r\nReceives a 5% per level bonus to First Aid skill."
+			}
+		}
+	}
+}

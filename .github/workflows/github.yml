@@ -126,10 +126,8 @@ jobs:
           fi
 
       - name: Refresh translation files
-        if: steps.check.outputs.translations_present == 'true' && github.event_name != 'pull_request'
-        run: |
-          find . -iname english.json -delete
-          python3 .github/merge_dirs.py "$HOME/.cache/vcmi/extracted/translationFull/${MOD_NAME}" .
+        if: ${{ false }} # Collection: the export covers Modern only; never delete other editions' source strings.
+        run: echo "Preserving the collection translation sources"
 
       # Generation must finish before the commit and before the dummy-run, so the
       # commit captures every generated file and the dummy-run validates the final state.
@@ -179,15 +177,30 @@ jobs:
       - name: Run VCMI
         if: env.VCMI_VERSION != ''
         run: |
-          PYTHONPATH=.github python3 .github/write_mod_preset.py "$MOD_NAME"
-          vcmiserver --dummy-run 2> >(tee error.log)
-          if [ ! -s error.log ]; then
-              echo "Validation OK!"
-              exit 0
-          else
-              echo "Validation failed!"
-              exit 1
-          fi
+          failed=0
+          for edition in 01origins 02renaissance 03reborn 04modern; do
+            echo "::group::Refugee $edition"
+            PYTHONPATH=.github python3 .github/write_refugee_preset.py "$MOD_NAME" "$edition"
+            if ! vcmiserver --dummy-run 2>"error-$edition.log"; then
+              failed=1
+            fi
+            cat "error-$edition.log"
+            if [ -s "error-$edition.log" ]; then failed=1; fi
+            echo "::endgroup::"
+          done
+          exit "$failed"
+
+      - name: Export isolated Refugee localization evidence
+        if: env.VCMI_VERSION != ''
+        run: python3 .github/export_refugee_localization.py
+
+      - name: Upload Refugee localization evidence
+        if: ${{ always() && env.VCMI_VERSION != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: refugee-localization-evidence
+          path: ${{ runner.temp }}/refugee-localization
+          if-no-files-found: warn
 
       # Single commit so generated translations, exported metadata and migrated
       # descriptions all persist. always() so they are committed even if the

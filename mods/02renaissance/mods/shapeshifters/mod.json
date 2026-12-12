@@ -1,0 +1,15 @@
+{
+  "name": "New neutral creature : Shapeshiter",
+  "description": "Enable this submod to activate new neutral creature : Shapeshifter.",
+  "author": "Yuya Noboru",
+  "contact": "yuya.noboru@gmail.com",
+  "version": "0.8.5",
+  "modType": "Creatures",
+  "compatibility": {
+    "min": "1.8.0"
+  },
+  "creatures": [
+    "shapeshifter-beta.json",
+    "config/wiki/creatureWiki.json"
+  ]
+}

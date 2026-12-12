@@ -1,0 +1,55 @@
+{
+	"rfgShayan": {
+		"class": "rfgWanderer",
+		"female": false,
+		"images": {
+			"specialtySmall": "refugee/heroes/specs/spec-resistance-small.png",
+			"specialtyLarge": "refugee/heroes/specs/spec-resistance-large.png",
+			"small": "refugee/heroes/portraits/rfgm3-small.png",
+			"large": "refugee/heroes/portraits/rfgm3-large.png"
+		},
+		"army": [
+			{
+				"creature": "rfgRogue",
+				"min": 6,
+				"max": 9
+			},
+			{
+				"creature": "rfgBoar",
+				"min": 3,
+				"max": 6
+			},
+			{
+				"creature": "rfgSharp",
+				"min": 1,
+				"max": 3
+			}
+		],
+		"skills": [
+			{
+				"level": "basic",
+				"skill": "resistance"
+			},
+			{
+				"level": "basic",
+				"skill": "tactics"
+			}
+		],
+		"spellbook": [
+			"disguise"
+		],
+		"specialty": {
+			"secondary": "resistance",
+			"stepSize": 5
+		},
+		"texts": {
+			"name": "Shayan",
+			"biography": "Shayan, under construction...",
+			"specialty": {
+				"name": "Resistance",
+				"tooltip": "Bonus: Resistance",
+				"description": "{Resistance}\r\n\r\nReceives a 5% per level bonus to Resistance skill percentage."
+			}
+		}
+	}
+}

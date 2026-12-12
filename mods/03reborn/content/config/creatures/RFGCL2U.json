@@ -1,0 +1,184 @@
+{
+  "rfgcNomad": {
+    "name": {
+      "plural": "Nomads",
+      "singular": "Nomad"
+    },
+    "advMapAmount": {
+      "min": 12,
+      "max": 25
+    },
+    "faction": "refugee",
+    "level": 2,
+    "attack": 9,
+    "defense": 8,
+    "damage": {
+      "min": 2,
+      "max": 6
+    },
+    "hitPoints": 30,
+    "speed": 7,
+    "growth": 7,
+    "horde": 4,
+    "fightValue": 285,
+    "aiValue": 310,
+    "cost": {
+      "gold": 200
+    },
+    "doubleWide": true,
+    "graphics": {
+      "animationTime": {
+        "attack": 1,
+        "idle": 10,
+        "walk": 1
+      },
+      "animation": "creatures/battle/RFGCL2U.def",
+      "map": "creatures/map/RFGCA-L2U.def",
+      "iconSmall": "creatures/icons/RFGC2U-PS.png",
+      "iconLarge": "creatures/icons/RFGC2U-PB.png",
+      "timeBetweenFidgets": 1
+    },
+    "sound": {
+      "attack": "NMADATTK.wav",
+      "defend": "NMADDFND.wav",
+      "killed": "NMADKILL.wav",
+      "move": "NMADMOVE.wav",
+      "wince": "NMADWNCE.wav"
+    },
+    "abilities": {
+      "sandWalker": {
+        "type": "NO_TERRAIN_PENALTY",
+        "subtype": "terrain.sand",
+        "propagator": "HERO"
+      }
+    },
+    "stackExperience": [
+      {
+        "bonus": {
+          "subtype": "attack",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [
+          1,
+          1,
+          2,
+          2,
+          3,
+          3,
+          4,
+          4,
+          5,
+          5
+        ]
+      },
+      {
+        "bonus": {
+          "subtype": "defence",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [
+          1,
+          1,
+          2,
+          2,
+          3,
+          3,
+          4,
+          4,
+          5,
+          5
+        ]
+      },
+      {
+        "bonus": {
+          "subtype": "creatureDamageMax",
+          "type": "CREATURE_DAMAGE"
+        },
+        "values": [
+          0,
+          1,
+          1,
+          2,
+          2,
+          3,
+          3,
+          4,
+          4,
+          5
+        ]
+      },
+      {
+        "bonus": {
+          "subtype": "creatureDamageMin",
+          "type": "CREATURE_DAMAGE"
+        },
+        "values": [
+          0,
+          1,
+          1,
+          2,
+          2,
+          3,
+          3,
+          4,
+          4,
+          5
+        ]
+      },
+      {
+        "bonus": {
+          "valueType": "PERCENT_TO_BASE",
+          "type": "STACK_HEALTH"
+        },
+        "values": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35,
+          40,
+          45,
+          50
+        ]
+      },
+      {
+        "bonus": {
+          "type": "STACKS_SPEED"
+        },
+        "values": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2
+        ]
+      },
+      {
+        "bonus": {
+          "type": "JOUSTING",
+          "val": 5,
+          "valueType": "AT_LEAST"
+        },
+        "values": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    ]
+  }
+}

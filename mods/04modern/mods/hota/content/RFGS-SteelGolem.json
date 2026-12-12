@@ -1,0 +1,16 @@
+{
+	"refugee-town.04modern:rfgsAmad" : {
+		"targetCondition" : {
+			"anyOf" : {
+				"hota.neutralcreatures:creature.steelGolem" : "absolute"
+			}
+		}
+	},
+	"refugee-town.04modern:rfgsMet" : {
+		"targetCondition" : {
+			"anyOf" : {
+				"hota.neutralcreatures:creature.steelGolem" : "absolute"
+			}
+		}
+	}
+}

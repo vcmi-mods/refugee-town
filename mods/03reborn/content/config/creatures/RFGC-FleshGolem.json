@@ -1,0 +1,203 @@
+{
+  "rfgcFleshGolem": {
+    "name": {
+      "plural": "Flesh Golems",
+      "singular": "Flesh Golem"
+    },
+    "advMapAmount": {
+      "min": 30,
+      "max": 45
+    },
+    "faction": "refugee",
+    "level": 2,
+    "attack": 4,
+    "defense": 5,
+    "damage": {
+      "min": 2,
+      "max": 2
+    },
+    "hitPoints": 8,
+    "speed": 6,
+    "growth": 8,
+    "fightValue": 128,
+    "aiValue": 135,
+    "cost": {
+      "gold": 105
+    },
+    "doubleWide": false,
+    "graphics": {
+      "animationTime": {
+        "attack": 1,
+        "idle": 10,
+        "walk": 1
+      },
+      "animation": "creatures/battle/RFGCF.def",
+      "map": "creatures/map/RFGCA-FG.def",
+      "iconSmall": "creatures/icons/RFGCF-PS.png",
+      "iconLarge": "creatures/icons/RFGCF-PB.png",
+      "timeBetweenFidgets": 1
+    },
+    "sound": {
+      "attack": "SGLMATTK.wav",
+      "defend": "SGLMDFND.wav",
+      "killed": "SGLMKILL.wav",
+      "move": "SGLMMOVE.wav",
+      "wince": "SGLMWNCE.wav"
+    },
+    "abilities": {
+      "nonliving": {
+        "type": "NON_LIVING"
+      },
+      "soulSteal": {
+        "type": "BATTLE_EVENT_TRIGGER",
+        "subtype": "soulSteal",
+        "val": 1,
+        "addInfo": {
+          "permanent": true
+        }
+      },
+      "necrolem": {
+        "type": "IMPROVED_NECROMANCY",
+        "subtype": "creature.rfgcFleshGolem",
+        "val": 600,
+        "addInfo": 0,
+        "propagator": "HERO"
+      },
+      "magicResistance": {
+        "type": "SPELL_DAMAGE_REDUCTION",
+        "subtype": "spellSchool.any",
+        "val": 25
+      }
+    },
+    "stackExperience": [
+      {
+        "bonus": {
+          "subtype": "attack",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "bonus": {
+          "subtype": "defence",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "bonus": {
+          "subtype": "creatureDamageBoth",
+          "type": "CREATURE_DAMAGE"
+        },
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "bonus": {
+          "valueType": "PERCENT_TO_BASE",
+          "type": "STACK_HEALTH"
+        },
+        "values": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35,
+          40,
+          45,
+          50
+        ]
+      },
+      {
+        "bonus": {
+          "type": "STACKS_SPEED"
+        },
+        "values": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          3,
+          3
+        ]
+      },
+      {
+        "bonus": {
+          "subtype": "spellSchool.any",
+          "type": "SPELL_DAMAGE_REDUCTION"
+        },
+        "values": [
+          25,
+          30,
+          35,
+          40,
+          45,
+          50,
+          55,
+          60,
+          65,
+          75
+        ]
+      },
+      {
+        "bonus": {
+          "type": "BATTLE_EVENT_TRIGGER",
+          "subtype": "enchanted",
+          "addInfo": {
+            "spell": "airShield"
+          }
+        },
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          2,
+          2,
+          3
+        ]
+      }
+    ]
+  }
+}
