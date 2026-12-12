@@ -20,5 +20,9 @@
 	"czech": {
 		"name": "Útočiště – podpora HotA",
 		"description": "Zapni tento submod, pokud hraješ s rozšířením Horn of the Abyss."
+	},
+	"polish": {
+		"name": "Kompatybilność z HotA",
+		"description": "Włącz ten submod, jeśli grasz z dodatkiem Horn of the Abyss/Róg otchłani."
 	}
 }

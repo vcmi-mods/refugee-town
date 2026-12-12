@@ -12,5 +12,9 @@
 	"czech": {
 		"name": "Útočiště – alternativní hudba",
 		"description": "Nahradí hudební motiv města Útočiště motivem používaným ve verzích 0.1–0.7."
+	},
+	"polish": {
+		"name": "Alternatywny motyw muzyczny Enklawy",
+		"description": "Zastępuje motyw muzyczny Enklawy motywem używanym w wersjach 0.1–0.7."
 	}
 }

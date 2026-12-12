@@ -190,6 +190,18 @@ jobs:
           done
           exit "$failed"
 
+      - name: Export isolated Refugee localization evidence
+        if: env.VCMI_VERSION != ''
+        run: python3 .github/export_refugee_localization.py
+
+      - name: Upload Refugee localization evidence
+        if: ${{ always() && env.VCMI_VERSION != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: refugee-localization-evidence
+          path: ${{ runner.temp }}/refugee-localization
+          if-no-files-found: warn
+
       # Single commit so generated translations, exported metadata and migrated
       # descriptions all persist. always() so they are committed even if the
       # dummy-run above fails. add-and-commit is a no-op when nothing changed.

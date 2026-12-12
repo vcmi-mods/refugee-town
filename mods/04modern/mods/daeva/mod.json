@@ -15,5 +15,9 @@
 	"czech": {
 		"name": "Útočiště – jednotka: Déva",
 		"description": "Tento submod přidává novou banku jednotek střeženou džiny a efríty. Podle počtu stráží můžeš získat mocnou jednotku zvanou Déva."
+	},
+	"polish": {
+		"name": "Stworzenia Enklawy: Daeva",
+		"description": "Ten submod dodaje nowy bank stworzeń, którego strzegą Dżiny i Ifryty. W zależności od liczby strażników możesz otrzymać w nagrodę potężne stworzenie zwane Daevą."
 	}
 }

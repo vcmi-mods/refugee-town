@@ -1,0 +1,16 @@
+{
+	"mod.04modern.alternatemusic.description": "Zastępuje motyw muzyczny Enklawy motywem używanym w wersjach 0.1–0.7.",
+	"mod.04modern.alternatemusic.name": "Alternatywny motyw muzyczny Enklawy",
+	"mod.04modern.bhemnesh.description": "Ten submod włącza Bhemnesha, bohatera Enklawy ze specjalizacją przypominającą Nekromancję, który potrafi wskrzeszać mięsne golemy.",
+	"mod.04modern.bhemnesh.name": "Bohaterowie Enklawy: Bhemnesh",
+	"mod.04modern.daeva.description": "Ten submod dodaje nowy bank stworzeń, którego strzegą Dżiny i Ifryty. W zależności od liczby strażników możesz otrzymać w nagrodę potężne stworzenie zwane Daevą.",
+	"mod.04modern.daeva.name": "Stworzenia Enklawy: Daeva",
+	"mod.04modern.description": "Enklawa to nowa frakcja stworzona przez Yuyę i inspirowana Neutralnym Miastem w WoG oraz obiektem H3 - Obozem Uchodźców. Wspólnym punktem zebranych stworzeń jest brak przynależności do żadnej frakcji. W związku z tym zamysł na miasto wykorzystuje różne koncepty powiązane z wędrówkami stworzeń, różnorodnością gatunkową oraz prowizorycznymi powiązaniami. W mieście można także odnaleźć inspiracje mitologiami Mezopotamii/Sumerów/Akkadian. Oficjalny temat na forum VCMI https://forum.vcmi.eu/t/new-town-mod-refugee/5002",
+	"mod.04modern.hota.description": "Włącz ten submod, jeśli grasz z dodatkiem Horn of the Abyss/Róg otchłani.",
+	"mod.04modern.hota.name": "Kompatybilność z HotA",
+	"mod.04modern.name": "04 – Modern (1.30)",
+	"mod.04modern.shapeshifters.description": "Ten submod dodaje zupełnie nowe neutralne stworzenie: Zmiennokształtnego. Stworzenie to przemienia się w różne znane stworzenia. Zachowaj ostrożność podczas atakowania potworów na mapie przygody.",
+	"mod.04modern.shapeshifters.name": "Stworzenia Enklawy: Zmiennokształtny (jednostka neutralna)",
+	"mod.description": "Cztery grywalne historyczne edycje Enklawy autorstwa Yuyi Noboru i społeczności VCMI. Modern (1.30) jest włączona domyślnie; włącz tylko jedną edycję. Kolekcja zawiera encyklopedię stworzeń, opcjonalną kompatybilność z balansem HotA oraz historyczne mechaniki doświadczenia jednostek. Rozpocznij nową grę: zapisy sprzed kolekcji są niekompatybilne.",
+	"mod.name": "Enklawa – Legacy Collection"
+}

@@ -16,5 +16,9 @@
   "czech": {
     "name": "Útočiště – jednotka: Měňavci (neutrální)",
     "description": "Tento submod přidává novou neutrální jednotku: měňavce. Tato jednotka se proměňuje v různé původní jednotky, proto buď opatrný při útoku na nestvůry na mapě dobrodružství."
+  },
+  "polish": {
+    "name": "Stworzenia Enklawy: Zmiennokształtny (jednostka neutralna)",
+    "description": "Ten submod dodaje zupełnie nowe neutralne stworzenie: Zmiennokształtnego. Stworzenie to przemienia się w różne znane stworzenia. Zachowaj ostrożność podczas atakowania potworów na mapie przygody."
   }
 }

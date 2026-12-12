@@ -1,0 +1,10 @@
+{
+	"mod.02renaissance.description": "边荒",
+	"mod.02renaissance.name": "02 – Renaissance (0.8.5)",
+	"mod.03reborn.description": "边荒",
+	"mod.03reborn.name": "03 – Reborn (1.0)",
+	"mod.04modern.description": "边荒的灵感来自WoG的中立城（Neutral）和《英雄无敌III》的难民营，主要兵种基于《英雄无敌III》中的中立生物。因此，这个城镇包含了游牧民族，多种族混编和临时解决方案等等概念，并借鉴了美索不达米亚/苏美尔/阿卡德神话的元素。该模组由Yuya所创作。https://forum.vcmi.eu/t/new-town-mod-refugee/5002",
+	"mod.04modern.name": "04 – Modern (1.30)",
+	"mod.description": "由 Yuya Noboru 和 VCMI 社区制作的边荒四个可游玩的历史版本。默认启用 Modern（1.30）；请只启用一个版本。包含生物百科、可选的 HotA 平衡兼容功能及历史版本的部队经验机制。请开始新游戏：合集发布前的存档不兼容。",
+	"mod.name": "边荒 – Legacy Collection"
+}

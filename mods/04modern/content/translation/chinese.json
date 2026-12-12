@@ -269,7 +269,5 @@
 	"spell.refugee-town.04modern.rfgsSiguP.description.basic": "降低被选中敌军的运气和士气。",
 	"spell.refugee-town.04modern.rfgsSiguP.description.expert": "降低所有敌军的运气和士气，效果是初级的2倍。",
 	"spell.refugee-town.04modern.rfgsSiguP.description.none": "降低被选中敌军的运气和士气。",
-	"spell.refugee-town.04modern.rfgsSiguP.name": "福波斯的惊恐",
-	"mod.name": "边荒",
-	"mod.description": "边荒的灵感来自WoG的中立城（Neutral）和《英雄无敌III》的难民营，主要兵种基于《英雄无敌III》中的中立生物。因此，这个城镇包含了游牧民族，多种族混编和临时解决方案等等概念，并借鉴了美索不达米亚/苏美尔/阿卡德神话的元素。该模组由Yuya所创作。https://forum.vcmi.eu/t/new-town-mod-refugee/5002"
+	"spell.refugee-town.04modern.rfgsSiguP.name": "福波斯的惊恐"
 }

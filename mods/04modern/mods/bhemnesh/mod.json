@@ -15,5 +15,9 @@
 	"czech": {
 		"name": "Útočiště – hrdina: Bhemnesh",
 		"description": "Tento submod zpřístupní Bhemneshe, hrdinu Útočiště se specializací podobnou nekromancii, která oživuje padlé nepřátele jako sešité golemy."
+	},
+	"polish": {
+		"name": "Bohaterowie Enklawy: Bhemnesh",
+		"description": "Ten submod włącza Bhemnesha, bohatera Enklawy ze specjalizacją przypominającą Nekromancję, który potrafi wskrzeszać mięsne golemy."
 	}
 }

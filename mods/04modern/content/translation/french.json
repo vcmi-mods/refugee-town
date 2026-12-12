@@ -101,7 +101,5 @@
 	"faction.refugee-town.04modern.refugee.randomName.7": "Le campement",
 	"faction.refugee-town.04modern.refugee.randomName.8": "La clique",
 	"faction.refugee-town.04modern.refugee.randomName.9": "La bande",
-	"spell.refugee-town.04modern.rfgsMoat.name": "Fossé",
-	"mod.name": "Réfugiés",
-	"mod.description": "Réfugiés est une ville créée par Yuya qui s'inspire de la ville neutre de WoG, ainsi que des camps de réfugiés d'Heroes 3. Le point commun de ses créatures est leur non-appartenance aux autres factions. Ainsi, ce château arbore des concepts tels que le nomadisme, les armées hétéroclites et les solutions de fortune. La ville reprend également des éléments des mythologies mésopotamiennes, sumériennes et akkadiennes. Forum officiel VCMI https://forum.vcmi.eu/t/new-town-mod-refugee/5002"
+	"spell.refugee-town.04modern.rfgsMoat.name": "Fossé"
 }

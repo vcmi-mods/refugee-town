@@ -216,7 +216,5 @@
 	"mapObject.refugee-town.04modern.creatureGeneratorCommon.rfgDwelling6B.name": "Пещера черепов",
 	"mapObject.refugee-town.04modern.creatureGeneratorCommon.rfgDwelling7.name": "Ртутное озеро",
 	"mapObject.refugee-town.04modern.creatureGeneratorCommon.rfgDwelling7B.name": "Дверь в ад",
-	"mapObject.refugee-town.04modern.daeva.creatureBank.rfgaDaevasBank.name": "Мистическая лампа",
-	"mod.name": "Город беженцев",
-	"mod.description": "Refugee Town — это новый город, созданный Yuya, который черпает вдохновение из Neutral Town из WoG и Refugee Camp из Heroes3. Общей чертой его существ является их непринадлежность к другим фракциям. Таким образом, этот замок воплощает такие концепции, как кочевой образ жизни, разношерстные армии и импровизированные решения. Город также берет элементы из месопотамской/шумерской/аккадской мифологии. Официальный форум VCMI https://forum.vcmi.eu/t/new-town-mod-refugee/5002"
+	"mapObject.refugee-town.04modern.daeva.creatureBank.rfgaDaevasBank.name": "Мистическая лампа"
 }
