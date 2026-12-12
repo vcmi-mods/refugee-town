@@ -1,33 +1,33 @@
 {
-  "refugee-town.01origins:rfgKiana": {
-    "specialty": {
-      "stepSize": 30,
-      "creatureLevel": 5
-    }
-  },
-  "refugee-town.01origins:rfgAreman": {
-    "specialty": {
-      "stepSize": 20
-    }
-  },
-  "refugee-town.01origins:rfgMahyar": {
-    "specialty": {
-      "stepSize": 20
-    }
-  },
-  "refugee-town.01origins:rfgMithra": {
-    "specialty": {
-      "stepSize": 20
-    }
-  },
-  "refugee-town.01origins:rfgAzar": {
-    "specialty": {
-      "stepSize": 20
-    }
-  },
-  "refugee-town.01origins:rfgReza": {
-    "specialty": {
-      "stepSize": 20
-    }
-  }
+	"refugee-town.01origins:rfgKiana" : {
+		"specialty" : {
+			"stepSize" : 30,
+			"creatureLevel" : 5
+		}
+	},
+	"refugee-town.01origins:rfgAreman" : {
+		"specialty" : {
+			"stepSize" : 20
+		}
+	},
+	"refugee-town.01origins:rfgMahyar" : {
+		"specialty" : {
+			"stepSize" : 20
+		}
+	},
+	"refugee-town.01origins:rfgMithra" : {
+		"specialty" : {
+			"stepSize" : 20
+		}
+	},
+	"refugee-town.01origins:rfgAzar" : {
+		"specialty" : {
+			"stepSize" : 20
+		}
+	},
+	"refugee-town.01origins:rfgReza" : {
+		"specialty" : {
+			"stepSize" : 20
+		}
+	}
 }

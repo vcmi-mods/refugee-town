@@ -1,30 +1,50 @@
 {
-	"rfgAreman" :{
-		"class" :				"rfgWanderer",
-		"female" :				false,
-		"images" :{
-			"specialtySmall" :	"refugee/heroes/specs/spec-rfgNomad-small.png",
-			"specialtyLarge" :	"refugee/heroes/specs/spec-rfgNomad-large.png",
-			"small" : 			"refugee/heroes/portraits/rfgm1-small.png",
-			"large" : 			"refugee/heroes/portraits/rfgm1-large.png"},
+	"rfgAreman" : {
+		"class" : "rfgWanderer",
+		"female" : false,
+		"images" : {
+			"specialtySmall" : "refugee/heroes/specs/spec-rfgNomad-small.png",
+			"specialtyLarge" : "refugee/heroes/specs/spec-rfgNomad-large.png",
+			"small" : "refugee/heroes/portraits/rfgm1-small.png",
+			"large" : "refugee/heroes/portraits/rfgm1-large.png"
+		},
 
-		"army" :[
-				{ "creature":	"rfgRogue",	"min":	3,	"max" :	7 },
-				{ "creature":	"rfgNomad",	"min":	2,	"max" :	5 }],
+		"army" : [
+			{
+				"creature" : "rfgRogue",
+				"min" : 3,
+				"max" : 7
+			},
+			{
+				"creature" : "rfgNomad",
+				"min" : 2,
+				"max" : 5
+			}
+		],
 
-		"skills" :[
-				{ "level" :		"basic",	"skill" :	"logistics" },
-				{ "level" :		"basic",	"skill" :	"luck" }],
+		"skills" : [
+			{
+				"level" : "basic",
+				"skill" : "logistics"
+			},
+			{
+				"level" : "basic",
+				"skill" : "luck"
+			}
+		],
 
-		"specialty" :{			"creature" : "rfgBoar"},
+		"specialty" : {
+			"creature" : "rfgBoar"
+		},
 
-		"texts":{
-			"name" :			"Areman",
-			"biography" :		"Areman, under construction...",
-			"specialty" :{
-				"name" :		"Nomad",
-				"tooltip" :		"",
-				"description" :	"{Nomad}\r\n\r\nIncreases the Attack and Defense skills of any Boar or Nomad for each level attained after 5th level."
-		}}
+		"texts" : {
+			"name" : "Areman",
+			"biography" : "Areman, under construction...",
+			"specialty" : {
+				"name" : "Nomad",
+				"tooltip" : "",
+				"description" : "{Nomad}\r\n\r\nIncreases the Attack and Defense skills of any Boar or Nomad for each level attained after 5th level."
+			}
+		}
 	}
 }

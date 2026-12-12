@@ -1,144 +1,144 @@
 {
-	"rfgcAngraMainyu": {
-		"name": {
-			"plural": "Angra Mainyu",
-			"singular": "Angra Mainyu"
+	"rfgcAngraMainyu" : {
+		"name" : {
+			"plural" : "Angra Mainyu",
+			"singular" : "Angra Mainyu"
 		},
-		"advMapAmount": {
-			"min": 4,
-			"max": 10
+		"advMapAmount" : {
+			"min" : 4,
+			"max" : 10
 		},
-		"faction": "refugee",
-		"upgrades": [
+		"faction" : "refugee",
+		"upgrades" : [
 			"rfgcAhriman"
 		],
-		"level": 7,
-		"attack": 17,
-		"defense": 23,
-		"damage": {
-			"min": 30,
-			"max": 40
+		"level" : 7,
+		"attack" : 17,
+		"defense" : 23,
+		"damage" : {
+			"min" : 30,
+			"max" : 40
 		},
-		"hitPoints": 180,
-		"speed": 14,
-		"growth": 1,
-		"fightValue": 3759,
-		"aiValue": 4465,
-		"cost": {
-			"gold": 3333,
-			"sulfur": 1
+		"hitPoints" : 180,
+		"speed" : 14,
+		"growth" : 1,
+		"fightValue" : 3759,
+		"aiValue" : 4465,
+		"cost" : {
+			"gold" : 3333,
+			"sulfur" : 1
 		},
-		"doubleWide": false,
-		"graphics": {
-			"animationTime": {
-				"attack": 1,
-				"idle": 10,
-				"walk": 1
+		"doubleWide" : false,
+		"graphics" : {
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
 			},
-			"animation": "creatures/battle/RFGCL7L.def",
-			"map": "creatures/map/AVWREFG13.def",
-			"iconSmall": "creatures/icons/RFGC7L-PS.png",
-			"iconLarge": "creatures/icons/RFGC7L-PB.png",
-			"timeBetweenFidgets": 1
+			"animation" : "creatures/battle/RFGCL7L.def",
+			"map" : "creatures/map/AVWREFG13.def",
+			"iconSmall" : "creatures/icons/RFGC7L-PS.png",
+			"iconLarge" : "creatures/icons/RFGC7L-PB.png",
+			"timeBetweenFidgets" : 1
 		},
-		"sound": {
-			"attack": "ANGLATTK.wav",
-			"defend": "creatures/AHRIMANDFND.wav",
-			"killed": "creatures/AHRIMANKILL.wav",
-			"move": "ANGLMOVE.wav",
-			"wince": "creatures/AHRIMANWNCE.wav"
+		"sound" : {
+			"attack" : "ANGLATTK.wav",
+			"defend" : "creatures/AHRIMANDFND.wav",
+			"killed" : "creatures/AHRIMANKILL.wav",
+			"move" : "ANGLMOVE.wav",
+			"wince" : "creatures/AHRIMANWNCE.wav"
 		},
-		"abilities": {
-			"flying": {
-				"type": "FLYING",
-				"subtype": "movementFlying"
+		"abilities" : {
+			"flying" : {
+				"type" : "FLYING",
+				"subtype" : "movementFlying"
 			},
-			"immuneToMind": {
-				"type": "MIND_IMMUNITY"
+			"immuneToMind" : {
+				"type" : "MIND_IMMUNITY"
 			},
-			"fearless": {
-				"type": "FEARFUL",
-				"valueType": "AT_MOST",
-				"val": 0,
-				"description": "Immune to Fear."
+			"fearless" : {
+				"type" : "FEARFUL",
+				"valueType" : "AT_MOST",
+				"val" : 0,
+				"description" : "Immune to Fear."
 			},
-			"strikeFirst": {
-				"type": "FIRST_STRIKE"
+			"strikeFirst" : {
+				"type" : "FIRST_STRIKE"
 			},
-			"selfMorale": {
-				"type": "MORALE",
-				"val": 1,
-				"valueType": "AT_LEAST"
+			"selfMorale" : {
+				"type" : "MORALE",
+				"val" : 1,
+				"valueType" : "AT_LEAST"
 			},
-			"selfLuck": {
-				"type": "LUCK",
-				"val": 1,
-				"valueType": "AT_LEAST"
+			"selfLuck" : {
+				"type" : "LUCK",
+				"val" : 1,
+				"valueType" : "AT_LEAST"
 			},
-			"descreaseLuck": {
-				"type": "LUCK",
-				"val": -1,
-				"stacking": "Ahrimans",
-				"propagator": "BATTLE_WIDE",
-				"propagationUpdater": "BONUS_OWNER_UPDATER",
-				"limiters": [
+			"descreaseLuck" : {
+				"type" : "LUCK",
+				"val" : -1,
+				"stacking" : "Ahrimans",
+				"propagator" : "BATTLE_WIDE",
+				"propagationUpdater" : "BONUS_OWNER_UPDATER",
+				"limiters" : [
 					"OPPOSITE_SIDE"
 				]
 			},
-			"descreaseMorale": {
-				"type": "MORALE",
-				"val": -1,
-				"stacking": "Ahrimans",
-				"propagator": "BATTLE_WIDE",
-				"propagationUpdater": "BONUS_OWNER_UPDATER",
-				"limiters": [
+			"descreaseMorale" : {
+				"type" : "MORALE",
+				"val" : -1,
+				"stacking" : "Ahrimans",
+				"propagator" : "BATTLE_WIDE",
+				"propagationUpdater" : "BONUS_OWNER_UPDATER",
+				"limiters" : [
 					"OPPOSITE_SIDE"
 				]
 			},
-			"castGottesbriefe": {
-				"type": "SPELL_AFTER_ATTACK",
-				"subtype": "spell.rfgsSigu",
-				"val": 33,
-				"addInfo": [
+			"castGottesbriefe" : {
+				"type" : "SPELL_AFTER_ATTACK",
+				"subtype" : "spell.rfgsSigu",
+				"val" : 33,
+				"addInfo" : [
 					2,
 					2
 				]
 			},
-			"castHolyBreaker": {
-				"type": "SPELL_AFTER_ATTACK",
-				"subtype": "spell.rfgsHolybreaker",
-				"val": 100,
-				"addInfo": [
+			"castHolyBreaker" : {
+				"type" : "SPELL_AFTER_ATTACK",
+				"subtype" : "spell.rfgsHolybreaker",
+				"val" : 100,
+				"addInfo" : [
 					2,
 					2
 				]
 			},
-			"castSorrow": {
-				"type": "SPELL_BEFORE_ATTACK",
-				"subtype": "spell.sorrow",
-				"val": 15,
-				"addInfo": [
+			"castSorrow" : {
+				"type" : "SPELL_BEFORE_ATTACK",
+				"subtype" : "spell.sorrow",
+				"val" : 15,
+				"addInfo" : [
 					1,
 					2
 				]
 			},
-			"castMisfortune": {
-				"type": "SPELL_BEFORE_ATTACK",
-				"subtype": "spell.misfortune",
-				"val": 15,
-				"addInfo": [
+			"castMisfortune" : {
+				"type" : "SPELL_BEFORE_ATTACK",
+				"subtype" : "spell.misfortune",
+				"val" : 15,
+				"addInfo" : [
 					1,
 					2
 				]
 			}
 		},
-		"stackExperience": [
+		"stackExperience" : [
 			{
-				"bonus": {
-					"type": "PRIMARY_SKILL",
-					"subtype": "primarySkill.attack"
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "primarySkill.attack"
 				},
-				"values": [
+				"values" : [
 					1,
 					2,
 					3,
@@ -152,11 +152,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "PRIMARY_SKILL",
-					"subtype": "primarySkill.defence"
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "primarySkill.defence"
 				},
-				"values": [
+				"values" : [
 					1,
 					2,
 					3,
@@ -170,11 +170,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "CREATURE_DAMAGE",
-					"subtype": "creatureDamageMax"
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageMax"
 				},
-				"values": [
+				"values" : [
 					1,
 					2,
 					3,
@@ -188,11 +188,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "CREATURE_DAMAGE",
-					"subtype": "creatureDamageMin"
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageMin"
 				},
-				"values": [
+				"values" : [
 					1,
 					2,
 					3,
@@ -206,11 +206,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"valueType": "PERCENT_TO_BASE",
-					"type": "STACK_HEALTH"
+				"bonus" : {
+					"valueType" : "PERCENT_TO_BASE",
+					"type" : "STACK_HEALTH"
 				},
-				"values": [
+				"values" : [
 					5,
 					10,
 					15,

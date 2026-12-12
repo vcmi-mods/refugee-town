@@ -1,94 +1,185 @@
 {
-	"shapeshifterBeta":{
+	"shapeshifterBeta" : {
 		"name" : {
-			"plural" :	"Shapeshifters",
-			"singular" :"Shapeshifter"
+			"plural" : "Shapeshifters",
+			"singular" : "Shapeshifter"
 		},
 		"advMapAmount" : {
-			"min" :	2,
-			"max" :	4
+			"min" : 2,
+			"max" : 4
 		},
-		"faction":		"neutral",
-		"level" :		6,
-		"attack" :		30,
-		"defense" :		30,
-		"damage" :{		"min" : 40, "max" : 60 },
-		"hitPoints" :	350,
-		"speed" :		12,
-		"growth" :		2,
-		"fightValue" :	21580,
-		"aiValue" :		21580,
-		"cost" :{		"gold" : 12000 },
-		"doubleWide" :	true,
+		"faction" : "neutral",
+		"level" : 6,
+		"attack" : 30,
+		"defense" : 30,
+		"damage" : {
+			"min" : 40,
+			"max" : 60
+		},
+		"hitPoints" : 350,
+		"speed" : 12,
+		"growth" : 2,
+		"fightValue" : 21580,
+		"aiValue" : 21580,
+		"cost" : {
+			"gold" : 12000
+		},
+		"doubleWide" : true,
 
-		"graphics" :{
-			"animationTime" :	{ "attack" : 1, "idle" : 10, "walk" : 1 },
-			"animation" :		"shapeshifter/ShapeshifterB-Battle.def",
-			"map" :				"shapeshifter/ShapeshifterB-Map.def",
-			"iconSmall" :		"shapeshifter/ShapeshifterB-portraitSmall.png",
-			"iconLarge" :		"shapeshifter/ShapeshifterB-portraitBig.png",
-			"timeBetweenFidgets" : 1},
+		"graphics" : {
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
+			},
+			"animation" : "shapeshifter/ShapeshifterB-Battle.def",
+			"map" : "shapeshifter/ShapeshifterB-Map.def",
+			"iconSmall" : "shapeshifter/ShapeshifterB-portraitSmall.png",
+			"iconLarge" : "shapeshifter/ShapeshifterB-portraitBig.png",
+			"timeBetweenFidgets" : 1
+		},
 
-		"sound" :{
-			"attack":			"creatures/SHAPESHIFTERB-ATTK.wav",
-			"defend":			"creatures/SHAPESHIFTERB-DFND.wav",
-			"killed":			"creatures/SHAPESHIFTERB-KILL.wav",
-			"move":				"creatures/SHAPESHIFTERB-MOVE.wav",
-			"wince":			"creatures/SHAPESHIFTERB-WNCE.wav",
-			"startMoving":		"creatures/SHAPESHIFTERB-MOVESTART.wav",
-			"endMoving":		"creatures/SHAPESHIFTERB-MOVESTOP.wav"},
+		"sound" : {
+			"attack" : "creatures/SHAPESHIFTERB-ATTK.wav",
+			"defend" : "creatures/SHAPESHIFTERB-DFND.wav",
+			"killed" : "creatures/SHAPESHIFTERB-KILL.wav",
+			"move" : "creatures/SHAPESHIFTERB-MOVE.wav",
+			"wince" : "creatures/SHAPESHIFTERB-WNCE.wav",
+			"startMoving" : "creatures/SHAPESHIFTERB-MOVESTART.wav",
+			"endMoving" : "creatures/SHAPESHIFTERB-MOVESTOP.wav"
+		},
 
-		"abilities":{
-			"nonliving":{		"type":	"NON_LIVING"},
-			"jousting" :{		"type":	"JOUSTING"},
-			"immuneToMind":{	"type" :"MIND_IMMUNITY"},
-			"extraRetaliation":{"type" :"ADDITIONAL_RETALIATION",	"val" :1},
-			"reduceDefence" :{	"type" :"ENEMY_DEFENCE_REDUCTION",	"val" :60},
-			"petrification":{	"type" :"SPELL_AFTER_ATTACK",		"subtype" :"spell.stoneGaze",	"val" :20,	"addInfo" :[0,2]},
-			"spellResurrect" :{	"type" :"SPELLCASTER",				"subtype":"spell.resurrection",	"val":3},
-			"spellPower" :{		"type" :"CREATURE_SPELL_POWER",		"val" :100},
-			"spellPoints" :{	"type" :"CASTS",					"val" :1}
+		"abilities" : {
+			"nonliving" : {
+				"type" : "NON_LIVING"
+			},
+			"jousting" : {
+				"type" : "JOUSTING"
+			},
+			"immuneToMind" : {
+				"type" : "MIND_IMMUNITY"
+			},
+			"extraRetaliation" : {
+				"type" : "ADDITIONAL_RETALIATION",
+				"val" : 1
+			},
+			"reduceDefence" : {
+				"type" : "ENEMY_DEFENCE_REDUCTION",
+				"val" : 60
+			},
+			"petrification" : {
+				"type" : "SPELL_AFTER_ATTACK",
+				"subtype" : "spell.stoneGaze",
+				"val" : 20,
+				"addInfo" : [
+					0,
+					2
+				]
+			},
+			"spellResurrect" : {
+				"type" : "SPELLCASTER",
+				"subtype" : "spell.resurrection",
+				"val" : 3
+			},
+			"spellPower" : {
+				"type" : "CREATURE_SPELL_POWER",
+				"val" : 100
+			},
+			"spellPoints" : {
+				"type" : "CASTS",
+				"val" : 1
+			}
 		},
 		"stackExperience" : [
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "PRIMARY_SKILL",
 					"subtype" : "primarySkill.attack"
 				},
-				"values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ]
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "PRIMARY_SKILL",
 					"subtype" : "primarySkill.defence"
 				},
-				"values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ]
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "CREATURE_DAMAGE",
 					"subtype" : "creatureDamageMax"
 				},
-				"values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ]
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "CREATURE_DAMAGE",
 					"subtype" : "creatureDamageMin"
 				},
-				"values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ]
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"valueType" : "PERCENT_TO_BASE",
 					"type" : "STACK_HEALTH"
 				},
-				"values" : [ 5, 10, 15, 20, 25, 30, 35, 40, 45, 50 ]
+				"values" : [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
 			}
 		]
 	}

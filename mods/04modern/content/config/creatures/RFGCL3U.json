@@ -1,216 +1,216 @@
 {
-  "core:nomad": {
-    "name": {
-      "plural": "Nomads",
-      "singular": "Nomad"
-    },
-    "advMapAmount": {
-      "min": 12,
-      "max": 20
-    },
-    "faction": "refugee",
-    "level": 3,
-    "attack": 9,
-    "defense": 8,
-    "damage": {
-      "min": 2,
-      "max": 6
-    },
-    "hitPoints": 30,
-    "speed": 7,
-    "growth": 7,
-    "horde": 4,
-    "fightValue": 285,
-    "aiValue": 345,
-    "cost": {
-      "gold": 200
-    },
-    "doubleWide": true,
-    "graphics": {
-      "animationTime": {
-        "attack": 1,
-        "idle": 10,
-        "walk": 1
-      },
-      "animation": "creatures/RFGCB-L3U.def",
-      "map": "creatures/RFGCA-L3U.def",
-      "iconSmall": "icons/RFGC3U-PS.png",
-      "iconLarge": "icons/RFGC3U-PB.png",
-      "timeBetweenFidgets": 1
-    },
-    "sound": {
-      "attack": "NMADATTK.wav",
-      "defend": "NMADDFND.wav",
-      "killed": "NMADKILL.wav",
-      "move": "NMADMOVE.wav",
-      "wince": "NMADWNCE.wav"
-    },
-    "abilities": {
-      "sandWalker": {
-        "type": "NO_TERRAIN_PENALTY",
-        "subtype": "sand",
-        "propagator": "HERO"
-      }
-    },
-    "stackExperience": [
-      {
-        "bonus": {
-          "subtype": "attack",
-          "type": "PRIMARY_SKILL"
-        },
-        "values": [
-          1,
-          1,
-          2,
-          2,
-          3,
-          3,
-          4,
-          4,
-          5,
-          5
-        ]
-      },
-      {
-        "bonus": {
-          "subtype": "defence",
-          "type": "PRIMARY_SKILL"
-        },
-        "values": [
-          1,
-          1,
-          2,
-          2,
-          3,
-          3,
-          4,
-          4,
-          5,
-          5
-        ]
-      },
-      {
-        "bonus": {
-          "subtype": "creatureDamageMax",
-          "type": "CREATURE_DAMAGE"
-        },
-        "values": [
-          0,
-          1,
-          1,
-          2,
-          2,
-          3,
-          3,
-          4,
-          4,
-          5
-        ]
-      },
-      {
-        "bonus": {
-          "subtype": "creatureDamageMin",
-          "type": "CREATURE_DAMAGE"
-        },
-        "values": [
-          0,
-          1,
-          1,
-          2,
-          2,
-          3,
-          3,
-          4,
-          4,
-          5
-        ]
-      },
-      {
-        "bonus": {
-          "valueType": "PERCENT_TO_BASE",
-          "type": "STACK_HEALTH"
-        },
-        "values": [
-          5,
-          10,
-          15,
-          20,
-          25,
-          30,
-          35,
-          40,
-          45,
-          50
-        ]
-      },
-      {
-        "bonus": {
-          "type": "STACKS_SPEED"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          2
-        ]
-      },
-      {
-        "bonus": {
-          "type": "RETURN_AFTER_STRIKE"
-        },
-        "values": [
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false
-        ]
-      },
-      {
-        "bonus": {
-          "type": "DOUBLE_DAMAGE_CHANCE"
-        },
-        "values": [
-          0,
-          0,
-          2,
-          5,
-          7,
-          10,
-          12,
-          15,
-          17,
-          20
-        ]
-      },
-      {
-        "bonus": {
-          "type": "JOUSTING"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          0,
-          1,
-          2,
-          3,
-          4,
-          5,
-          8
-        ]
-      }
-    ]
-  }
+	"core:nomad" : {
+		"name" : {
+			"plural" : "Nomads",
+			"singular" : "Nomad"
+		},
+		"advMapAmount" : {
+			"min" : 12,
+			"max" : 20
+		},
+		"faction" : "refugee",
+		"level" : 3,
+		"attack" : 9,
+		"defense" : 8,
+		"damage" : {
+			"min" : 2,
+			"max" : 6
+		},
+		"hitPoints" : 30,
+		"speed" : 7,
+		"growth" : 7,
+		"horde" : 4,
+		"fightValue" : 285,
+		"aiValue" : 345,
+		"cost" : {
+			"gold" : 200
+		},
+		"doubleWide" : true,
+		"graphics" : {
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
+			},
+			"animation" : "creatures/RFGCB-L3U.def",
+			"map" : "creatures/RFGCA-L3U.def",
+			"iconSmall" : "icons/RFGC3U-PS.png",
+			"iconLarge" : "icons/RFGC3U-PB.png",
+			"timeBetweenFidgets" : 1
+		},
+		"sound" : {
+			"attack" : "NMADATTK.wav",
+			"defend" : "NMADDFND.wav",
+			"killed" : "NMADKILL.wav",
+			"move" : "NMADMOVE.wav",
+			"wince" : "NMADWNCE.wav"
+		},
+		"abilities" : {
+			"sandWalker" : {
+				"type" : "NO_TERRAIN_PENALTY",
+				"subtype" : "sand",
+				"propagator" : "HERO"
+			}
+		},
+		"stackExperience" : [
+			{
+				"bonus" : {
+					"subtype" : "attack",
+					"type" : "PRIMARY_SKILL"
+				},
+				"values" : [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "defence",
+					"type" : "PRIMARY_SKILL"
+				},
+				"values" : [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "creatureDamageMax",
+					"type" : "CREATURE_DAMAGE"
+				},
+				"values" : [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "creatureDamageMin",
+					"type" : "CREATURE_DAMAGE"
+				},
+				"values" : [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus" : {
+					"valueType" : "PERCENT_TO_BASE",
+					"type" : "STACK_HEALTH"
+				},
+				"values" : [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACKS_SPEED"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "RETURN_AFTER_STRIKE"
+				},
+				"values" : [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "DOUBLE_DAMAGE_CHANCE"
+				},
+				"values" : [
+					0,
+					0,
+					2,
+					5,
+					7,
+					10,
+					12,
+					15,
+					17,
+					20
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "JOUSTING"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					8
+				]
+			}
+		]
+	}
 }

@@ -1,49 +1,49 @@
 {
-	"rfgAran": {
-		"class": "rfgEnchanter",
-		"female": true,
-		"images": {
-			"specialtySmall": "refugee/heroes/specs/spec-mysticism-small.png",
-			"specialtyLarge": "refugee/heroes/specs/spec-mysticism-large.png",
-			"small": "refugee/heroes/portraits/rfgf4-small.png",
-			"large": "refugee/heroes/portraits/rfgf4-large.png"
+	"rfgAran" : {
+		"class" : "rfgEnchanter",
+		"female" : true,
+		"images" : {
+			"specialtySmall" : "refugee/heroes/specs/spec-mysticism-small.png",
+			"specialtyLarge" : "refugee/heroes/specs/spec-mysticism-large.png",
+			"small" : "refugee/heroes/portraits/rfgf4-small.png",
+			"large" : "refugee/heroes/portraits/rfgf4-large.png"
 		},
-		"army": [
+		"army" : [
 			{
-				"creature": "rfgRogue",
-				"min": 5,
-				"max": 9
+				"creature" : "rfgRogue",
+				"min" : 5,
+				"max" : 9
 			},
 			{
-				"creature": "rfgBoar",
-				"min": 3,
-				"max": 9
+				"creature" : "rfgBoar",
+				"min" : 3,
+				"max" : 9
 			}
 		],
-		"skills": [
+		"skills" : [
 			{
-				"level": "basic",
-				"skill": "mysticism"
+				"level" : "basic",
+				"skill" : "mysticism"
 			},
 			{
-				"level": "basic",
-				"skill": "intelligence"
+				"level" : "basic",
+				"skill" : "intelligence"
 			}
 		],
-		"spellbook": [
+		"spellbook" : [
 			"blind"
 		],
-		"specialty": {
-			"secondary": "mysticism",
-			"stepSize": 5
+		"specialty" : {
+			"secondary" : "mysticism",
+			"stepSize" : 5
 		},
-		"texts": {
-			"name": "Aran",
-			"biography": "Aran, under construction...",
-			"specialty": {
-				"name": "Mysticism",
-				"tooltip": "speciality : Mysticism",
-				"description": "{Mysticism}\r\n\r\nReceives a 5% per level bonus to Mysticism skill."
+		"texts" : {
+			"name" : "Aran",
+			"biography" : "Aran, under construction...",
+			"specialty" : {
+				"name" : "Mysticism",
+				"tooltip" : "speciality : Mysticism",
+				"description" : "{Mysticism}\r\n\r\nReceives a 5% per level bonus to Mysticism skill."
 			}
 		}
 	}

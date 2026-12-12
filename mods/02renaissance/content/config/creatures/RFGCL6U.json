@@ -1,275 +1,275 @@
 {
-  "rfgcHorseBlack": {
-    "name": {
-      "plural": "Nightmares",
-      "singular": "Nightmare"
-    },
-    "advMapAmount": {
-      "min": 5,
-      "max": 10
-    },
-    "faction": "refugee",
-    "level": 6,
-    "attack": 18,
-    "defense": 16,
-    "damage": {
-      "min": 20,
-      "max": 24
-    },
-    "hitPoints": 110,
-    "speed": 9,
-    "growth": 2,
-    "fightValue": 1833,
-    "aiValue": 2520,
-    "cost": {
-      "gold": 1500
-    },
-    "doubleWide": true,
-    "graphics": {
-      "animationTime": {
-        "attack": 1,
-        "idle": 10,
-        "walk": 1
-      },
-      "animation": "creatures/battle/RFGCL6U.def",
-      "map": "creatures/map/AVWREFG12.def",
-      "iconSmall": "creatures/icons/RFGC6U-PS.png",
-      "iconLarge": "creatures/icons/RFGC6U-PB.png",
-      "timeBetweenFidgets": 2
-    },
-    "sound": {
-      "attack": "WUNCATTK.wav",
-      "defend": "WUNCDFND.wav",
-      "killed": "WUNCKILL.wav",
-      "move": "WUNCMOVE.wav",
-      "shoot": "WUNCSHOT.wav",
-      "wince": "WUNCWNCE.wav"
-    },
-    "abilities": {
-      "fireShield": {
-        "type": "BATTLE_EVENT_TRIGGER",
-        "val": 30,
-        "subtype": "fireShield",
-        "stacking": "fireShield"
-      },
-      "fireBreath": {
-        "type": "TWO_HEX_ATTACK_BREATH"
-      },
-      "immuneToFire": {
-        "type": "SPELL_SCHOOL_IMMUNITY",
-        "subtype": "fire"
-      },
-      "immuneToMind": {
-        "type": "MIND_IMMUNITY"
-      },
-      "deathStare": {
-        "type": "BATTLE_EVENT_TRIGGER",
-        "subtype": "deathStare",
-        "addInfo": {
-          "situation": "melee"
-        },
-        "stacking": "refugeeRenaissanceNightmareDeathStare",
-        "val": 10
-      },
-      "castCurse": {
-        "type": "SPELL_BEFORE_ATTACK",
-        "subtype": "spell.curse",
-        "val": 20,
-        "addInfo": [
-          2,
-          2
-        ]
-      }
-    },
-    "stackExperience": [
-      {
-        "bonus": {
-          "type": "PRIMARY_SKILL",
-          "subtype": "primarySkill.attack"
-        },
-        "values": [
-          1,
-          2,
-          3,
-          4,
-          4,
-          5,
-          6,
-          7,
-          8,
-          9
-        ]
-      },
-      {
-        "bonus": {
-          "type": "PRIMARY_SKILL",
-          "subtype": "primarySkill.defence"
-        },
-        "values": [
-          1,
-          2,
-          2,
-          3,
-          4,
-          5,
-          6,
-          7,
-          8,
-          9
-        ]
-      },
-      {
-        "bonus": {
-          "type": "CREATURE_DAMAGE",
-          "subtype": "creatureDamageMax"
-        },
-        "values": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          7,
-          8,
-          8,
-          9
-        ]
-      },
-      {
-        "bonus": {
-          "type": "CREATURE_DAMAGE",
-          "subtype": "creatureDamageMin"
-        },
-        "values": [
-          0,
-          1,
-          2,
-          3,
-          4,
-          5,
-          5,
-          6,
-          7,
-          8
-        ]
-      },
-      {
-        "bonus": {
-          "type": "STACK_HEALTH",
-          "valueType": "PERCENT_TO_BASE"
-        },
-        "values": [
-          5,
-          10,
-          15,
-          20,
-          25,
-          30,
-          35,
-          40,
-          45,
-          50
-        ]
-      },
-      {
-        "bonus": {
-          "type": "STACKS_SPEED"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          2
-        ]
-      },
-      {
-        "bonus": {
-          "type": "BATTLE_EVENT_TRIGGER",
-          "subtype": "deathStare",
-          "addInfo": {
-            "situation": "melee"
-          },
-          "stacking": "refugeeRenaissanceNightmareDeathStare"
-        },
-        "values": [
-          22,
-          24,
-          26,
-          28,
-          30,
-          32,
-          34,
-          36,
-          38,
-          40
-        ]
-      },
-      {
-        "bonus": {
-          "type": "ADDITIONAL_RETALIATION"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          0,
-          1,
-          1,
-          1,
-          1,
-          1,
-          2
-        ]
-      },
-      {
-        "bonus": {
-          "type": "BATTLE_EVENT_TRIGGER",
-          "subtype": "refugee-town:rankFear",
-          "val": 10,
-          "description": "Enemy living creatures have a 10% chance to freeze in fear."
-        },
-        "values": [
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          true,
-          true,
-          true,
-          true
-        ]
-      },
-      {
-        "bonus": {
-          "type": "SPELL_BEFORE_ATTACK",
-          "subtype": "spell.deathRipple",
-          "addInfo": [
-            3,
-            2
-          ]
-        },
-        "values": [
-          5,
-          10,
-          15,
-          20,
-          25,
-          30,
-          35,
-          40,
-          45,
-          50
-        ]
-      }
-    ]
-  }
+	"rfgcHorseBlack" : {
+		"name" : {
+			"plural" : "Nightmares",
+			"singular" : "Nightmare"
+		},
+		"advMapAmount" : {
+			"min" : 5,
+			"max" : 10
+		},
+		"faction" : "refugee",
+		"level" : 6,
+		"attack" : 18,
+		"defense" : 16,
+		"damage" : {
+			"min" : 20,
+			"max" : 24
+		},
+		"hitPoints" : 110,
+		"speed" : 9,
+		"growth" : 2,
+		"fightValue" : 1833,
+		"aiValue" : 2520,
+		"cost" : {
+			"gold" : 1500
+		},
+		"doubleWide" : true,
+		"graphics" : {
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
+			},
+			"animation" : "creatures/battle/RFGCL6U.def",
+			"map" : "creatures/map/AVWREFG12.def",
+			"iconSmall" : "creatures/icons/RFGC6U-PS.png",
+			"iconLarge" : "creatures/icons/RFGC6U-PB.png",
+			"timeBetweenFidgets" : 2
+		},
+		"sound" : {
+			"attack" : "WUNCATTK.wav",
+			"defend" : "WUNCDFND.wav",
+			"killed" : "WUNCKILL.wav",
+			"move" : "WUNCMOVE.wav",
+			"shoot" : "WUNCSHOT.wav",
+			"wince" : "WUNCWNCE.wav"
+		},
+		"abilities" : {
+			"fireShield" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"val" : 30,
+				"subtype" : "fireShield",
+				"stacking" : "fireShield"
+			},
+			"fireBreath" : {
+				"type" : "TWO_HEX_ATTACK_BREATH"
+			},
+			"immuneToFire" : {
+				"type" : "SPELL_SCHOOL_IMMUNITY",
+				"subtype" : "fire"
+			},
+			"immuneToMind" : {
+				"type" : "MIND_IMMUNITY"
+			},
+			"deathStare" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "deathStare",
+				"addInfo" : {
+					"situation" : "melee"
+				},
+				"stacking" : "refugeeRenaissanceNightmareDeathStare",
+				"val" : 10
+			},
+			"castCurse" : {
+				"type" : "SPELL_BEFORE_ATTACK",
+				"subtype" : "spell.curse",
+				"val" : 20,
+				"addInfo" : [
+					2,
+					2
+				]
+			}
+		},
+		"stackExperience" : [
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "primarySkill.attack"
+				},
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "primarySkill.defence"
+				},
+				"values" : [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageMax"
+				},
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					8,
+					9
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageMin"
+				},
+				"values" : [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACK_HEALTH",
+					"valueType" : "PERCENT_TO_BASE"
+				},
+				"values" : [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACKS_SPEED"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "BATTLE_EVENT_TRIGGER",
+					"subtype" : "deathStare",
+					"addInfo" : {
+						"situation" : "melee"
+					},
+					"stacking" : "refugeeRenaissanceNightmareDeathStare"
+				},
+				"values" : [
+					22,
+					24,
+					26,
+					28,
+					30,
+					32,
+					34,
+					36,
+					38,
+					40
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "ADDITIONAL_RETALIATION"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "BATTLE_EVENT_TRIGGER",
+					"subtype" : "refugee-town:rankFear",
+					"val" : 10,
+					"description" : "Enemy living creatures have a 10% chance to freeze in fear."
+				},
+				"values" : [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "SPELL_BEFORE_ATTACK",
+					"subtype" : "spell.deathRipple",
+					"addInfo" : [
+						3,
+						2
+					]
+				},
+				"values" : [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			}
+		]
+	}
 }

@@ -1,24 +1,24 @@
 {
-  "name": "Wake of Gods supports",
-  "description": "Enable this submod if you're using In The Wake of Gods expansion.",
-  "author": "Yuya Noboru",
-  "contact": "yuya.noboru@gmail.com",
-  "version": "0.8.5",
-  "modType": "Compatibility",
-  "depends": [
-    "wake-of-gods",
-    "wake-of-gods.creatures",
-    "wake-of-gods.stackExperience"
-  ],
-  "compatibility": {
-    "min": "1.8.0"
-  },
-  "keepDisabled": true,
-  "heroes": [
-    "rfgHeroNeutralConversionWOG.json"
-  ],
-  "creatures": [
-    "rfgCreaturesStackExperience.json",
-    "config/wiki/creatureWiki.json"
-  ]
+	"name" : "Wake of Gods supports",
+	"description" : "Enable this submod if you're using In The Wake of Gods expansion.",
+	"author" : "Yuya Noboru",
+	"contact" : "yuya.noboru@gmail.com",
+	"version" : "0.8.5",
+	"modType" : "Compatibility",
+	"depends" : [
+		"wake-of-gods",
+		"wake-of-gods.creatures",
+		"wake-of-gods.stackExperience"
+	],
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
+	"keepDisabled" : true,
+	"heroes" : [
+		"rfgHeroNeutralConversionWOG.json"
+	],
+	"creatures" : [
+		"rfgCreaturesStackExperience.json",
+		"config/wiki/creatureWiki.json"
+	]
 }

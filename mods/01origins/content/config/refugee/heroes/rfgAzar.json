@@ -1,32 +1,58 @@
 {
-	"rfgAzar" :{
-		"class" :				"rfgEnchanter",
-		"female" :				false,
-		"images" :{
-			"specialtySmall" :	"refugee/heroes/specs/spec-rfgHorse-small.png",
-			"specialtyLarge" :	"refugee/heroes/specs/spec-rfgHorse-large.png",
-			"small" : 			"refugee/heroes/portraits/rfgm2-small.png",
-			"large" : 			"refugee/heroes/portraits/rfgm2-large.png"},
+	"rfgAzar" : {
+		"class" : "rfgEnchanter",
+		"female" : false,
+		"images" : {
+			"specialtySmall" : "refugee/heroes/specs/spec-rfgHorse-small.png",
+			"specialtyLarge" : "refugee/heroes/specs/spec-rfgHorse-large.png",
+			"small" : "refugee/heroes/portraits/rfgm2-small.png",
+			"large" : "refugee/heroes/portraits/rfgm2-large.png"
+		},
 
-		"army" :[
-				{ "creature" : "rfgRogue",	"min" :	5,	"max" :	9 },
-				{ "creature" : "rfgBoar",	"min" :	3,	"max" :	9 },
-				{ "creature" : "rfgSharp",	"min" :	1,	"max" :	3 }],
+		"army" : [
+			{
+				"creature" : "rfgRogue",
+				"min" : 5,
+				"max" : 9
+			},
+			{
+				"creature" : "rfgBoar",
+				"min" : 3,
+				"max" : 9
+			},
+			{
+				"creature" : "rfgSharp",
+				"min" : 1,
+				"max" : 3
+			}
+		],
 
-		"skills" :[
-			{ "level" :			"basic",	"skill" :	"fireMagic" },
-			{ "level" :			"basic",	"skill" :	"estates" }],
+		"skills" : [
+			{
+				"level" : "basic",
+				"skill" : "fireMagic"
+			},
+			{
+				"level" : "basic",
+				"skill" : "estates"
+			}
+		],
 
-		"spellbook" :[ "fireball" ],
-		"specialty" :{			"creature" : "rfgHorseFire"},
+		"spellbook" : [
+			"fireball"
+		],
+		"specialty" : {
+			"creature" : "rfgHorseFire"
+		},
 
-		"texts":{
-			"name" :			"Azar",
-			"biography" :		"Azar, under construction...",
-			"specialty" :{
-				"name" :		"Hell Steed",
-				"tooltip" :		"",
-				"description" :	"{Hell Steed}\r\n\r\nIncreases the Attack and Defense skills of any Hell Steed or Nightmare for each level attained after 5th level."
-		}}
+		"texts" : {
+			"name" : "Azar",
+			"biography" : "Azar, under construction...",
+			"specialty" : {
+				"name" : "Hell Steed",
+				"tooltip" : "",
+				"description" : "{Hell Steed}\r\n\r\nIncreases the Attack and Defense skills of any Hell Steed or Nightmare for each level attained after 5th level."
+			}
+		}
 	}
 }

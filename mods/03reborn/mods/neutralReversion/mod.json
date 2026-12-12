@@ -1,15 +1,15 @@
 {
-	"name": "Reversion - Neutral units",
-	"description": "Allows to convert Refugee's units into its Neutral vanilla counterpart. Warning, using Hillfort's upgrade will convert selected units into neutral instead of upgrading it.",
-	"author": "Yuya Noboru",
-	"contact": "yuya.noboru@gmail.com",
-	"version": "1.0",
-	"modType": "Mechanics",
-	"compatibility": {
-		"min": "1.8.0"
+	"name" : "Reversion - Neutral units",
+	"description" : "Allows to convert Refugee's units into its Neutral vanilla counterpart. Warning, using Hillfort's upgrade will convert selected units into neutral instead of upgrading it.",
+	"author" : "Yuya Noboru",
+	"contact" : "yuya.noboru@gmail.com",
+	"version" : "1.0",
+	"modType" : "Mechanics",
+	"compatibility" : {
+		"min" : "1.8.0"
 	},
-	"keepDisabled": true,
-	"heroes": [
+	"keepDisabled" : true,
+	"heroes" : [
 		"RFGH-neutralReversion.json"
 	]
 }

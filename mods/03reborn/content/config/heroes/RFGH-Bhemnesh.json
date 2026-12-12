@@ -1,39 +1,64 @@
 {
-	"rfghBhemnesh" :{
-		"class" :				"rfghcEnchanterM",
-		"female" :				false,
-		"images" :{
-			"specialtySmall" :	"heroes/specs/spec-rfgNecrolem-small.png",
-			"specialtyLarge" :	"heroes/specs/spec-rfgNecrolem-large.png",
-			"small" : 			"heroes/portraits/RFGH-Bhemnesh-small.png",
-			"large" : 			"heroes/portraits/RFGH-Bhemnesh-big.png"},
+	"rfghBhemnesh" : {
+		"class" : "rfghcEnchanterM",
+		"female" : false,
+		"images" : {
+			"specialtySmall" : "heroes/specs/spec-rfgNecrolem-small.png",
+			"specialtyLarge" : "heroes/specs/spec-rfgNecrolem-large.png",
+			"small" : "heroes/portraits/RFGH-Bhemnesh-small.png",
+			"large" : "heroes/portraits/RFGH-Bhemnesh-big.png"
+		},
 
-		"army" :[
-				{ "creature":	"rfgcRogue",		"min":	8,	"max" :	16 },
-				{ "creature":	"rfgcVagabond",		"min":	3,	"max" :	6  },
-				{ "creature":	"rfgcFleshGolem", 	"min":	3,	"max" :	6 }
-				],
+		"army" : [
+			{
+				"creature" : "rfgcRogue",
+				"min" : 8,
+				"max" : 16
+			},
+			{
+				"creature" : "rfgcVagabond",
+				"min" : 3,
+				"max" : 6
+			},
+			{
+				"creature" : "rfgcFleshGolem",
+				"min" : 3,
+				"max" : 6
+			}
+		],
 
+		"skills" : [
+			{
+				"level" : "basic",
+				"skill" : "necromancy"
+			},
+			{
+				"level" : "basic",
+				"skill" : "resistance"
+			}
+		],
 
-		"skills" :[
-				{ "level" :		"basic",	"skill" :	"necromancy" },
-				{ "level" :		"basic",	"skill" :	"resistance" }],
-
-		"spellbook" :[ 			"rfgsAmad"],
+		"spellbook" : [
+			"rfgsAmad"
+		],
 		"specialty" : {
-//			"creature" :		"rfgcFleshGolem",
-			"bonuses" :{
-				"necrolem":{
-					"type" :	"IMPROVED_NECROMANCY",
-					"subtype" :	"creature.rfgcFleshGolem"}}},
+			//			"creature" :		"rfgcFleshGolem",
+			"bonuses" : {
+				"necrolem" : {
+					"type" : "IMPROVED_NECROMANCY",
+					"subtype" : "creature.rfgcFleshGolem"
+				}
+			}
+		},
 
-		"texts":{
-			"name" :			"Bhemnesh",
-			"biography" :		"Bhemnesh is captivated by the arcane arts of necromancy and the craftsmanship of golems. With an insatiable curiosity and keen intellect, he dedicates his life to unraveling the secrets that bind life and unlife.",
-			"specialty" :{
-				"name" :		"Necrolem",
-				"tooltip" :		"speciality : Necrolem",
-				"description" :"{Necrolem}\r\n\r\nRaises killed enemy creatures into Flesh Golems."
-		}}
+		"texts" : {
+			"name" : "Bhemnesh",
+			"biography" : "Bhemnesh is captivated by the arcane arts of necromancy and the craftsmanship of golems. With an insatiable curiosity and keen intellect, he dedicates his life to unraveling the secrets that bind life and unlife.",
+			"specialty" : {
+				"name" : "Necrolem",
+				"tooltip" : "speciality : Necrolem",
+				"description" : "{Necrolem}\r\n\r\nRaises killed enemy creatures into Flesh Golems."
+			}
+		}
 	}
 }

@@ -1,16 +1,16 @@
 {
-  "name": "Creature : Shapeshiters (Neutral)",
-  "description": "This submod adds a brand new neutral creature : Shapeshifter(s). This creature transforms itself into different vanilla creatures. Be careful while attacking a monster in the adventure map.",
-  "author": "Yuya Noboru",
-  "contact": "yuya.noboru@gmail.com",
-  "version": "1.0",
-  "modType": "Creatures",
-  "compatibility": {
-    "min": "1.8.0"
-  },
-  "keepDisabled": false,
-  "creatures": [
-    "shapeshifterFeral.json",
-    "config/wiki/creatureWiki.json"
-  ]
+	"name" : "Creature : Shapeshiters (Neutral)",
+	"description" : "This submod adds a brand new neutral creature : Shapeshifter(s). This creature transforms itself into different vanilla creatures. Be careful while attacking a monster in the adventure map.",
+	"author" : "Yuya Noboru",
+	"contact" : "yuya.noboru@gmail.com",
+	"version" : "1.0",
+	"modType" : "Creatures",
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
+	"keepDisabled" : false,
+	"creatures" : [
+		"shapeshifterFeral.json",
+		"config/wiki/creatureWiki.json"
+	]
 }

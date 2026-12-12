@@ -1,116 +1,116 @@
 {
-	"rfgsummonShapeshifters": {
-		"name": "Summon Shapeshifters",
-		"type": "combat",
-		"targetType": "NO_TARGET",
-		"school": {
-			"air": false,
-			"earth": true,
-			"fire": false,
-			"water": false
+	"rfgsummonShapeshifters" : {
+		"name" : "Summon Shapeshifters",
+		"type" : "combat",
+		"targetType" : "NO_TARGET",
+		"school" : {
+			"air" : false,
+			"earth" : true,
+			"fire" : false,
+			"water" : false
 		},
-		"level": 4,
-		"power": 500,
-		"defaultGainChance": 0,
-		"gainChance": {
-			"castle": 0,
-			"rampart": 0,
-			"tower": 0,
-			"inferno": 0,
-			"necropolis": 0,
-			"dungeon": 0,
-			"stronghold": 0,
-			"fortress": 0,
-			"conflux": 0,
-			"refugee": 0
+		"level" : 4,
+		"power" : 500,
+		"defaultGainChance" : 0,
+		"gainChance" : {
+			"castle" : 0,
+			"rampart" : 0,
+			"tower" : 0,
+			"inferno" : 0,
+			"necropolis" : 0,
+			"dungeon" : 0,
+			"stronghold" : 0,
+			"fortress" : 0,
+			"conflux" : 0,
+			"refugee" : 0
 		},
-		"animation": {
-			"cast": [
+		"animation" : {
+			"cast" : [
 				2
 			]
 		},
-		"sounds": {
-			"cast": "HYPNOTIZ"
+		"sounds" : {
+			"cast" : "HYPNOTIZ"
 		},
-		"flags": {
-			"indifferent": true
+		"flags" : {
+			"indifferent" : true
 		},
-		"graphics": {
-			"iconBook": "spells/debug0.png",
-			"iconScroll": "spells/debug1.png",
-			"iconScenarioBonus": "spells/debug2.png",
-			"iconEffect": "spells/debug3.png"
+		"graphics" : {
+			"iconBook" : "spells/debug0.png",
+			"iconScroll" : "spells/debug1.png",
+			"iconScenarioBonus" : "spells/debug2.png",
+			"iconEffect" : "spells/debug3.png"
 		},
-		"levels": {
-			"none": {
-				"description": "Summons Shapeshifters to fight on your side on battle field.",
-				"cost": 2,
-				"power": 500,
-				"range": "X",
-				"targetModifier": {
-					"smart": true
+		"levels" : {
+			"none" : {
+				"description" : "Summons Shapeshifters to fight on your side on battle field.",
+				"cost" : 2,
+				"power" : 500,
+				"range" : "X",
+				"targetModifier" : {
+					"smart" : true
 				},
-				"battleEffects": {
-					"summon": {
-						"exclusive": true,
-						"id": "refugee-town:shapeshifterBeta",
-						"permanent": true,
-						"type": "core:summon",
-						"summonByHealth": true
+				"battleEffects" : {
+					"summon" : {
+						"exclusive" : true,
+						"id" : "refugee-town:shapeshifterBeta",
+						"permanent" : true,
+						"type" : "core:summon",
+						"summonByHealth" : true
 					}
 				}
 			},
-			"basic": {
-				"description": "Summons Shapeshifters to fight on your side on battle field.",
-				"cost": 2,
-				"power": 500,
-				"range": "X",
-				"targetModifier": {
-					"smart": true
+			"basic" : {
+				"description" : "Summons Shapeshifters to fight on your side on battle field.",
+				"cost" : 2,
+				"power" : 500,
+				"range" : "X",
+				"targetModifier" : {
+					"smart" : true
 				},
-				"battleEffects": {
-					"summon": {
-						"exclusive": true,
-						"id": "refugee-town:shapeshifterBeta",
-						"permanent": true,
-						"type": "core:summon",
-						"summonByHealth": true
+				"battleEffects" : {
+					"summon" : {
+						"exclusive" : true,
+						"id" : "refugee-town:shapeshifterBeta",
+						"permanent" : true,
+						"type" : "core:summon",
+						"summonByHealth" : true
 					}
 				}
 			},
-			"advanced": {
-				"description": "Summons Shapeshifters to fight on your side on battle field.",
-				"cost": 2,
-				"power": 500,
-				"range": "X",
-				"targetModifier": {
-					"smart": true
+			"advanced" : {
+				"description" : "Summons Shapeshifters to fight on your side on battle field.",
+				"cost" : 2,
+				"power" : 500,
+				"range" : "X",
+				"targetModifier" : {
+					"smart" : true
 				},
-				"battleEffects": {
-					"summon": {
-						"exclusive": true,
-						"id": "refugee-town:shapeshifterBeta",
-						"permanent": true,
-						"type": "core:summon",
-						"summonByHealth": true
+				"battleEffects" : {
+					"summon" : {
+						"exclusive" : true,
+						"id" : "refugee-town:shapeshifterBeta",
+						"permanent" : true,
+						"type" : "core:summon",
+						"summonByHealth" : true
 					}
 				}
 			},
-			"expert": {
-				"description": "Summons Shapeshifters to fight on your side on battle field.",
-				"cost": 2,
-				"power": 500,
-				"range": "X",
-				"targetModifier": {
-					"smart": true
+			"expert" : {
+				"description" : "Summons Shapeshifters to fight on your side on battle field.",
+				"cost" : 2,
+				"power" : 500,
+				"range" : "X",
+				"targetModifier" : {
+					"smart" : true
 				},
-				"battleEffects": {
-					"summon": {
-						"exclusive": true,
-						"id": "refugee-town:shapeshifterBeta",
-						"permanent": true,
-						"type": "core:summon",
-						"summonByHealth": true
+				"battleEffects" : {
+					"summon" : {
+						"exclusive" : true,
+						"id" : "refugee-town:shapeshifterBeta",
+						"permanent" : true,
+						"type" : "core:summon",
+						"summonByHealth" : true
 					}
 				}
 			}

@@ -1,18 +1,18 @@
 {
-	"refugee": {
-		"name": "Refugee",
-		"nativeTerrain": [
+	"refugee" : {
+		"name" : "Refugee",
+		"nativeTerrain" : [
 			"dirt"
 		],
-		"alignment": "neutral",
-		"creatureBackground": {
-			"120px": "refugee/RFGBCKG120.png",
-			"130px": "refugee/RFGBCKG130.png"
+		"alignment" : "neutral",
+		"creatureBackground" : {
+			"120px" : "refugee/RFGBCKG120.png",
+			"130px" : "refugee/RFGBCKG130.png"
 		},
-		"town": {
-			"mapObject": {
-				"filters": {
-					"castle": [
+		"town" : {
+			"mapObject" : {
+				"filters" : {
+					"castle" : [
 						"allOf",
 						[
 							"castle"
@@ -24,7 +24,7 @@
 							]
 						]
 					],
-					"citadel": [
+					"citadel" : [
 						"allOf",
 						[
 							"citadel"
@@ -36,7 +36,7 @@
 							]
 						]
 					],
-					"fort": [
+					"fort" : [
 						"allOf",
 						[
 							"fort"
@@ -49,121 +49,121 @@
 						]
 					]
 				},
-				"templates": {
-					"castle": {
-						"animation": "refugee/adventure-map/town/town-castle.def"
+				"templates" : {
+					"castle" : {
+						"animation" : "refugee/adventure-map/town/town-castle.def"
 					},
-					"citadel": {
-						"animation": "refugee/adventure-map/town/town-citadel.def"
+					"citadel" : {
+						"animation" : "refugee/adventure-map/town/town-citadel.def"
 					},
-					"fort": {
-						"animation": "refugee/adventure-map/town/town-fort.def"
+					"fort" : {
+						"animation" : "refugee/adventure-map/town/town-fort.def"
 					},
-					"village": {
-						"animation": "refugee/adventure-map/town/town-village.def"
+					"village" : {
+						"animation" : "refugee/adventure-map/town/town-village.def"
 					},
-					"capitol": {
-						"animation": "refugee/adventure-map/town/town-capitol.def"
+					"capitol" : {
+						"animation" : "refugee/adventure-map/town/town-capitol.def"
 					}
 				}
 			},
-			"defaultTavern": 5,
-			"tavern": {
-				"knight": 2,
-				"cleric": 2,
-				"ranger": 2,
-				"druid": 2,
-				"alchemist": 2,
-				"wizard": 2,
-				"demoniac": 2,
-				"heretic": 2,
-				"deathknight": 2,
-				"necromancer": 2,
-				"warlock": 2,
-				"overlord": 2,
-				"barbarian": 4,
-				"battlemage": 4,
-				"beastmaster": 4,
-				"witch": 4,
-				"planeswalker": 4,
-				"elementalist": 4,
-				"rfgEnchanter": 5,
-				"rfgWanderer": 5
+			"defaultTavern" : 5,
+			"tavern" : {
+				"knight" : 2,
+				"cleric" : 2,
+				"ranger" : 2,
+				"druid" : 2,
+				"alchemist" : 2,
+				"wizard" : 2,
+				"demoniac" : 2,
+				"heretic" : 2,
+				"deathknight" : 2,
+				"necromancer" : 2,
+				"warlock" : 2,
+				"overlord" : 2,
+				"barbarian" : 4,
+				"battlemage" : 4,
+				"beastmaster" : 4,
+				"witch" : 4,
+				"planeswalker" : 4,
+				"elementalist" : 4,
+				"rfgEnchanter" : 5,
+				"rfgWanderer" : 5
 			},
-			"tavernVideo": "TAVERN.BIK",
-			"guildBackground": "refugee/town-screen/TPMAGERFG.png",
-			"guildSpells": {
-				"rfgSummon": 30,
-				"rfgGottesbriefeP": 30,
-				"airShield": 2,
-				"antiMagic": 10,
-				"berserk": 5,
-				"bless": 10,
-				"bloodlust": 5,
-				"chainLightning": 10,
-				"clone": 10,
-				"counterstrike": 5,
-				"cure": 5,
-				"disguise": 2,
-				"dispel": 10,
-				"disruptingRay": 6,
-				"earthquake": 8,
-				"fireShield": 5,
-				"fireWall": 4,
-				"fireball": 2,
-				"forceField": 4,
-				"forgetfulness": 8,
-				"fortune": 4,
-				"frenzy": 5,
-				"frostRing": 30,
-				"haste": 10,
-				"hypnotize": 4,
-				"iceBolt": 50,
-				"inferno": 5,
-				"landMine": 4,
-				"lightningBolt": 4,
-				"magicArrow": 30,
-				"meteorShower": 10,
-				"mirth": 8,
-				"misfortune": 4,
-				"prayer": 10,
-				"precision": 4,
-				"protectAir": 2,
-				"protectEarth": 4,
-				"protectFire": 3,
-				"protectWater": 3,
-				"quicksand": 4,
-				"removeObstacle": 4,
-				"resurrection": 5,
-				"scuttleBoat": 8,
-				"shield": 3,
-				"slayer": 5,
-				"slow": 5,
-				"sorrow": 5,
-				"stoneSkin": 5,
-				"summonBoat": 5,
-				"teleport": 10,
-				"townPortal": 10,
-				"viewAir": 3,
-				"viewEarth": 3,
-				"visions": 2,
-				"waterWalk": 10,
-				"weakness": 8,
-				"airElemental": 4,
-				"dimensionDoor": 15,
-				"earthElemental": 10,
-				"fireElemental": 10,
-				"fly": 15,
-				"implosion": 15,
-				"magicMirror": 15,
-				"sacrifice": 11,
-				"waterElemental": 5
+			"tavernVideo" : "TAVERN.BIK",
+			"guildBackground" : "refugee/town-screen/TPMAGERFG.png",
+			"guildSpells" : {
+				"rfgSummon" : 30,
+				"rfgGottesbriefeP" : 30,
+				"airShield" : 2,
+				"antiMagic" : 10,
+				"berserk" : 5,
+				"bless" : 10,
+				"bloodlust" : 5,
+				"chainLightning" : 10,
+				"clone" : 10,
+				"counterstrike" : 5,
+				"cure" : 5,
+				"disguise" : 2,
+				"dispel" : 10,
+				"disruptingRay" : 6,
+				"earthquake" : 8,
+				"fireShield" : 5,
+				"fireWall" : 4,
+				"fireball" : 2,
+				"forceField" : 4,
+				"forgetfulness" : 8,
+				"fortune" : 4,
+				"frenzy" : 5,
+				"frostRing" : 30,
+				"haste" : 10,
+				"hypnotize" : 4,
+				"iceBolt" : 50,
+				"inferno" : 5,
+				"landMine" : 4,
+				"lightningBolt" : 4,
+				"magicArrow" : 30,
+				"meteorShower" : 10,
+				"mirth" : 8,
+				"misfortune" : 4,
+				"prayer" : 10,
+				"precision" : 4,
+				"protectAir" : 2,
+				"protectEarth" : 4,
+				"protectFire" : 3,
+				"protectWater" : 3,
+				"quicksand" : 4,
+				"removeObstacle" : 4,
+				"resurrection" : 5,
+				"scuttleBoat" : 8,
+				"shield" : 3,
+				"slayer" : 5,
+				"slow" : 5,
+				"sorrow" : 5,
+				"stoneSkin" : 5,
+				"summonBoat" : 5,
+				"teleport" : 10,
+				"townPortal" : 10,
+				"viewAir" : 3,
+				"viewEarth" : 3,
+				"visions" : 2,
+				"waterWalk" : 10,
+				"weakness" : 8,
+				"airElemental" : 4,
+				"dimensionDoor" : 15,
+				"earthElemental" : 10,
+				"fireElemental" : 10,
+				"fly" : 15,
+				"implosion" : 15,
+				"magicMirror" : 15,
+				"sacrifice" : 11,
+				"waterElemental" : 5
 			},
-			"townBackground": "refugee/town-screen/RFGBCKG.png",
-			"guildWindow": "refugee/town-screen/RFGMAGERF.png",
-			"buildingsIcons": "refugee/town-hall.def",
-			"hallBackground": "TPTHBKRM",
-			"hallSlots": [
+			"townBackground" : "refugee/town-screen/RFGBCKG.png",
+			"guildWindow" : "refugee/town-screen/RFGMAGERF.png",
+			"buildingsIcons" : "refugee/town-hall.def",
+			"hallBackground" : "TPTHBKRM",
+			"hallSlots" : [
 				[
 					[
 						"villageHall",
@@ -246,7 +246,7 @@
 					]
 				]
 			],
-			"creatures": [
+			"creatures" : [
 				[
 					"rfgPeasant",
 					"rfgRogue"
@@ -276,38 +276,38 @@
 					"rfgAhriman"
 				]
 			],
-			"horde": [
+			"horde" : [
 				1,
 				4
 			],
-			"icons": {
-				"fort": {
-					"built": {
-						"large": "refugee/icons/fort-builded-big.png",
-						"small": "refugee/icons/fort-builded-small.png"
+			"icons" : {
+				"fort" : {
+					"built" : {
+						"large" : "refugee/icons/fort-builded-big.png",
+						"small" : "refugee/icons/fort-builded-small.png"
 					},
-					"normal": {
-						"large": "refugee/icons/fort-big.png",
-						"small": "refugee/icons/fort-small.png"
+					"normal" : {
+						"large" : "refugee/icons/fort-big.png",
+						"small" : "refugee/icons/fort-small.png"
 					}
 				},
-				"village": {
-					"built": {
-						"large": "refugee/icons/hall-builded-big.png",
-						"small": "refugee/icons/hall-builded-small.png"
+				"village" : {
+					"built" : {
+						"large" : "refugee/icons/hall-builded-big.png",
+						"small" : "refugee/icons/hall-builded-small.png"
 					},
-					"normal": {
-						"large": "refugee/icons/hall-big.png",
-						"small": "refugee/icons/hall-small.png"
+					"normal" : {
+						"large" : "refugee/icons/hall-big.png",
+						"small" : "refugee/icons/hall-small.png"
 					}
 				}
 			},
-			"primaryResource": "sulfur",
-			"mageGuild": 5,
-			"musicTheme": [
+			"primaryResource" : "sulfur",
+			"mageGuild" : 5,
+			"musicTheme" : [
 				"music/factions/RefugeeTown"
 			],
-			"names": [
+			"names" : [
 				"Shahriar",
 				"Marvdasht",
 				"Kashan",
@@ -324,13 +324,13 @@
 				"Atashkadeh",
 				"Kerman"
 			],
-			"buildings": {
-				"blacksmith": {
-					"warMachine": "firstAidTent"
+			"buildings" : {
+				"blacksmith" : {
+					"warMachine" : "firstAidTent"
 				}
 			},
-			"moatAbility": "refugeeMoat"
+			"moatAbility" : "refugeeMoat"
 		},
-		"boat": "boatCastle"
+		"boat" : "boatCastle"
 	}
 }

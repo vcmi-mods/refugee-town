@@ -1,66 +1,66 @@
 {
-	"rfgHorseFire": {
-		"name": {
-			"plural": "Hell Steeds",
-			"singular": "Hell Steed"
+	"rfgHorseFire" : {
+		"name" : {
+			"plural" : "Hell Steeds",
+			"singular" : "Hell Steed"
 		},
-		"advMapAmount": {
-			"min": 10,
-			"max": 12
+		"advMapAmount" : {
+			"min" : 10,
+			"max" : 12
 		},
-		"faction": "refugee",
-		"upgrades": [
+		"faction" : "refugee",
+		"upgrades" : [
 			"rfgHorseBlack"
 		],
-		"level": 6,
-		"attack": 15,
-		"defense": 14,
-		"damage": {
-			"min": 18,
-			"max": 22
+		"level" : 6,
+		"attack" : 15,
+		"defense" : 14,
+		"damage" : {
+			"min" : 18,
+			"max" : 22
 		},
-		"hitPoints": 100,
-		"speed": 8,
-		"growth": 2,
-		"fightValue": 1533,
-		"aiValue": 1715,
-		"cost": {
-			"gold": 950
+		"hitPoints" : 100,
+		"speed" : 8,
+		"growth" : 2,
+		"fightValue" : 1533,
+		"aiValue" : 1715,
+		"cost" : {
+			"gold" : 950
 		},
-		"doubleWide": true,
-		"graphics": {
-			"animationTime": {
-				"attack": 1,
-				"idle": 10,
-				"walk": 1
+		"doubleWide" : true,
+		"graphics" : {
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
 			},
-			"animation": "refugee/creatures/battle/REFGL6L.DEF",
-			"map": "refugee/creatures/map/AVWREFG11.DEF",
-			"iconSmall": "refugee/creatures/iconsSmall/CRRF011S.png",
-			"iconLarge": "refugee/creatures/iconsBig/CRRF011.png",
-			"timeBetweenFidgets": 1
+			"animation" : "refugee/creatures/battle/REFGL6L.DEF",
+			"map" : "refugee/creatures/map/AVWREFG11.DEF",
+			"iconSmall" : "refugee/creatures/iconsSmall/CRRF011S.png",
+			"iconLarge" : "refugee/creatures/iconsBig/CRRF011.png",
+			"timeBetweenFidgets" : 1
 		},
-		"sound": {
-			"attack": "UNICATTK.wav",
-			"defend": "UNICDFND.wav",
-			"killed": "UNICKILL.wav",
-			"move": "UNICMOVE.wav",
-			"shoot": "WUNCSHOT.wav",
-			"wince": "UNICWNCE.wav"
+		"sound" : {
+			"attack" : "UNICATTK.wav",
+			"defend" : "UNICDFND.wav",
+			"killed" : "UNICKILL.wav",
+			"move" : "UNICMOVE.wav",
+			"shoot" : "WUNCSHOT.wav",
+			"wince" : "UNICWNCE.wav"
 		},
-		"abilities": {
-			"fireShield": {
-				"type": "BATTLE_EVENT_TRIGGER",
-				"val": 30,
-				"subtype": "fireShield",
+		"abilities" : {
+			"fireShield" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"val" : 30,
+				"subtype" : "fireShield",
 				"stacking" : "fireShield"
 			},
-			"fireBreath": {
-				"type": "TWO_HEX_ATTACK_BREATH"
+			"fireBreath" : {
+				"type" : "TWO_HEX_ATTACK_BREATH"
 			},
-			"immuneToFire": {
-				"type": "SPELL_SCHOOL_IMMUNITY",
-				"subtype": "spellSchool.fire"
+			"immuneToFire" : {
+				"type" : "SPELL_SCHOOL_IMMUNITY",
+				"subtype" : "spellSchool.fire"
 			}
 		}
 	}

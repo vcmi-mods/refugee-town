@@ -1,69 +1,93 @@
 {
-	"rfghcWandererM" :{
-		"faction" :			"refugee",
-		"name" :			"Wanderer",
-		"affinity" :		"might",
-		"commander" :		"rfgcCommander",
+	"rfghcWandererM" : {
+		"faction" : "refugee",
+		"name" : "Wanderer",
+		"affinity" : "might",
+		"commander" : "rfgcCommander",
 		"animation" : {
 			"battle" : {
-				"male"   :					"heroes/WandMaleBattle.def",
-				"female" :					"heroes/WandMaleBattle.def" }},
+				"male" : "heroes/WandMaleBattle.def",
+				"female" : "heroes/WandMaleBattle.def"
+			}
+		},
 		"mapObject" : {
 			"templates" : {
-				"male"   : { "animation" :	"heroes/WandMaleMap.def" },
-				"female" : { "animation" :	"heroes/WandMaleMap.def" }}},
+				"male" : {
+					"animation" : "heroes/WandMaleMap.def"
+				},
+				"female" : {
+					"animation" : "heroes/WandMaleMap.def"
+				}
+			}
+		},
 
-		"primarySkills" :{		"attack":  2,	"defence":  2,	"spellpower":  1,	"knowledge":  1},
-		"lowLevelChance" :{		"attack": 35,	"defence": 35,	"spellpower": 15,	"knowledge": 15},
-		"highLevelChance" :{	"attack": 35,	"defence": 35,	"spellpower": 15,	"knowledge": 15},
+		"primarySkills" : {
+			"attack" : 2,
+			"defence" : 2,
+			"spellpower" : 1,
+			"knowledge" : 1
+		},
+		"lowLevelChance" : {
+			"attack" : 35,
+			"defence" : 35,
+			"spellpower" : 15,
+			"knowledge" : 15
+		},
+		"highLevelChance" : {
+			"attack" : 35,
+			"defence" : 35,
+			"spellpower" : 15,
+			"knowledge" : 15
+		},
 
-		"secondarySkills" :{
-			"offence"      :	8,
-			"armorer"      :	8,
-			"archery"      :	8,
-			"resistance"   :	8,
-			"logistics"    :	8,
+		"secondarySkills" : {
+			"offence" : 8,
+			"armorer" : 8,
+			"archery" : 8,
+			"resistance" : 8,
+			"logistics" : 8,
 
-			"pathfinding"  :	6,
-			"learning"     :	6,
-			"estates"      :	6,
-			"diplomacy"    :	6,
-			"luck"         :	6,
+			"pathfinding" : 6,
+			"learning" : 6,
+			"estates" : 6,
+			"diplomacy" : 6,
+			"luck" : 6,
 
-			"firstAid"     :	4,
-			"leadership"   :	4,
-			"fireMagic"    :	3,
-			"airMagic"     :	3,
-			"waterMagic"   :	3,
-			"earthMagic"   :	3,
+			"firstAid" : 4,
+			"leadership" : 4,
+			"fireMagic" : 3,
+			"airMagic" : 3,
+			"waterMagic" : 3,
+			"earthMagic" : 3,
 
+			"wisdom" : 2,
+			"tactics" : 2,
+			"artillery" : 2,
 
-			"wisdom"       :	2,
-			"tactics"      :	2,
-			"artillery"    :	2,
+			"ballistics" : 1,
+			"scouting" : 1,
+			"mysticism" : 1,
+			"intelligence" : 1,
 
-			"ballistics"   :	1,
-			"scouting"     :	1,
-			"mysticism"    :	1,
-			"intelligence" :	1,
+			"sorcery" : 0,
+			"eagleEye" : 0,
+			"scholar" : 0,
+			"navigation" : 0,
+			"necromancy" : 0
+		},
 
-			"sorcery"      :	0,
-			"eagleEye"     :	0,
-			"scholar"      :	0,
-			"navigation"   :	0,
-			"necromancy"   :	0},
-
-		"defaultTavern" :		5,
-		"tavern" :{
-			"castle" :			4,
-			"rampart" :			4,
-			"tower" :			4,
-			"inferno" :			2,
-			"necropolis" :		1,
-			"dungeon" :			2,
-			"stronghold" :		6,
-			"fortress" :		6,
-			"conflux" :			6,
-			"refugee" :			25},
+		"defaultTavern" : 5,
+		"tavern" : {
+			"castle" : 4,
+			"rampart" : 4,
+			"tower" : 4,
+			"inferno" : 2,
+			"necropolis" : 1,
+			"dungeon" : 2,
+			"stronghold" : 6,
+			"fortress" : 6,
+			"conflux" : 6,
+			"refugee" : 25
+		}
 	}
 }

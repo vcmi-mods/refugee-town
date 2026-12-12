@@ -1,2042 +1,2042 @@
 {
-  "refugee-town.02renaissance:rfgcRogue": {
-    "stackExperience": [
-      {
-        "bonus": {
-          "subtype": "attack",
-          "type": "PRIMARY_SKILL"
-        },
-        "values": [
-          0,
-          1,
-          1,
-          2,
-          2,
-          2,
-          3,
-          3,
-          3,
-          4
-        ]
-      },
-      {
-        "bonus": {
-          "subtype": "defence",
-          "type": "PRIMARY_SKILL"
-        },
-        "values": [
-          0,
-          1,
-          1,
-          2,
-          2,
-          3,
-          3,
-          3,
-          4,
-          4
-        ]
-      },
-      {
-        "bonus": {
-          "subtype": "creatureDamageMax",
-          "type": "CREATURE_DAMAGE"
-        },
-        "values": [
-          0,
-          1,
-          1,
-          1,
-          2,
-          2,
-          2,
-          3,
-          3,
-          4
-        ]
-      },
-      {
-        "bonus": {
-          "subtype": "creatureDamageMin",
-          "type": "CREATURE_DAMAGE"
-        },
-        "values": [
-          0,
-          0,
-          1,
-          1,
-          1,
-          2,
-          2,
-          3,
-          3,
-          3
-        ]
-      },
-      {
-        "bonus": {
-          "valueType": "PERCENT_TO_BASE",
-          "type": "STACK_HEALTH"
-        },
-        "values": [
-          5,
-          10,
-          15,
-          20,
-          25,
-          30,
-          35,
-          40,
-          45,
-          50
-        ]
-      },
-      {
-        "bonus": {
-          "type": "STACKS_SPEED"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          2
-        ]
-      },
-      {
-        "bonus": {
-          "type": "BLOCKS_RETALIATION"
-        },
-        "values": [
-          false,
-          false,
-          false,
-          false,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true
-        ]
-      },
-      {
-        "bonus": {
-          "type": "SPELL_AFTER_ATTACK",
-          "subtype": "spell.poison",
-          "addInfo": [
-            3,
-            2
-          ]
-        },
-        "values": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          20,
-          30,
-          40,
-          50
-        ]
-      }
-    ]
-  },
-  "refugee-town.02renaissance:rfgcSpy": {
-    "stackExperience": [
-      {
-        "bonus": {
-          "subtype": "attack",
-          "type": "PRIMARY_SKILL"
-        },
-        "values": [
-          0,
-          1,
-          1,
-          2,
-          2,
-          2,
-          3,
-          3,
-          3,
-          4
-        ]
-      },
-      {
-        "bonus": {
-          "subtype": "defence",
-          "type": "PRIMARY_SKILL"
-        },
-        "values": [
-          0,
-          1,
-          1,
-          2,
-          2,
-          3,
-          3,
-          3,
-          4,
-          4
-        ]
-      },
-      {
-        "bonus": {
-          "subtype": "creatureDamageMax",
-          "type": "CREATURE_DAMAGE"
-        },
-        "values": [
-          0,
-          1,
-          1,
-          1,
-          2,
-          2,
-          2,
-          3,
-          3,
-          4
-        ]
-      },
-      {
-        "bonus": {
-          "subtype": "creatureDamageMin",
-          "type": "CREATURE_DAMAGE"
-        },
-        "values": [
-          0,
-          0,
-          1,
-          1,
-          1,
-          2,
-          2,
-          3,
-          3,
-          3
-        ]
-      },
-      {
-        "bonus": {
-          "valueType": "PERCENT_TO_BASE",
-          "type": "STACK_HEALTH"
-        },
-        "values": [
-          5,
-          10,
-          15,
-          20,
-          25,
-          30,
-          35,
-          40,
-          45,
-          50
-        ]
-      },
-      {
-        "bonus": {
-          "type": "STACKS_SPEED"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          2
-        ]
-      },
-      {
-        "bonus": {
-          "type": "BLOCKS_RETALIATION"
-        },
-        "values": [
-          false,
-          false,
-          false,
-          false,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true
-        ]
-      },
-      {
-        "bonus": {
-          "type": "SPELL_AFTER_ATTACK",
-          "subtype": "spell.poison",
-          "addInfo": [
-            3,
-            2
-          ]
-        },
-        "values": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          20,
-          30,
-          40,
-          50
-        ]
-      }
-    ]
-  },
-  "refugee-town.02renaissance:rfgcVagabond": {
-    "stackExperience": [
-      {
-        "bonus": {
-          "subtype": "attack",
-          "type": "PRIMARY_SKILL"
-        },
-        "values": [
-          1,
-          1,
-          2,
-          2,
-          3,
-          3,
-          4,
-          4,
-          5,
-          5
-        ]
-      },
-      {
-        "bonus": {
-          "subtype": "defence",
-          "type": "PRIMARY_SKILL"
-        },
-        "values": [
-          1,
-          1,
-          2,
-          2,
-          3,
-          3,
-          4,
-          4,
-          5,
-          5
-        ]
-      },
-      {
-        "bonus": {
-          "subtype": "creatureDamageMax",
-          "type": "CREATURE_DAMAGE"
-        },
-        "values": [
-          0,
-          1,
-          1,
-          2,
-          2,
-          3,
-          3,
-          4,
-          4,
-          5
-        ]
-      },
-      {
-        "bonus": {
-          "subtype": "creatureDamageMin",
-          "type": "CREATURE_DAMAGE"
-        },
-        "values": [
-          0,
-          1,
-          1,
-          2,
-          2,
-          3,
-          3,
-          4,
-          4,
-          5
-        ]
-      },
-      {
-        "bonus": {
-          "valueType": "PERCENT_TO_BASE",
-          "type": "STACK_HEALTH"
-        },
-        "values": [
-          5,
-          10,
-          15,
-          20,
-          25,
-          30,
-          35,
-          40,
-          45,
-          50
-        ]
-      },
-      {
-        "bonus": {
-          "type": "STACKS_SPEED"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          2
-        ]
-      },
-      {
-        "bonus": {
-          "type": "JOUSTING",
-          "val": 5,
-          "valueType": "AT_LEAST"
-        },
-        "values": [
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          true,
-          true,
-          true,
-          true
-        ]
-      }
-    ]
-  },
-  "refugee-town.02renaissance:rfgcNomad": {
-    "stackExperience": [
-      {
-        "bonus": {
-          "subtype": "attack",
-          "type": "PRIMARY_SKILL"
-        },
-        "values": [
-          1,
-          1,
-          2,
-          2,
-          3,
-          3,
-          4,
-          4,
-          5,
-          5
-        ]
-      },
-      {
-        "bonus": {
-          "subtype": "defence",
-          "type": "PRIMARY_SKILL"
-        },
-        "values": [
-          1,
-          1,
-          2,
-          2,
-          3,
-          3,
-          4,
-          4,
-          5,
-          5
-        ]
-      },
-      {
-        "bonus": {
-          "subtype": "creatureDamageMax",
-          "type": "CREATURE_DAMAGE"
-        },
-        "values": [
-          0,
-          1,
-          1,
-          2,
-          2,
-          3,
-          3,
-          4,
-          4,
-          5
-        ]
-      },
-      {
-        "bonus": {
-          "subtype": "creatureDamageMin",
-          "type": "CREATURE_DAMAGE"
-        },
-        "values": [
-          0,
-          1,
-          1,
-          2,
-          2,
-          3,
-          3,
-          4,
-          4,
-          5
-        ]
-      },
-      {
-        "bonus": {
-          "valueType": "PERCENT_TO_BASE",
-          "type": "STACK_HEALTH"
-        },
-        "values": [
-          5,
-          10,
-          15,
-          20,
-          25,
-          30,
-          35,
-          40,
-          45,
-          50
-        ]
-      },
-      {
-        "bonus": {
-          "type": "STACKS_SPEED"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          2
-        ]
-      },
-      {
-        "bonus": {
-          "type": "JOUSTING",
-          "val": 5,
-          "valueType": "AT_LEAST"
-        },
-        "values": [
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          true,
-          true,
-          true,
-          true
-        ]
-      }
-    ]
-  },
-  "refugee-town.02renaissance:rfgcSagit": {
-    "stackExperience": [
-      {
-        "bonus": {
-          "subtype": "attack",
-          "type": "PRIMARY_SKILL"
-        },
-        "values": [
-          1,
-          2,
-          2,
-          3,
-          4,
-          5,
-          6,
-          6,
-          7,
-          8
-        ]
-      },
-      {
-        "bonus": {
-          "subtype": "defence",
-          "type": "PRIMARY_SKILL"
-        },
-        "values": [
-          1,
-          2,
-          2,
-          3,
-          4,
-          4,
-          5,
-          6,
-          7,
-          8
-        ]
-      },
-      {
-        "bonus": {
-          "subtype": "creatureDamageMax",
-          "type": "CREATURE_DAMAGE"
-        },
-        "values": [
-          0,
-          1,
-          1,
-          2,
-          2,
-          3,
-          3,
-          4,
-          4,
-          5
-        ]
-      },
-      {
-        "bonus": {
-          "subtype": "creatureDamageMin",
-          "type": "CREATURE_DAMAGE"
-        },
-        "values": [
-          0,
-          1,
-          1,
-          2,
-          2,
-          3,
-          3,
-          4,
-          4,
-          4
-        ]
-      },
-      {
-        "bonus": {
-          "valueType": "PERCENT_TO_BASE",
-          "type": "STACK_HEALTH"
-        },
-        "values": [
-          5,
-          10,
-          15,
-          20,
-          25,
-          30,
-          35,
-          40,
-          45,
-          50
-        ]
-      },
-      {
-        "bonus": {
-          "type": "STACKS_SPEED"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          2
-        ]
-      }
-    ]
-  },
-  "refugee-town.02renaissance:rfgcSharp": {
-    "stackExperience": [
-      {
-        "bonus": {
-          "subtype": "attack",
-          "type": "PRIMARY_SKILL"
-        },
-        "values": [
-          1,
-          2,
-          2,
-          3,
-          4,
-          5,
-          6,
-          6,
-          7,
-          8
-        ]
-      },
-      {
-        "bonus": {
-          "subtype": "defence",
-          "type": "PRIMARY_SKILL"
-        },
-        "values": [
-          1,
-          2,
-          2,
-          3,
-          4,
-          4,
-          5,
-          6,
-          7,
-          8
-        ]
-      },
-      {
-        "bonus": {
-          "subtype": "creatureDamageMax",
-          "type": "CREATURE_DAMAGE"
-        },
-        "values": [
-          0,
-          1,
-          1,
-          2,
-          2,
-          3,
-          3,
-          4,
-          4,
-          5
-        ]
-      },
-      {
-        "bonus": {
-          "subtype": "creatureDamageMin",
-          "type": "CREATURE_DAMAGE"
-        },
-        "values": [
-          0,
-          1,
-          1,
-          2,
-          2,
-          3,
-          3,
-          4,
-          4,
-          4
-        ]
-      },
-      {
-        "bonus": {
-          "valueType": "PERCENT_TO_BASE",
-          "type": "STACK_HEALTH"
-        },
-        "values": [
-          5,
-          10,
-          15,
-          20,
-          25,
-          30,
-          35,
-          40,
-          45,
-          50
-        ]
-      },
-      {
-        "bonus": {
-          "type": "STACKS_SPEED"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          2
-        ]
-      }
-    ]
-  },
-  "refugee-town.02renaissance:rfgcGoldGolem": {
-    "stackExperience": [
-      {
-        "bonus": {
-          "subtype": "attack",
-          "type": "PRIMARY_SKILL"
-        },
-        "values": [
-          1,
-          2,
-          2,
-          3,
-          4,
-          5,
-          6,
-          6,
-          7,
-          8
-        ]
-      },
-      {
-        "bonus": {
-          "subtype": "defence",
-          "type": "PRIMARY_SKILL"
-        },
-        "values": [
-          1,
-          2,
-          2,
-          3,
-          4,
-          5,
-          5,
-          6,
-          7,
-          8
-        ]
-      },
-      {
-        "bonus": {
-          "subtype": "creatureDamageMax",
-          "type": "CREATURE_DAMAGE"
-        },
-        "values": [
-          0,
-          1,
-          1,
-          2,
-          2,
-          3,
-          3,
-          4,
-          4,
-          5
-        ]
-      },
-      {
-        "bonus": {
-          "subtype": "creatureDamageMin",
-          "type": "CREATURE_DAMAGE"
-        },
-        "values": [
-          0,
-          1,
-          1,
-          2,
-          2,
-          3,
-          3,
-          4,
-          4,
-          4
-        ]
-      },
-      {
-        "bonus": {
-          "valueType": "PERCENT_TO_BASE",
-          "type": "STACK_HEALTH"
-        },
-        "values": [
-          5,
-          10,
-          15,
-          20,
-          25,
-          30,
-          35,
-          40,
-          45,
-          50
-        ]
-      },
-      {
-        "bonus": {
-          "type": "STACKS_SPEED"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1
-        ]
-      },
-      {
-        "bonus": {
-          "type": "MAGIC_RESISTANCE"
-        },
-        "values": [
-          87,
-          89,
-          91,
-          93,
-          95,
-          97,
-          99,
-          100,
-          100,
-          100
-        ]
-      },
-      {
-        "bonus": {
-          "type": "BLOCKS_RETALIATION"
-        },
-        "values": [
-          false,
-          false,
-          false,
-          false,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true
-        ]
-      }
-    ]
-  },
-  "refugee-town.02renaissance:rfgcDiamondGolem": {
-    "stackExperience": [
-      {
-        "bonus": {
-          "subtype": "attack",
-          "type": "PRIMARY_SKILL"
-        },
-        "values": [
-          1,
-          1,
-          2,
-          3,
-          4,
-          5,
-          5,
-          6,
-          7,
-          8
-        ]
-      },
-      {
-        "bonus": {
-          "subtype": "defence",
-          "type": "PRIMARY_SKILL"
-        },
-        "values": [
-          1,
-          2,
-          3,
-          3,
-          4,
-          4,
-          6,
-          6,
-          7,
-          8
-        ]
-      },
-      {
-        "bonus": {
-          "subtype": "creatureDamageMax",
-          "type": "CREATURE_DAMAGE"
-        },
-        "values": [
-          1,
-          2,
-          2,
-          3,
-          4,
-          4,
-          5,
-          6,
-          7,
-          7
-        ]
-      },
-      {
-        "bonus": {
-          "subtype": "creatureDamageMin",
-          "type": "CREATURE_DAMAGE"
-        },
-        "values": [
-          0,
-          1,
-          2,
-          3,
-          3,
-          4,
-          5,
-          6,
-          6,
-          7
-        ]
-      },
-      {
-        "bonus": {
-          "valueType": "PERCENT_TO_BASE",
-          "type": "STACK_HEALTH"
-        },
-        "values": [
-          5,
-          10,
-          15,
-          20,
-          25,
-          30,
-          35,
-          40,
-          45,
-          50
-        ]
-      },
-      {
-        "bonus": {
-          "type": "STACKS_SPEED"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1
-        ]
-      },
-      {
-        "bonus": {
-          "type": "MAGIC_RESISTANCE"
-        },
-        "values": [
-          96,
-          97,
-          98,
-          99,
-          100,
-          100,
-          100,
-          100,
-          100,
-          100
-        ]
-      },
-      {
-        "bonus": {
-          "type": "BLOCKS_RETALIATION"
-        },
-        "values": [
-          false,
-          false,
-          false,
-          false,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true
-        ]
-      }
-    ]
-  },
-  "refugee-town.02renaissance:rfgcSorceress": {
-    "stackExperience": [
-      {
-        "bonus": {
-          "subtype": "attack",
-          "type": "PRIMARY_SKILL"
-        },
-        "values": [
-          1,
-          2,
-          3,
-          4,
-          4,
-          5,
-          6,
-          7,
-          8,
-          9
-        ]
-      },
-      {
-        "bonus": {
-          "subtype": "defence",
-          "type": "PRIMARY_SKILL"
-        },
-        "values": [
-          1,
-          2,
-          2,
-          3,
-          4,
-          5,
-          6,
-          7,
-          8,
-          9
-        ]
-      },
-      {
-        "bonus": {
-          "subtype": "creatureDamageMax",
-          "type": "CREATURE_DAMAGE"
-        },
-        "values": [
-          1,
-          2,
-          2,
-          3,
-          4,
-          4,
-          5,
-          6,
-          7,
-          7
-        ]
-      },
-      {
-        "bonus": {
-          "subtype": "creatureDamageMin",
-          "type": "CREATURE_DAMAGE"
-        },
-        "values": [
-          0,
-          1,
-          2,
-          3,
-          4,
-          5,
-          5,
-          6,
-          7,
-          8
-        ]
-      },
-      {
-        "bonus": {
-          "valueType": "PERCENT_TO_BASE",
-          "type": "STACK_HEALTH"
-        },
-        "values": [
-          5,
-          10,
-          15,
-          20,
-          25,
-          30,
-          35,
-          40,
-          45,
-          50
-        ]
-      },
-      {
-        "bonus": {
-          "type": "STACKS_SPEED"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          2
-        ]
-      },
-      {
-        "bonus": {
-          "type": "LEVEL_SPELL_IMMUNITY"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          1,
-          1,
-          2,
-          2,
-          3,
-          3,
-          4
-        ]
-      },
-      {
-        "bonus": {
-          "type": "SPELL_BEFORE_ATTACK",
-          "subtype": "spell.clone",
-          "addInfo": [
-            3,
-            1
-          ]
-        },
-        "values": [
-          0,
-          0,
-          5,
-          5,
-          10,
-          10,
-          15,
-          20,
-          20,
-          25
-        ]
-      }
-    ]
-  },
-  "refugee-town.02renaissance:rfgcEnchanter": {
-    "stackExperience": [
-      {
-        "bonus": {
-          "subtype": "attack",
-          "type": "PRIMARY_SKILL"
-        },
-        "values": [
-          1,
-          2,
-          3,
-          4,
-          4,
-          5,
-          6,
-          7,
-          8,
-          9
-        ]
-      },
-      {
-        "bonus": {
-          "subtype": "defence",
-          "type": "PRIMARY_SKILL"
-        },
-        "values": [
-          1,
-          2,
-          2,
-          3,
-          4,
-          5,
-          6,
-          7,
-          8,
-          9
-        ]
-      },
-      {
-        "bonus": {
-          "subtype": "creatureDamageMax",
-          "type": "CREATURE_DAMAGE"
-        },
-        "values": [
-          1,
-          2,
-          2,
-          3,
-          4,
-          4,
-          5,
-          6,
-          7,
-          7
-        ]
-      },
-      {
-        "bonus": {
-          "subtype": "creatureDamageMin",
-          "type": "CREATURE_DAMAGE"
-        },
-        "values": [
-          0,
-          1,
-          2,
-          3,
-          4,
-          5,
-          5,
-          6,
-          7,
-          8
-        ]
-      },
-      {
-        "bonus": {
-          "valueType": "PERCENT_TO_BASE",
-          "type": "STACK_HEALTH"
-        },
-        "values": [
-          5,
-          10,
-          15,
-          20,
-          25,
-          30,
-          35,
-          40,
-          45,
-          50
-        ]
-      },
-      {
-        "bonus": {
-          "type": "STACKS_SPEED"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          2
-        ]
-      },
-      {
-        "bonus": {
-          "type": "LEVEL_SPELL_IMMUNITY"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          1,
-          1,
-          2,
-          2,
-          3,
-          3,
-          4
-        ]
-      },
-      {
-        "bonus": {
-          "type": "SPELL_BEFORE_ATTACK",
-          "subtype": "spell.clone",
-          "addInfo": [
-            3,
-            1
-          ]
-        },
-        "values": [
-          0,
-          0,
-          5,
-          5,
-          10,
-          10,
-          15,
-          20,
-          20,
-          25
-        ]
-      }
-    ]
-  },
-  "refugee-town.02renaissance:rfgcHorseFire": {
-    "stackExperience": [
-      {
-        "bonus": {
-          "subtype": "attack",
-          "type": "PRIMARY_SKILL"
-        },
-        "values": [
-          1,
-          2,
-          3,
-          4,
-          4,
-          5,
-          6,
-          7,
-          8,
-          9
-        ]
-      },
-      {
-        "bonus": {
-          "subtype": "defence",
-          "type": "PRIMARY_SKILL"
-        },
-        "values": [
-          1,
-          2,
-          2,
-          3,
-          4,
-          5,
-          6,
-          7,
-          8,
-          9
-        ]
-      },
-      {
-        "bonus": {
-          "subtype": "creatureDamageMax",
-          "type": "CREATURE_DAMAGE"
-        },
-        "values": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          7,
-          8,
-          8,
-          9
-        ]
-      },
-      {
-        "bonus": {
-          "subtype": "creatureDamageMin",
-          "type": "CREATURE_DAMAGE"
-        },
-        "values": [
-          0,
-          1,
-          2,
-          3,
-          4,
-          5,
-          5,
-          6,
-          7,
-          8
-        ]
-      },
-      {
-        "bonus": {
-          "valueType": "PERCENT_TO_BASE",
-          "type": "STACK_HEALTH"
-        },
-        "values": [
-          5,
-          10,
-          15,
-          20,
-          25,
-          30,
-          35,
-          40,
-          45,
-          50
-        ]
-      },
-      {
-        "bonus": {
-          "type": "STACKS_SPEED"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          2
-        ]
-      },
-      {
-        "bonus": {
-          "type": "ADDITIONAL_RETALIATION"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          0,
-          1,
-          1,
-          1,
-          1,
-          1,
-          2
-        ]
-      },
-      {
-        "bonus": {
-          "type": "BATTLE_EVENT_TRIGGER",
-          "subtype": "refugee-town:rankFear",
-          "val": 10,
-          "description": "Enemy living creatures have a 10% chance to freeze in fear."
-        },
-        "values": [
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          true,
-          true
-        ]
-      },
-      {
-        "bonus": {
-          "type": "SPELL_BEFORE_ATTACK",
-          "subtype": "spell.curse",
-          "addInfo": [
-            3,
-            2
-          ]
-        },
-        "values": [
-          5,
-          10,
-          15,
-          20,
-          25,
-          30,
-          35,
-          40,
-          45,
-          50
-        ]
-      }
-    ]
-  },
-  "refugee-town.02renaissance:rfgcHorseBlack": {
-    "stackExperience": [
-      {
-        "bonus": {
-          "subtype": "attack",
-          "type": "PRIMARY_SKILL"
-        },
-        "values": [
-          1,
-          2,
-          3,
-          4,
-          4,
-          5,
-          6,
-          7,
-          8,
-          9
-        ]
-      },
-      {
-        "bonus": {
-          "subtype": "defence",
-          "type": "PRIMARY_SKILL"
-        },
-        "values": [
-          1,
-          2,
-          2,
-          3,
-          4,
-          5,
-          6,
-          7,
-          8,
-          9
-        ]
-      },
-      {
-        "bonus": {
-          "subtype": "creatureDamageMax",
-          "type": "CREATURE_DAMAGE"
-        },
-        "values": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          7,
-          8,
-          8,
-          9
-        ]
-      },
-      {
-        "bonus": {
-          "subtype": "creatureDamageMin",
-          "type": "CREATURE_DAMAGE"
-        },
-        "values": [
-          0,
-          1,
-          2,
-          3,
-          4,
-          5,
-          5,
-          6,
-          7,
-          8
-        ]
-      },
-      {
-        "bonus": {
-          "valueType": "PERCENT_TO_BASE",
-          "type": "STACK_HEALTH"
-        },
-        "values": [
-          5,
-          10,
-          15,
-          20,
-          25,
-          30,
-          35,
-          40,
-          45,
-          50
-        ]
-      },
-      {
-        "bonus": {
-          "type": "STACKS_SPEED"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          2
-        ]
-      },
-      {
-        "bonus": {
-          "type": "ADDITIONAL_RETALIATION"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          0,
-          1,
-          1,
-          1,
-          1,
-          1,
-          2
-        ]
-      },
-      {
-        "bonus": {
-          "type": "BATTLE_EVENT_TRIGGER",
-          "subtype": "refugee-town:rankFear",
-          "val": 10,
-          "description": "Enemy living creatures have a 10% chance to freeze in fear."
-        },
-        "values": [
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          true,
-          true,
-          true,
-          true
-        ]
-      },
-      {
-        "bonus": {
-          "type": "SPELL_BEFORE_ATTACK",
-          "subtype": "spell.curse",
-          "addInfo": [
-            3,
-            2
-          ]
-        },
-        "values": [
-          5,
-          10,
-          15,
-          20,
-          25,
-          30,
-          35,
-          40,
-          45,
-          50
-        ]
-      }
-    ]
-  },
-  "refugee-town.02renaissance:rfgcAngraMainyu": {
-    "stackExperience": [
-      {
-        "bonus": {
-          "subtype": "attack",
-          "type": "PRIMARY_SKILL"
-        },
-        "values": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          7,
-          8,
-          9,
-          10
-        ]
-      },
-      {
-        "bonus": {
-          "subtype": "defence",
-          "type": "PRIMARY_SKILL"
-        },
-        "values": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          7,
-          8,
-          9,
-          10
-        ]
-      },
-      {
-        "bonus": {
-          "subtype": "creatureDamageBoth",
-          "type": "CREATURE_DAMAGE"
-        },
-        "values": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          7,
-          8,
-          9,
-          10
-        ]
-      },
-      {
-        "bonus": {
-          "valueType": "PERCENT_TO_BASE",
-          "type": "STACK_HEALTH"
-        },
-        "values": [
-          5,
-          10,
-          15,
-          20,
-          25,
-          30,
-          35,
-          40,
-          45,
-          50
-        ]
-      },
-      {
-        "bonus": {
-          "type": "STACKS_SPEED"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          1,
-          1,
-          2,
-          2,
-          3,
-          3,
-          4
-        ]
-      },
-      {
-        "bonus": {
-          "type": "MAGIC_RESISTANCE"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          10,
-          20,
-          30,
-          40,
-          50
-        ]
-      },
-      {
-        "bonus": {
-          "type": "ADDITIONAL_RETALIATION"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          0,
-          1,
-          1,
-          1,
-          1,
-          2,
-          2
-        ]
-      },
-      {
-        "bonus": {
-          "type": "DOUBLE_DAMAGE_CHANCE"
-        },
-        "values": [
-          0,
-          0,
-          2,
-          5,
-          7,
-          10,
-          12,
-          15,
-          17,
-          20
-        ]
-      },
-      {
-        "bonus": {
-          "type": "BATTLE_EVENT_TRIGGER",
-          "subtype": "refugee-town:rankFear",
-          "val": 10,
-          "description": "Enemy living creatures have a 10% chance to freeze in fear."
-        },
-        "values": [
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          true,
-          true,
-          true,
-          true
-        ]
-      }
-    ]
-  },
-  "refugee-town.02renaissance:rfgcAhriman": {
-    "stackExperience": [
-      {
-        "bonus": {
-          "subtype": "attack",
-          "type": "PRIMARY_SKILL"
-        },
-        "values": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          7,
-          8,
-          9,
-          10
-        ]
-      },
-      {
-        "bonus": {
-          "subtype": "defence",
-          "type": "PRIMARY_SKILL"
-        },
-        "values": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          7,
-          8,
-          9,
-          10
-        ]
-      },
-      {
-        "bonus": {
-          "subtype": "creatureDamageBoth",
-          "type": "CREATURE_DAMAGE"
-        },
-        "values": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          7,
-          8,
-          9,
-          10
-        ]
-      },
-      {
-        "bonus": {
-          "valueType": "PERCENT_TO_BASE",
-          "type": "STACK_HEALTH"
-        },
-        "values": [
-          5,
-          10,
-          15,
-          20,
-          25,
-          30,
-          35,
-          40,
-          45,
-          50
-        ]
-      },
-      {
-        "bonus": {
-          "type": "STACKS_SPEED"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          1,
-          1,
-          2,
-          2,
-          3,
-          3,
-          4
-        ]
-      },
-      {
-        "bonus": {
-          "type": "MAGIC_RESISTANCE"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          10,
-          20,
-          30,
-          40,
-          50
-        ]
-      },
-      {
-        "bonus": {
-          "type": "ADDITIONAL_RETALIATION"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          0,
-          1,
-          1,
-          1,
-          1,
-          2,
-          2
-        ]
-      },
-      {
-        "bonus": {
-          "type": "DOUBLE_DAMAGE_CHANCE"
-        },
-        "values": [
-          0,
-          0,
-          2,
-          5,
-          7,
-          10,
-          12,
-          15,
-          17,
-          20
-        ]
-      },
-      {
-        "bonus": {
-          "type": "BATTLE_EVENT_TRIGGER",
-          "subtype": "refugee-town:rankFear",
-          "val": 10,
-          "description": "Enemy living creatures have a 10% chance to freeze in fear."
-        },
-        "values": [
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          true,
-          true,
-          true,
-          true
-        ]
-      }
-    ]
-  }
+	"refugee-town.02renaissance:rfgcRogue" : {
+		"stackExperience" : [
+			{
+				"bonus" : {
+					"subtype" : "attack",
+					"type" : "PRIMARY_SKILL"
+				},
+				"values" : [
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "defence",
+					"type" : "PRIMARY_SKILL"
+				},
+				"values" : [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4,
+					4
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "creatureDamageMax",
+					"type" : "CREATURE_DAMAGE"
+				},
+				"values" : [
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "creatureDamageMin",
+					"type" : "CREATURE_DAMAGE"
+				},
+				"values" : [
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3
+				]
+			},
+			{
+				"bonus" : {
+					"valueType" : "PERCENT_TO_BASE",
+					"type" : "STACK_HEALTH"
+				},
+				"values" : [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACKS_SPEED"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "BLOCKS_RETALIATION"
+				},
+				"values" : [
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "SPELL_AFTER_ATTACK",
+					"subtype" : "spell.poison",
+					"addInfo" : [
+						3,
+						2
+					]
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					20,
+					30,
+					40,
+					50
+				]
+			}
+		]
+	},
+	"refugee-town.02renaissance:rfgcSpy" : {
+		"stackExperience" : [
+			{
+				"bonus" : {
+					"subtype" : "attack",
+					"type" : "PRIMARY_SKILL"
+				},
+				"values" : [
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "defence",
+					"type" : "PRIMARY_SKILL"
+				},
+				"values" : [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4,
+					4
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "creatureDamageMax",
+					"type" : "CREATURE_DAMAGE"
+				},
+				"values" : [
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "creatureDamageMin",
+					"type" : "CREATURE_DAMAGE"
+				},
+				"values" : [
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3
+				]
+			},
+			{
+				"bonus" : {
+					"valueType" : "PERCENT_TO_BASE",
+					"type" : "STACK_HEALTH"
+				},
+				"values" : [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACKS_SPEED"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "BLOCKS_RETALIATION"
+				},
+				"values" : [
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "SPELL_AFTER_ATTACK",
+					"subtype" : "spell.poison",
+					"addInfo" : [
+						3,
+						2
+					]
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					20,
+					30,
+					40,
+					50
+				]
+			}
+		]
+	},
+	"refugee-town.02renaissance:rfgcVagabond" : {
+		"stackExperience" : [
+			{
+				"bonus" : {
+					"subtype" : "attack",
+					"type" : "PRIMARY_SKILL"
+				},
+				"values" : [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "defence",
+					"type" : "PRIMARY_SKILL"
+				},
+				"values" : [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "creatureDamageMax",
+					"type" : "CREATURE_DAMAGE"
+				},
+				"values" : [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "creatureDamageMin",
+					"type" : "CREATURE_DAMAGE"
+				},
+				"values" : [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus" : {
+					"valueType" : "PERCENT_TO_BASE",
+					"type" : "STACK_HEALTH"
+				},
+				"values" : [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACKS_SPEED"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "JOUSTING",
+					"val" : 5,
+					"valueType" : "AT_LEAST"
+				},
+				"values" : [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"refugee-town.02renaissance:rfgcNomad" : {
+		"stackExperience" : [
+			{
+				"bonus" : {
+					"subtype" : "attack",
+					"type" : "PRIMARY_SKILL"
+				},
+				"values" : [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "defence",
+					"type" : "PRIMARY_SKILL"
+				},
+				"values" : [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "creatureDamageMax",
+					"type" : "CREATURE_DAMAGE"
+				},
+				"values" : [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "creatureDamageMin",
+					"type" : "CREATURE_DAMAGE"
+				},
+				"values" : [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus" : {
+					"valueType" : "PERCENT_TO_BASE",
+					"type" : "STACK_HEALTH"
+				},
+				"values" : [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACKS_SPEED"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "JOUSTING",
+					"val" : 5,
+					"valueType" : "AT_LEAST"
+				},
+				"values" : [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"refugee-town.02renaissance:rfgcSagit" : {
+		"stackExperience" : [
+			{
+				"bonus" : {
+					"subtype" : "attack",
+					"type" : "PRIMARY_SKILL"
+				},
+				"values" : [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "defence",
+					"type" : "PRIMARY_SKILL"
+				},
+				"values" : [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "creatureDamageMax",
+					"type" : "CREATURE_DAMAGE"
+				},
+				"values" : [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "creatureDamageMin",
+					"type" : "CREATURE_DAMAGE"
+				},
+				"values" : [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					4
+				]
+			},
+			{
+				"bonus" : {
+					"valueType" : "PERCENT_TO_BASE",
+					"type" : "STACK_HEALTH"
+				},
+				"values" : [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACKS_SPEED"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			}
+		]
+	},
+	"refugee-town.02renaissance:rfgcSharp" : {
+		"stackExperience" : [
+			{
+				"bonus" : {
+					"subtype" : "attack",
+					"type" : "PRIMARY_SKILL"
+				},
+				"values" : [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "defence",
+					"type" : "PRIMARY_SKILL"
+				},
+				"values" : [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "creatureDamageMax",
+					"type" : "CREATURE_DAMAGE"
+				},
+				"values" : [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "creatureDamageMin",
+					"type" : "CREATURE_DAMAGE"
+				},
+				"values" : [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					4
+				]
+			},
+			{
+				"bonus" : {
+					"valueType" : "PERCENT_TO_BASE",
+					"type" : "STACK_HEALTH"
+				},
+				"values" : [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACKS_SPEED"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			}
+		]
+	},
+	"refugee-town.02renaissance:rfgcGoldGolem" : {
+		"stackExperience" : [
+			{
+				"bonus" : {
+					"subtype" : "attack",
+					"type" : "PRIMARY_SKILL"
+				},
+				"values" : [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "defence",
+					"type" : "PRIMARY_SKILL"
+				},
+				"values" : [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "creatureDamageMax",
+					"type" : "CREATURE_DAMAGE"
+				},
+				"values" : [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "creatureDamageMin",
+					"type" : "CREATURE_DAMAGE"
+				},
+				"values" : [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					4
+				]
+			},
+			{
+				"bonus" : {
+					"valueType" : "PERCENT_TO_BASE",
+					"type" : "STACK_HEALTH"
+				},
+				"values" : [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACKS_SPEED"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "MAGIC_RESISTANCE"
+				},
+				"values" : [
+					87,
+					89,
+					91,
+					93,
+					95,
+					97,
+					99,
+					100,
+					100,
+					100
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "BLOCKS_RETALIATION"
+				},
+				"values" : [
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"refugee-town.02renaissance:rfgcDiamondGolem" : {
+		"stackExperience" : [
+			{
+				"bonus" : {
+					"subtype" : "attack",
+					"type" : "PRIMARY_SKILL"
+				},
+				"values" : [
+					1,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "defence",
+					"type" : "PRIMARY_SKILL"
+				},
+				"values" : [
+					1,
+					2,
+					3,
+					3,
+					4,
+					4,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "creatureDamageMax",
+					"type" : "CREATURE_DAMAGE"
+				},
+				"values" : [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					7
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "creatureDamageMin",
+					"type" : "CREATURE_DAMAGE"
+				},
+				"values" : [
+					0,
+					1,
+					2,
+					3,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7
+				]
+			},
+			{
+				"bonus" : {
+					"valueType" : "PERCENT_TO_BASE",
+					"type" : "STACK_HEALTH"
+				},
+				"values" : [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACKS_SPEED"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "MAGIC_RESISTANCE"
+				},
+				"values" : [
+					96,
+					97,
+					98,
+					99,
+					100,
+					100,
+					100,
+					100,
+					100,
+					100
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "BLOCKS_RETALIATION"
+				},
+				"values" : [
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"refugee-town.02renaissance:rfgcSorceress" : {
+		"stackExperience" : [
+			{
+				"bonus" : {
+					"subtype" : "attack",
+					"type" : "PRIMARY_SKILL"
+				},
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "defence",
+					"type" : "PRIMARY_SKILL"
+				},
+				"values" : [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "creatureDamageMax",
+					"type" : "CREATURE_DAMAGE"
+				},
+				"values" : [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					7
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "creatureDamageMin",
+					"type" : "CREATURE_DAMAGE"
+				},
+				"values" : [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus" : {
+					"valueType" : "PERCENT_TO_BASE",
+					"type" : "STACK_HEALTH"
+				},
+				"values" : [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACKS_SPEED"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "LEVEL_SPELL_IMMUNITY"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "SPELL_BEFORE_ATTACK",
+					"subtype" : "spell.clone",
+					"addInfo" : [
+						3,
+						1
+					]
+				},
+				"values" : [
+					0,
+					0,
+					5,
+					5,
+					10,
+					10,
+					15,
+					20,
+					20,
+					25
+				]
+			}
+		]
+	},
+	"refugee-town.02renaissance:rfgcEnchanter" : {
+		"stackExperience" : [
+			{
+				"bonus" : {
+					"subtype" : "attack",
+					"type" : "PRIMARY_SKILL"
+				},
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "defence",
+					"type" : "PRIMARY_SKILL"
+				},
+				"values" : [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "creatureDamageMax",
+					"type" : "CREATURE_DAMAGE"
+				},
+				"values" : [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					7
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "creatureDamageMin",
+					"type" : "CREATURE_DAMAGE"
+				},
+				"values" : [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus" : {
+					"valueType" : "PERCENT_TO_BASE",
+					"type" : "STACK_HEALTH"
+				},
+				"values" : [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACKS_SPEED"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "LEVEL_SPELL_IMMUNITY"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "SPELL_BEFORE_ATTACK",
+					"subtype" : "spell.clone",
+					"addInfo" : [
+						3,
+						1
+					]
+				},
+				"values" : [
+					0,
+					0,
+					5,
+					5,
+					10,
+					10,
+					15,
+					20,
+					20,
+					25
+				]
+			}
+		]
+	},
+	"refugee-town.02renaissance:rfgcHorseFire" : {
+		"stackExperience" : [
+			{
+				"bonus" : {
+					"subtype" : "attack",
+					"type" : "PRIMARY_SKILL"
+				},
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "defence",
+					"type" : "PRIMARY_SKILL"
+				},
+				"values" : [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "creatureDamageMax",
+					"type" : "CREATURE_DAMAGE"
+				},
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					8,
+					9
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "creatureDamageMin",
+					"type" : "CREATURE_DAMAGE"
+				},
+				"values" : [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus" : {
+					"valueType" : "PERCENT_TO_BASE",
+					"type" : "STACK_HEALTH"
+				},
+				"values" : [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACKS_SPEED"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "ADDITIONAL_RETALIATION"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "BATTLE_EVENT_TRIGGER",
+					"subtype" : "refugee-town:rankFear",
+					"val" : 10,
+					"description" : "Enemy living creatures have a 10% chance to freeze in fear."
+				},
+				"values" : [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "SPELL_BEFORE_ATTACK",
+					"subtype" : "spell.curse",
+					"addInfo" : [
+						3,
+						2
+					]
+				},
+				"values" : [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			}
+		]
+	},
+	"refugee-town.02renaissance:rfgcHorseBlack" : {
+		"stackExperience" : [
+			{
+				"bonus" : {
+					"subtype" : "attack",
+					"type" : "PRIMARY_SKILL"
+				},
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "defence",
+					"type" : "PRIMARY_SKILL"
+				},
+				"values" : [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "creatureDamageMax",
+					"type" : "CREATURE_DAMAGE"
+				},
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					8,
+					9
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "creatureDamageMin",
+					"type" : "CREATURE_DAMAGE"
+				},
+				"values" : [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus" : {
+					"valueType" : "PERCENT_TO_BASE",
+					"type" : "STACK_HEALTH"
+				},
+				"values" : [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACKS_SPEED"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "ADDITIONAL_RETALIATION"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "BATTLE_EVENT_TRIGGER",
+					"subtype" : "refugee-town:rankFear",
+					"val" : 10,
+					"description" : "Enemy living creatures have a 10% chance to freeze in fear."
+				},
+				"values" : [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "SPELL_BEFORE_ATTACK",
+					"subtype" : "spell.curse",
+					"addInfo" : [
+						3,
+						2
+					]
+				},
+				"values" : [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			}
+		]
+	},
+	"refugee-town.02renaissance:rfgcAngraMainyu" : {
+		"stackExperience" : [
+			{
+				"bonus" : {
+					"subtype" : "attack",
+					"type" : "PRIMARY_SKILL"
+				},
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "defence",
+					"type" : "PRIMARY_SKILL"
+				},
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "creatureDamageBoth",
+					"type" : "CREATURE_DAMAGE"
+				},
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus" : {
+					"valueType" : "PERCENT_TO_BASE",
+					"type" : "STACK_HEALTH"
+				},
+				"values" : [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACKS_SPEED"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "MAGIC_RESISTANCE"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					0,
+					10,
+					20,
+					30,
+					40,
+					50
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "ADDITIONAL_RETALIATION"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "DOUBLE_DAMAGE_CHANCE"
+				},
+				"values" : [
+					0,
+					0,
+					2,
+					5,
+					7,
+					10,
+					12,
+					15,
+					17,
+					20
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "BATTLE_EVENT_TRIGGER",
+					"subtype" : "refugee-town:rankFear",
+					"val" : 10,
+					"description" : "Enemy living creatures have a 10% chance to freeze in fear."
+				},
+				"values" : [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"refugee-town.02renaissance:rfgcAhriman" : {
+		"stackExperience" : [
+			{
+				"bonus" : {
+					"subtype" : "attack",
+					"type" : "PRIMARY_SKILL"
+				},
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "defence",
+					"type" : "PRIMARY_SKILL"
+				},
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "creatureDamageBoth",
+					"type" : "CREATURE_DAMAGE"
+				},
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus" : {
+					"valueType" : "PERCENT_TO_BASE",
+					"type" : "STACK_HEALTH"
+				},
+				"values" : [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACKS_SPEED"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "MAGIC_RESISTANCE"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					0,
+					10,
+					20,
+					30,
+					40,
+					50
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "ADDITIONAL_RETALIATION"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "DOUBLE_DAMAGE_CHANCE"
+				},
+				"values" : [
+					0,
+					0,
+					2,
+					5,
+					7,
+					10,
+					12,
+					15,
+					17,
+					20
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "BATTLE_EVENT_TRIGGER",
+					"subtype" : "refugee-town:rankFear",
+					"val" : 10,
+					"description" : "Enemy living creatures have a 10% chance to freeze in fear."
+				},
+				"values" : [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true
+				]
+			}
+		]
+	}
 }

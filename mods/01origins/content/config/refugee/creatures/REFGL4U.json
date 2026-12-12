@@ -1,54 +1,54 @@
 {
-	"rfgEnchanter": {
-		"name": {
-			"plural": "Enchanters",
-			"singular": "Enchanter"
+	"rfgEnchanter" : {
+		"name" : {
+			"plural" : "Enchanters",
+			"singular" : "Enchanter"
 		},
-		"advMapAmount": {
-			"min": 10,
-			"max": 20
+		"advMapAmount" : {
+			"min" : 10,
+			"max" : 20
 		},
-		"faction": "refugee",
-		"level": 4,
-		"attack": 10,
-		"defense": 8,
-		"damage": {
-			"min": 8,
-			"max": 8
+		"faction" : "refugee",
+		"level" : 4,
+		"attack" : 10,
+		"defense" : 8,
+		"damage" : {
+			"min" : 8,
+			"max" : 8
 		},
-		"hitPoints": 30,
-		"speed": 8,
-		"shots": 32,
-		"growth": 4,
-		"fightValue": 714,
-		"aiValue": 610,
-		"cost": {
-			"gold": 400
+		"hitPoints" : 30,
+		"speed" : 8,
+		"shots" : 32,
+		"growth" : 4,
+		"fightValue" : 714,
+		"aiValue" : 610,
+		"cost" : {
+			"gold" : 400
 		},
-		"doubleWide": false,
-		"graphics": {
-			"animationTime": {
-				"attack": 1,
-				"idle": 10,
-				"walk": 1
+		"doubleWide" : false,
+		"graphics" : {
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
 			},
-			"animation": "refugee/creatures/battle/REFGL4U.def",
-			"map": "refugee/creatures/map/AVWREFG08.def",
-			"iconSmall": "refugee/creatures/iconsSmall/CRRF008S.png",
-			"iconLarge": "refugee/creatures/iconsBig/CRRF008.png",
-			"timeBetweenFidgets": 1,
-			"missile": {
-				"projectile": "refugee/creatures/projectile/CPRZEAX.def",
-				"attackClimaxFrame": 4,
-				"offset": {
-					"lowerX": 62,
-					"lowerY": -93,
-					"middleX": 62,
-					"middleY": -93,
-					"upperX": 62,
-					"upperY": -93
+			"animation" : "refugee/creatures/battle/REFGL4U.def",
+			"map" : "refugee/creatures/map/AVWREFG08.def",
+			"iconSmall" : "refugee/creatures/iconsSmall/CRRF008S.png",
+			"iconLarge" : "refugee/creatures/iconsBig/CRRF008.png",
+			"timeBetweenFidgets" : 1,
+			"missile" : {
+				"projectile" : "refugee/creatures/projectile/CPRZEAX.def",
+				"attackClimaxFrame" : 4,
+				"offset" : {
+					"lowerX" : 62,
+					"lowerY" : -93,
+					"middleX" : 62,
+					"middleY" : -93,
+					"upperX" : 62,
+					"upperY" : -93
 				},
-				"frameAngles": [
+				"frameAngles" : [
 					90,
 					72,
 					45,
@@ -64,60 +64,60 @@
 				]
 			}
 		},
-		"sound": {
-			"attack": "ENCHATTK.wav",
-			"defend": "ENCHDFND.wav",
-			"killed": "ENCHKILL.wav",
-			"move": "ENCHMOVE.wav",
-			"shoot": "ENCHSHOT.wav",
-			"wince": "ENCHWNCE.wav"
+		"sound" : {
+			"attack" : "ENCHATTK.wav",
+			"defend" : "ENCHDFND.wav",
+			"killed" : "ENCHKILL.wav",
+			"move" : "ENCHMOVE.wav",
+			"shoot" : "ENCHSHOT.wav",
+			"wince" : "ENCHWNCE.wav"
 		},
-		"abilities": {
-			"canShoot": {
-				"type": "SHOOTER"
+		"abilities" : {
+			"canShoot" : {
+				"type" : "SHOOTER"
 			},
-			"noPenalty": {
-				"type": "NO_WALL_PENALTY"
+			"noPenalty" : {
+				"type" : "NO_WALL_PENALTY"
 			},
-			"casts": {
-				"type": "CASTS",
-				"val": 5
+			"casts" : {
+				"type" : "CASTS",
+				"val" : 5
 			},
-			"castsAirShield": {
-				"type": "ENCHANTER",
-				"subtype": "spell.airShield",
-				"val": 3,
-				"addInfo": 3
+			"castsAirShield" : {
+				"type" : "ENCHANTER",
+				"subtype" : "spell.airShield",
+				"val" : 3,
+				"addInfo" : 3
 			},
-			"castsBless": {
-				"type": "ENCHANTER",
-				"subtype": "spell.bless",
-				"val": 3,
-				"addInfo": 3
+			"castsBless" : {
+				"type" : "ENCHANTER",
+				"subtype" : "spell.bless",
+				"val" : 3,
+				"addInfo" : 3
 			},
-			"castsWeakness": {
-				"type": "ENCHANTER",
-				"subtype": "spell.weakness",
-				"val": 3,
-				"addInfo": 3
+			"castsWeakness" : {
+				"type" : "ENCHANTER",
+				"subtype" : "spell.weakness",
+				"val" : 3,
+				"addInfo" : 3
 			},
-			"castsStoneSkin": {
-				"type": "ENCHANTER",
-				"subtype": "spell.stoneSkin",
-				"val": 3,
-				"addInfo": 3
+			"castsStoneSkin" : {
+				"type" : "ENCHANTER",
+				"subtype" : "spell.stoneSkin",
+				"val" : 3,
+				"addInfo" : 3
 			},
-			"castsSlow": {
-				"type": "ENCHANTER",
-				"subtype": "spell.slow",
-				"val": 3,
-				"addInfo": 3
+			"castsSlow" : {
+				"type" : "ENCHANTER",
+				"subtype" : "spell.slow",
+				"val" : 3,
+				"addInfo" : 3
 			},
-			"castsHaste": {
-				"type": "ENCHANTER",
-				"subtype": "spell.haste",
-				"val": 3,
-				"addInfo": 3
+			"castsHaste" : {
+				"type" : "ENCHANTER",
+				"subtype" : "spell.haste",
+				"val" : 3,
+				"addInfo" : 3
 			}
 		}
 	}

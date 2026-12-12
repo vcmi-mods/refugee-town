@@ -1,131 +1,131 @@
 {
-	"refugee": {
-		"town": {
-			"buildings": {
-				"mageGuild1": {
-					"name": "Mage Guild 1",
-					"description": "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
-					"cost": {
-						"gold": 2000,
-						"wood": 5,
-						"ore": 5
+	"refugee" : {
+		"town" : {
+			"buildings" : {
+				"mageGuild1" : {
+					"name" : "Mage Guild 1",
+					"description" : "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
+					"cost" : {
+						"gold" : 2000,
+						"wood" : 5,
+						"ore" : 5
 					}
 				},
-				"mageGuild2": {
-					"name": "Mage Guild 2",
-					"description": "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
-					"cost": {
-						"gold": 1000,
-						"wood": 5,
-						"ore": 5,
-						"mercury": 4,
-						"crystal": 4,
-						"sulfur": 4,
-						"gems": 4
+				"mageGuild2" : {
+					"name" : "Mage Guild 2",
+					"description" : "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
+					"cost" : {
+						"gold" : 1000,
+						"wood" : 5,
+						"ore" : 5,
+						"mercury" : 4,
+						"crystal" : 4,
+						"sulfur" : 4,
+						"gems" : 4
 					},
-					"upgrades": "mageGuild1"
+					"upgrades" : "mageGuild1"
 				},
-				"mageGuild3": {
-					"name": "Mage Guild 3",
-					"description": "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
-					"cost": {
-						"gold": 1000,
-						"wood": 5,
-						"ore": 5,
-						"mercury": 6,
-						"crystal": 6,
-						"sulfur": 6,
-						"gems": 6
+				"mageGuild3" : {
+					"name" : "Mage Guild 3",
+					"description" : "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
+					"cost" : {
+						"gold" : 1000,
+						"wood" : 5,
+						"ore" : 5,
+						"mercury" : 6,
+						"crystal" : 6,
+						"sulfur" : 6,
+						"gems" : 6
 					},
-					"upgrades": "mageGuild2"
+					"upgrades" : "mageGuild2"
 				},
-				"mageGuild4": {
-					"name": "Mage Guild 4",
-					"description": "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
-					"cost": {
-						"gold": 1000,
-						"wood": 5,
-						"ore": 5,
-						"mercury": 8,
-						"crystal": 8,
-						"sulfur": 8,
-						"gems": 8
+				"mageGuild4" : {
+					"name" : "Mage Guild 4",
+					"description" : "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
+					"cost" : {
+						"gold" : 1000,
+						"wood" : 5,
+						"ore" : 5,
+						"mercury" : 8,
+						"crystal" : 8,
+						"sulfur" : 8,
+						"gems" : 8
 					},
-					"upgrades": "mageGuild3"
+					"upgrades" : "mageGuild3"
 				},
-				"mageGuild5": {
-					"name": "Mage Guild 5",
-					"description": "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
-					"cost": {
-						"gold": 1000,
-						"wood": 5,
-						"ore": 5,
-						"mercury": 10,
-						"crystal": 10,
-						"sulfur": 10,
-						"gems": 10
+				"mageGuild5" : {
+					"name" : "Mage Guild 5",
+					"description" : "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
+					"cost" : {
+						"gold" : 1000,
+						"wood" : 5,
+						"ore" : 5,
+						"mercury" : 10,
+						"crystal" : 10,
+						"sulfur" : 10,
+						"gems" : 10
 					},
-					"upgrades": "mageGuild4"
+					"upgrades" : "mageGuild4"
 				},
-				"tavern": {
-					"name": "Tavern",
-					"description": "The Tavern increases increases morale for troops defending the city.",
-					"cost": {
-						"gold": 500,
-						"wood": 5
+				"tavern" : {
+					"name" : "Tavern",
+					"description" : "The Tavern increases increases morale for troops defending the city.",
+					"cost" : {
+						"gold" : 500,
+						"wood" : 5
 					}
 				},
-				"fort": {
-					"name": "Fort",
-					"description": "The Fort provides your town with defensive walls.",
-					"cost": {
-						"gold": 5000,
-						"wood": 20,
-						"ore": 20
+				"fort" : {
+					"name" : "Fort",
+					"description" : "The Fort provides your town with defensive walls.",
+					"cost" : {
+						"gold" : 5000,
+						"wood" : 20,
+						"ore" : 20
 					}
 				},
-				"citadel": {
-					"name": "Citadel",
-					"description": "Including a 50% increase to base creature growth, the Citadel adds a keep, and other terrain obstacles, to a town's defenses.",
-					"cost": {
-						"gold": 2500,
-						"ore": 5
+				"citadel" : {
+					"name" : "Citadel",
+					"description" : "Including a 50% increase to base creature growth, the Citadel adds a keep, and other terrain obstacles, to a town's defenses.",
+					"cost" : {
+						"gold" : 2500,
+						"ore" : 5
 					},
-					"upgrades": "fort"
+					"upgrades" : "fort"
 				},
-				"castle": {
-					"name": "Castle",
-					"description": "The Castle adds two arrow towers, fortifies your town's defenses, and doubles base creature growth.",
-					"cost": {
-						"gold": 5000,
-						"wood": 10,
-						"ore": 10
+				"castle" : {
+					"name" : "Castle",
+					"description" : "The Castle adds two arrow towers, fortifies your town's defenses, and doubles base creature growth.",
+					"cost" : {
+						"gold" : 5000,
+						"wood" : 10,
+						"ore" : 10
 					},
-					"upgrades": "citadel"
+					"upgrades" : "citadel"
 				},
-				"villageHall": {
-					"name": "Village Hall",
-					"description": "The Village Hall allows you to purchase town structures and earns your kingdom 500 gold per day.",
-					"mode": "auto"
+				"villageHall" : {
+					"name" : "Village Hall",
+					"description" : "The Village Hall allows you to purchase town structures and earns your kingdom 500 gold per day.",
+					"mode" : "auto"
 				},
-				"townHall": {
-					"name": "Town Hall",
-					"description": "The Town Hall allows you to purchase town structures and earns your kingdom 1000 gold per day.",
-					"cost": {
-						"gold": 2500
+				"townHall" : {
+					"name" : "Town Hall",
+					"description" : "The Town Hall allows you to purchase town structures and earns your kingdom 1000 gold per day.",
+					"cost" : {
+						"gold" : 2500
 					},
-					"requires": [
+					"requires" : [
 						"tavern"
 					],
-					"upgrades": "villageHall"
+					"upgrades" : "villageHall"
 				},
-				"cityHall": {
-					"name": "City Hall",
-					"description": "The City Hall allows you to purchase town structures and earns your kingdom 2000 gold per day.",
-					"cost": {
-						"gold": 5000
+				"cityHall" : {
+					"name" : "City Hall",
+					"description" : "The City Hall allows you to purchase town structures and earns your kingdom 2000 gold per day.",
+					"cost" : {
+						"gold" : 5000
 					},
-					"requires": [
+					"requires" : [
 						"allOf",
 						[
 							"mageGuild1"
@@ -137,67 +137,67 @@
 							"blacksmith"
 						]
 					],
-					"upgrades": "townHall"
+					"upgrades" : "townHall"
 				},
-				"capitol": {
-					"name": "Capitol",
-					"description": "The Capitol earns your kingdom 4000 gold per day.",
-					"cost": {
-						"gold": 10000
+				"capitol" : {
+					"name" : "Capitol",
+					"description" : "The Capitol earns your kingdom 4000 gold per day.",
+					"cost" : {
+						"gold" : 10000
 					},
-					"requires": [
+					"requires" : [
 						"castle"
 					],
-					"upgrades": "cityHall"
+					"upgrades" : "cityHall"
 				},
-				"marketplace": {
-					"name": "Marketplace",
-					"description": "With the Marketplace, you can buy and sell resources (exchange rates increase with each Marketplace you own).",
-					"cost": {
-						"gold": 500,
-						"wood": 5
+				"marketplace" : {
+					"name" : "Marketplace",
+					"description" : "With the Marketplace, you can buy and sell resources (exchange rates increase with each Marketplace you own).",
+					"cost" : {
+						"gold" : 500,
+						"wood" : 5
 					}
 				},
-				"resourceSilo": {
-					"name": "Resource Silo",
-					"description": "The Resource Silo provides you with an additional +1 sulfur each day.",
-					"cost": {
-						"gold": 5000,
-						"ore": 5
+				"resourceSilo" : {
+					"name" : "Resource Silo",
+					"description" : "The Resource Silo provides you with an additional +1 sulfur each day.",
+					"cost" : {
+						"gold" : 5000,
+						"ore" : 5
 					},
-					"requires": [
+					"requires" : [
 						"marketplace"
 					],
-					"produce": {
-						"sulfur": 1
+					"produce" : {
+						"sulfur" : 1
 					}
 				},
-				"blacksmith": {
-					"name": "Blacksmith",
-					"description": "The Blacksmith provides your armies with First Aid Tent.",
-					"cost": {
-						"gold": 1000,
-						"wood": 5
+				"blacksmith" : {
+					"name" : "Blacksmith",
+					"description" : "The Blacksmith provides your armies with First Aid Tent.",
+					"cost" : {
+						"gold" : 1000,
+						"wood" : 5
 					}
 				},
-				"horde1": {
-					"name": "Stables",
-					"description": "Stables increases weekly production of Boars by 6 per week.",
-					"cost": {
-						"gold": 1000
+				"horde1" : {
+					"name" : "Stables",
+					"description" : "Stables increases weekly production of Boars by 6 per week.",
+					"cost" : {
+						"gold" : 1000
 					},
-					"requires": [
+					"requires" : [
 						"dwellingLvl2"
 					],
-					"upgrades": "dwellingLvl2"
+					"upgrades" : "dwellingLvl2"
 				},
-				"horde1Upgr": {
-					"name": "Stables",
-					"description": "Stables increases weekly production of Nomads by 6 per week.",
-					"cost": {
-						"gold": 1000
+				"horde1Upgr" : {
+					"name" : "Stables",
+					"description" : "Stables increases weekly production of Nomads by 6 per week.",
+					"cost" : {
+						"gold" : 1000
 					},
-					"requires": [
+					"requires" : [
 						"allOf",
 						[
 							"horde1"
@@ -206,52 +206,52 @@
 							"dwellingUpLvl2"
 						]
 					],
-					"upgrades": "dwellingUpLvl2",
-					"mode": "auto"
+					"upgrades" : "dwellingUpLvl2",
+					"mode" : "auto"
 				},
-				"horde2": {
-					"name": "Factory Expansion",
-					"description": "Factory Expansion increases weekly production of Gold Golems by 2 per week.",
-					"cost": {
-						"gold": 1000,
-						"crystal": 2,
-						"gems": 2
+				"horde2" : {
+					"name" : "Factory Expansion",
+					"description" : "Factory Expansion increases weekly production of Gold Golems by 2 per week.",
+					"cost" : {
+						"gold" : 1000,
+						"crystal" : 2,
+						"gems" : 2
 					},
-					"requires": [
+					"requires" : [
 						"dwellingUpLvl5"
 					],
-					"upgrades": "dwellingLvl5"
+					"upgrades" : "dwellingLvl5"
 				},
-				"horde2Upgr": {
-					"name": "Factory Expansion",
-					"description": "Factory Expansion increases weekly production of Diamond Golems by 2 per week.",
-					"cost": {
-						"gold": 1000,
-						"crystal": 2,
-						"gems": 2
+				"horde2Upgr" : {
+					"name" : "Factory Expansion",
+					"description" : "Factory Expansion increases weekly production of Diamond Golems by 2 per week.",
+					"cost" : {
+						"gold" : 1000,
+						"crystal" : 2,
+						"gems" : 2
 					},
-					"requires": [
+					"requires" : [
 						"horde2"
 					],
-					"upgrades": "dwellingUpLvl5",
-					"mode": "auto"
+					"upgrades" : "dwellingUpLvl5",
+					"mode" : "auto"
 				},
-				"special3": {
-					"name": "Unused building",
-					"description": "Unused building increases morale and luck by 1 for troops defending the city.",
-					"cost": {
-						"gold": 2000
+				"special3" : {
+					"name" : "Unused building",
+					"description" : "Unused building increases morale and luck by 1 for troops defending the city.",
+					"cost" : {
+						"gold" : 2000
 					}
 				},
-				"special1": {
-					"name": "Secret Cave",
-					"description": "Secret Cave earns your kingdom 300 gold per day.",
-					"cost": {
-						"gold": 1200,
-						"gems": 1,
-						"crystal": 1
+				"special1" : {
+					"name" : "Secret Cave",
+					"description" : "Secret Cave earns your kingdom 300 gold per day.",
+					"cost" : {
+						"gold" : 1200,
+						"gems" : 1,
+						"crystal" : 1
 					},
-					"requires": [
+					"requires" : [
 						"allOf",
 						[
 							"dwellingUpLvl1"
@@ -260,86 +260,86 @@
 							"dwellingUpLvl5"
 						]
 					],
-					"produce": {
-						"gold": 300
+					"produce" : {
+						"gold" : 300
 					}
 				},
-				"special2": {
-					"name": "Upg. Secret Cave",
-					"description": "Upg. Secret Cave earns your kingdom 600 gold per day.",
-					"cost": {
-						"gold": 1800,
-						"gems": 1,
-						"crystal": 1
+				"special2" : {
+					"name" : "Upg. Secret Cave",
+					"description" : "Upg. Secret Cave earns your kingdom 600 gold per day.",
+					"cost" : {
+						"gold" : 1800,
+						"gems" : 1,
+						"crystal" : 1
 					},
-					"upgrades": "special1",
-					"produce": {
-						"gold": 600
+					"upgrades" : "special1",
+					"produce" : {
+						"gold" : 600
 					}
 				},
-				"grail": {
-					"name": "Sky Rift",
-					"description": "Sky Rift increases weekly creature generation by 50 percent and adds 5000 gold per day. And it affords 7 mines(for all categories of resources respectively) for your kingdom. It also increases power 5 for defending heroes.",
-					"produce": {
-						"gold": 6000,
-						"gems": 1,
-						"crystal": 1,
-						"sulfur": 1,
-						"mercury": 1,
-						"wood": 2,
-						"ore": 2
+				"grail" : {
+					"name" : "Sky Rift",
+					"description" : "Sky Rift increases weekly creature generation by 50 percent and adds 5000 gold per day. And it affords 7 mines(for all categories of resources respectively) for your kingdom. It also increases power 5 for defending heroes.",
+					"produce" : {
+						"gold" : 6000,
+						"gems" : 1,
+						"crystal" : 1,
+						"sulfur" : 1,
+						"mercury" : 1,
+						"wood" : 2,
+						"ore" : 2
 					},
-					"mode": "grail",
-					"bonuses": [
+					"mode" : "grail",
+					"bonuses" : [
 						{
-							"type": "PRIMARY_SKILL",
-							"subtype": "primarySkill.spellpower",
-							"val": 5
+							"type" : "PRIMARY_SKILL",
+							"subtype" : "primarySkill.spellpower",
+							"val" : 5
 						}
 					]
 				},
-				"dwellingLvl1": {
-					"description": "Hovel allows you to recruit Peasants.",
-					"name": "Hovel",
-					"cost": {
-						"gold": 100,
-						"wood": 2,
-						"ore": 2
+				"dwellingLvl1" : {
+					"description" : "Hovel allows you to recruit Peasants.",
+					"name" : "Hovel",
+					"cost" : {
+						"gold" : 100,
+						"wood" : 2,
+						"ore" : 2
 					},
-					"requires": [
+					"requires" : [
 						"fort"
 					]
 				},
-				"dwellingLvl2": {
-					"description": "Camp allows you to recruit Boars.",
-					"name": "Camp",
-					"cost": {
-						"gold": 1000,
-						"wood": 5
+				"dwellingLvl2" : {
+					"description" : "Camp allows you to recruit Boars.",
+					"name" : "Camp",
+					"cost" : {
+						"gold" : 1000,
+						"wood" : 5
 					},
-					"requires": [
+					"requires" : [
 						"fort"
 					]
 				},
-				"dwellingLvl3": {
-					"description": "Watchtower allows you to recruit Sharpshooters.",
-					"name": "Watchtower",
-					"cost": {
-						"gold": 1500,
-						"ore": 5
+				"dwellingLvl3" : {
+					"description" : "Watchtower allows you to recruit Sharpshooters.",
+					"name" : "Watchtower",
+					"cost" : {
+						"gold" : 1500,
+						"ore" : 5
 					},
-					"requires": [
+					"requires" : [
 						"dwellingUpLvl1"
 					]
 				},
-				"dwellingLvl4": {
-					"description": "Enchanted Woods allows you to recruit Sorceresses.",
-					"name": "Enchanted Woods",
-					"cost": {
-						"gold": 2000,
-						"wood": 10
+				"dwellingLvl4" : {
+					"description" : "Enchanted Woods allows you to recruit Sorceresses.",
+					"name" : "Enchanted Woods",
+					"cost" : {
+						"gold" : 2000,
+						"wood" : 10
 					},
-					"requires": [
+					"requires" : [
 						"allOf",
 						[
 							"dwellingLvl1"
@@ -352,15 +352,15 @@
 						]
 					]
 				},
-				"dwellingLvl5": {
-					"description": "Golem Factory allows you to recruit Gold Golems.",
-					"name": "Golem Factory",
-					"cost": {
-						"gold": 2500,
-						"ore": 5,
-						"mercury": 5
+				"dwellingLvl5" : {
+					"description" : "Golem Factory allows you to recruit Gold Golems.",
+					"name" : "Golem Factory",
+					"cost" : {
+						"gold" : 2500,
+						"ore" : 5,
+						"mercury" : 5
 					},
-					"requires": [
+					"requires" : [
 						"allOf",
 						[
 							"dwellingLvl1"
@@ -376,15 +376,15 @@
 						]
 					]
 				},
-				"dwellingLvl6": {
-					"description": "Skull Cave allows you to recruit Hell Steeds.",
-					"name": "Skull Cave",
-					"cost": {
-						"gold": 3000,
-						"ore": 15,
-						"sulfur": 5
+				"dwellingLvl6" : {
+					"description" : "Skull Cave allows you to recruit Hell Steeds.",
+					"name" : "Skull Cave",
+					"cost" : {
+						"gold" : 3000,
+						"ore" : 15,
+						"sulfur" : 5
 					},
-					"requires": [
+					"requires" : [
 						"allOf",
 						[
 							"dwellingLvl4"
@@ -394,51 +394,51 @@
 						]
 					]
 				},
-				"dwellingLvl7": {
-					"description": "Door to Hell allows you to recruit Angra Mainyu.",
-					"name": "Door to Hell",
-					"cost": {
-						"gold": 15000,
-						"ore": 10,
-						"sulfur": 15
+				"dwellingLvl7" : {
+					"description" : "Door to Hell allows you to recruit Angra Mainyu.",
+					"name" : "Door to Hell",
+					"cost" : {
+						"gold" : 15000,
+						"ore" : 10,
+						"sulfur" : 15
 					},
-					"requires": [
+					"requires" : [
 						"dwellingLvl6"
 					]
 				},
-				"dwellingUpLvl1": {
-					"description": "Rogue's Headquarter allows you to recruit Rogues.",
-					"name": "Rogue's Headquarter",
-					"cost": {
-						"gold": 1000,
-						"wood": 3,
-						"ore": 3
+				"dwellingUpLvl1" : {
+					"description" : "Rogue's Headquarter allows you to recruit Rogues.",
+					"name" : "Rogue's Headquarter",
+					"cost" : {
+						"gold" : 1000,
+						"wood" : 3,
+						"ore" : 3
 					},
-					"requires": [
+					"requires" : [
 						"fort"
 					],
-					"upgrades": "dwellingLvl1"
+					"upgrades" : "dwellingLvl1"
 				},
-				"dwellingUpLvl2": {
-					"description": "Upg. Camp allows you to recruit Nomads.",
-					"name": "Nomad Camp",
-					"cost": {
-						"gold": 1500,
-						"wood": 5
+				"dwellingUpLvl2" : {
+					"description" : "Upg. Camp allows you to recruit Nomads.",
+					"name" : "Nomad Camp",
+					"cost" : {
+						"gold" : 1500,
+						"wood" : 5
 					},
-					"requires": [
+					"requires" : [
 						"fort"
 					],
-					"upgrades": "dwellingLvl2"
+					"upgrades" : "dwellingLvl2"
 				},
-				"dwellingUpLvl3": {
-					"description": "Upg. Watchtower allows you to recruit Veteran Sharpshooters.",
-					"name": "Upg. Watchtower",
-					"cost": {
-						"gold": 1500,
-						"ore": 5
+				"dwellingUpLvl3" : {
+					"description" : "Upg. Watchtower allows you to recruit Veteran Sharpshooters.",
+					"name" : "Upg. Watchtower",
+					"cost" : {
+						"gold" : 1500,
+						"ore" : 5
 					},
-					"requires": [
+					"requires" : [
 						"allOf",
 						[
 							"fort"
@@ -447,16 +447,16 @@
 							"mageGuild1"
 						]
 					],
-					"upgrades": "dwellingLvl3"
+					"upgrades" : "dwellingLvl3"
 				},
-				"dwellingUpLvl4": {
-					"description": "Upg. Enchanted Woods allows you to recruit Enchanters.",
-					"name": "Upg. Enchanted Woods",
-					"cost": {
-						"gold": 2000,
-						"wood": 10
+				"dwellingUpLvl4" : {
+					"description" : "Upg. Enchanted Woods allows you to recruit Enchanters.",
+					"name" : "Upg. Enchanted Woods",
+					"cost" : {
+						"gold" : 2000,
+						"wood" : 10
 					},
-					"requires": [
+					"requires" : [
 						"allOf",
 						[
 							"mageGuild2"
@@ -465,17 +465,17 @@
 							"fort"
 						]
 					],
-					"upgrades": "dwellingLvl4"
+					"upgrades" : "dwellingLvl4"
 				},
-				"dwellingUpLvl5": {
-					"description": "Upg. Golem Factory allows you to recruit Diamond Golems.",
-					"name": "Upg. Golem Factory",
-					"cost": {
-						"gold": 2000,
-						"ore": 5,
-						"mercury": 5
+				"dwellingUpLvl5" : {
+					"description" : "Upg. Golem Factory allows you to recruit Diamond Golems.",
+					"name" : "Upg. Golem Factory",
+					"cost" : {
+						"gold" : 2000,
+						"ore" : 5,
+						"mercury" : 5
 					},
-					"requires": [
+					"requires" : [
 						"allOf",
 						[
 							"mageGuild2"
@@ -484,16 +484,16 @@
 							"fort"
 						]
 					],
-					"upgrades": "dwellingLvl5"
+					"upgrades" : "dwellingLvl5"
 				},
-				"dwellingUpLvl6": {
-					"description": "Upg. Skull Cave allows you to recruit Nightmares.",
-					"name": "Upg. Skull Cave",
-					"cost": {
-						"gold": 3000,
-						"sulfur": 10
+				"dwellingUpLvl6" : {
+					"description" : "Upg. Skull Cave allows you to recruit Nightmares.",
+					"name" : "Upg. Skull Cave",
+					"cost" : {
+						"gold" : 3000,
+						"sulfur" : 10
 					},
-					"requires": [
+					"requires" : [
 						"allOf",
 						[
 							"dwellingUpLvl4"
@@ -502,17 +502,17 @@
 							"fort"
 						]
 					],
-					"upgrades": "dwellingLvl6"
+					"upgrades" : "dwellingLvl6"
 				},
-				"dwellingUpLvl7": {
-					"description": "Upg. Door to Hell allows you to recruit Ahriman.",
-					"name": "Upg. Door to Hell",
-					"cost": {
-						"gold": 20000,
-						"mercury": 10,
-						"sulfur": 20
+				"dwellingUpLvl7" : {
+					"description" : "Upg. Door to Hell allows you to recruit Ahriman.",
+					"name" : "Upg. Door to Hell",
+					"cost" : {
+						"gold" : 20000,
+						"mercury" : 10,
+						"sulfur" : 20
 					},
-					"requires": [
+					"requires" : [
 						"allOf",
 						[
 							"dwellingUpLvl6"
@@ -521,7 +521,7 @@
 							"fort"
 						]
 					],
-					"upgrades": "dwellingLvl7"
+					"upgrades" : "dwellingLvl7"
 				}
 			}
 		}

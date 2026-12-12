@@ -1,123 +1,240 @@
 {
-	"rfgcSorceress":{
-		"name" :{
-			"plural" :	"Sorceresses",
-			"singular" :"Sorceress"},
-		"advMapAmount" :{"min" : 5,	"max" : 12},
-		"faction" :		"refugee",
-		"upgrades":		["rfgcEnchanter"],
-		"level" :		5,
-		"attack" :		15,
-		"defense" :		13,
-		"damage" :		{ "min" : 10, "max" : 13 },
-		"hitPoints" :	35,
-		"speed" :		8,
-		"shots" :		32,
-		"growth" :		2,
-		"fightValue" :	880,
-		"aiValue" :		945,
-		"cost" :		{ "gold" : 550 },
-		"doubleWide" :	false,
+	"rfgcSorceress" : {
+		"name" : {
+			"plural" : "Sorceresses",
+			"singular" : "Sorceress"
+		},
+		"advMapAmount" : {
+			"min" : 5,
+			"max" : 12
+		},
+		"faction" : "refugee",
+		"upgrades" : [
+			"rfgcEnchanter"
+		],
+		"level" : 5,
+		"attack" : 15,
+		"defense" : 13,
+		"damage" : {
+			"min" : 10,
+			"max" : 13
+		},
+		"hitPoints" : 35,
+		"speed" : 8,
+		"shots" : 32,
+		"growth" : 2,
+		"fightValue" : 880,
+		"aiValue" : 945,
+		"cost" : {
+			"gold" : 550
+		},
+		"doubleWide" : false,
 
-		"graphics" :{
-			"animationTime" :	{ "attack" : 1, "idle" : 10, "walk" : 1 },
-			"animation" :		"creatures/battle/RFGCL4L.def",
-			"map" :				"creatures/map/AVWREFG07.def",
-			"iconSmall" :		"creatures/icons/RFGC5L-PS.png",
-			"iconLarge" :		"creatures/icons/RFGC5L-PB.png",
+		"graphics" : {
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
+			},
+			"animation" : "creatures/battle/RFGCL4L.def",
+			"map" : "creatures/map/AVWREFG07.def",
+			"iconSmall" : "creatures/icons/RFGC5L-PS.png",
+			"iconLarge" : "creatures/icons/RFGC5L-PB.png",
 			"timeBetweenFidgets" : 1,
-			"missile" :{
-				"projectile" :	"creatures/projectile/CPRZEAX.def",
+			"missile" : {
+				"projectile" : "creatures/projectile/CPRZEAX.def",
 				"attackClimaxFrame" : 4,
-				"offset" :{
-					"lowerX" :	 62,
-					"lowerY" :	-93,
-					"middleX" :	 62,
-					"middleY" :	-93,
-					"upperX" :	 62,
-					"upperY" :	-93},
-				"frameAngles" : [90, 72, 45, 27, 0, -27, -45, -72, -90, 0, 0, 0]
-		}},
+				"offset" : {
+					"lowerX" : 62,
+					"lowerY" : -93,
+					"middleX" : 62,
+					"middleY" : -93,
+					"upperX" : 62,
+					"upperY" : -93
+				},
+				"frameAngles" : [
+					90,
+					72,
+					45,
+					27,
+					0,
+					-27,
+					-45,
+					-72,
+					-90,
+					0,
+					0,
+					0
+				]
+			}
+		},
 
-		"sound" :{
-			"attack":	"PIXIATTK.wav",
-			"defend":	"PIXIDFND.wav",
-			"killed":	"PIXIKILL.wav",
-			"move":		"VAMPMOVE.wav",
-			"shoot":	"MONKSHOT.wav",
-			"wince":	"PIXIWNCE.wav"},
+		"sound" : {
+			"attack" : "PIXIATTK.wav",
+			"defend" : "PIXIDFND.wav",
+			"killed" : "PIXIKILL.wav",
+			"move" : "VAMPMOVE.wav",
+			"shoot" : "MONKSHOT.wav",
+			"wince" : "PIXIWNCE.wav"
+		},
 
-		"abilities" :{
-			"canShoot" :{	"type" :"SHOOTER"},
-			"flying" :{		"type" :"FLYING", "subtype" : "movementFlying"},
-			"castDisease" :{
-				"type" :	"SPELL_AFTER_ATTACK",
-				"subtype" :	"spell.disease",
-				"val" :		25,
-				"addInfo" : [1,1]},
-			"casts" : { "type" : "CASTS", "val" : 1 },
-			"castsWeakness" :{
-				"type" :	"ENCHANTER",
-				"subtype" :	"spell.weakness",
-				"val" :		3,
-				"addInfo" :	3}
+		"abilities" : {
+			"canShoot" : {
+				"type" : "SHOOTER"
+			},
+			"flying" : {
+				"type" : "FLYING",
+				"subtype" : "movementFlying"
+			},
+			"castDisease" : {
+				"type" : "SPELL_AFTER_ATTACK",
+				"subtype" : "spell.disease",
+				"val" : 25,
+				"addInfo" : [
+					1,
+					1
+				]
+			},
+			"casts" : {
+				"type" : "CASTS",
+				"val" : 1
+			},
+			"castsWeakness" : {
+				"type" : "ENCHANTER",
+				"subtype" : "spell.weakness",
+				"val" : 3,
+				"addInfo" : 3
+			}
 		},
 		"stackExperience" : [
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "PRIMARY_SKILL",
 					"subtype" : "primarySkill.attack"
 				},
-				"values" : [ 1, 1, 2, 3, 4, 5, 5, 6, 7, 8 ]
+				"values" : [
+					1,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "PRIMARY_SKILL",
 					"subtype" : "primarySkill.defence"
 				},
-				"values" : [ 1, 2, 3, 3, 4, 4, 6, 6, 7, 8 ]
+				"values" : [
+					1,
+					2,
+					3,
+					3,
+					4,
+					4,
+					6,
+					6,
+					7,
+					8
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "CREATURE_DAMAGE",
 					"subtype" : "creatureDamageMax"
 				},
-				"values" : [ 1, 2, 2, 3, 4, 4, 5, 6, 7, 7 ]
+				"values" : [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					7
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "CREATURE_DAMAGE",
 					"subtype" : "creatureDamageMin"
 				},
-				"values" : [ 0, 1, 2, 3, 3, 4, 5, 6, 6, 7 ]
+				"values" : [
+					0,
+					1,
+					2,
+					3,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"valueType" : "PERCENT_TO_BASE",
 					"type" : "STACK_HEALTH"
 				},
-				"values" : [ 5, 10, 15, 20, 25, 30, 35, 40, 45, 50 ]
+				"values" : [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "STACKS_SPEED"
 				},
-				"values" : [ 0, 0, 0, 1, 1, 1, 1, 1, 1, 2 ]
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "SPELL_BEFORE_ATTACK",
 					"subtype" : "spell.clone",
-					"addInfo" : [ 3, 1 ]
+					"addInfo" : [
+						3,
+						1
+					]
 				},
-				"values" : [ 5, 10, 15, 20, 25, 30, 35, 40, 45, 50 ]
+				"values" : [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
 			}
 		]
 	}

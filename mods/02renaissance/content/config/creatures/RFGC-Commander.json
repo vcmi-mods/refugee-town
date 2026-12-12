@@ -1,48 +1,48 @@
 {
-	"rfgcCommander": {
-		"name": {
-			"plural": "Roving Enchanters",
-			"singular": "Roving Enchanter"
+	"rfgcCommander" : {
+		"name" : {
+			"plural" : "Roving Enchanters",
+			"singular" : "Roving Enchanter"
 		},
-		"faction": "refugee",
-		"special": true,
-		"level": 0,
-		"attack": 5,
-		"defense": 5,
-		"damage": {
-			"min": 6,
-			"max": 12
+		"faction" : "refugee",
+		"special" : true,
+		"level" : 0,
+		"attack" : 5,
+		"defense" : 5,
+		"damage" : {
+			"min" : 6,
+			"max" : 12
 		},
-		"hitPoints": 40,
-		"speed": 4,
-		"shots": 24,
-		"growth": 9,
-		"fightValue": 130,
-		"aiValue": 156,
-		"doubleWide": false,
-		"graphics": {
-			"animationTime": {
-				"attack": 1,
-				"idle": 10,
-				"walk": 1
+		"hitPoints" : 40,
+		"speed" : 4,
+		"shots" : 24,
+		"growth" : 9,
+		"fightValue" : 130,
+		"aiValue" : 156,
+		"doubleWide" : false,
+		"graphics" : {
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
 			},
-			"animation": "creatures/battle/RFGCC.def",
-			"map": "creatures/map/AVWREFGCDR.def",
-			"iconSmall": "creatures/icons/RFGCC-PS.png",
-			"iconLarge": "creatures/icons/RFGCC-PB.png",
-			"timeBetweenFidgets": 1,
-			"missile": {
-				"projectile": "creatures/projectile/CPRZEAX.def",
-				"attackClimaxFrame": 7,
-				"offset": {
-					"upperX": 38,
-					"upperY": -65,
-					"middleX": 36,
-					"middleY": -59,
-					"lowerX": 21,
-					"lowerY": -50
+			"animation" : "creatures/battle/RFGCC.def",
+			"map" : "creatures/map/AVWREFGCDR.def",
+			"iconSmall" : "creatures/icons/RFGCC-PS.png",
+			"iconLarge" : "creatures/icons/RFGCC-PB.png",
+			"timeBetweenFidgets" : 1,
+			"missile" : {
+				"projectile" : "creatures/projectile/CPRZEAX.def",
+				"attackClimaxFrame" : 7,
+				"offset" : {
+					"upperX" : 38,
+					"upperY" : -65,
+					"middleX" : 36,
+					"middleY" : -59,
+					"lowerX" : 21,
+					"lowerY" : -50
 				},
-				"frameAngles": [
+				"frameAngles" : [
 					90,
 					72,
 					45,
@@ -58,49 +58,49 @@
 				]
 			}
 		},
-		"sound": {
-			"attack": "ZELTATTK.wav",
-			"defend": "ZELTDFND.wav",
-			"killed": "ZELTKILL.wav",
-			"move": "ZELTMOVE.wav",
-			"shoot": "ZELTSHOT.wav",
-			"wince": "ZELTWNCE.wav"
+		"sound" : {
+			"attack" : "ZELTATTK.wav",
+			"defend" : "ZELTDFND.wav",
+			"killed" : "ZELTKILL.wav",
+			"move" : "ZELTMOVE.wav",
+			"shoot" : "ZELTSHOT.wav",
+			"wince" : "ZELTWNCE.wav"
 		},
-		"abilities": {
-			"noMeleePenalty": {
-				"type": "NO_MELEE_PENALTY"
+		"abilities" : {
+			"noMeleePenalty" : {
+				"type" : "NO_MELEE_PENALTY"
 			},
-			"magicResistance": {
-				"type": "MAGIC_RESISTANCE",
-				"val": 5
+			"magicResistance" : {
+				"type" : "MAGIC_RESISTANCE",
+				"val" : 5
 			},
-			"heals": {
-				"type": "HEALER",
-				"subtype": "spell.firstAid"
+			"heals" : {
+				"type" : "HEALER",
+				"subtype" : "spell.firstAid"
 			},
-			"castsAmount": {
-				"type": "CASTS",
-				"val": 1
+			"castsAmount" : {
+				"type" : "CASTS",
+				"val" : 1
 			},
-			"enchant": {
-				"type": "CREATURE_ENCHANT_POWER",
-				"val": 1
+			"enchant" : {
+				"type" : "CREATURE_ENCHANT_POWER",
+				"val" : 1
 			},
-			"spellpower": {
-				"type": "CREATURE_SPELL_POWER",
-				"val": 100
+			"spellpower" : {
+				"type" : "CREATURE_SPELL_POWER",
+				"val" : 100
 			},
-			"castSigu": {
-				"type": "SPELLCASTER",
-				"subtype": "spell.rfgsSiguP",
-				"val": 1
+			"castSigu" : {
+				"type" : "SPELLCASTER",
+				"subtype" : "spell.rfgsSiguP",
+				"val" : 1
 			},
-			"castNamburbi": {
-				"type": "SPELLCASTER",
-				"subtype": "spell.rfgsNamburbi",
-				"val": 1
+			"castNamburbi" : {
+				"type" : "SPELLCASTER",
+				"subtype" : "spell.rfgsNamburbi",
+				"val" : 1
 			}
 		},
-		"cost": {}
+		"cost" : {}
 	}
 }

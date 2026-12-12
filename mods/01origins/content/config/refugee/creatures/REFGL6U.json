@@ -1,73 +1,73 @@
 {
-	"rfgHorseBlack": {
-		"name": {
-			"plural": "Nightmares",
-			"singular": "Nightmare"
+	"rfgHorseBlack" : {
+		"name" : {
+			"plural" : "Nightmares",
+			"singular" : "Nightmare"
 		},
-		"advMapAmount": {
-			"max": 12,
-			"min": 8
+		"advMapAmount" : {
+			"max" : 12,
+			"min" : 8
 		},
-		"faction": "refugee",
-		"level": 6,
-		"attack": 16,
-		"defense": 15,
-		"damage": {
-			"min": 20,
-			"max": 24
+		"faction" : "refugee",
+		"level" : 6,
+		"attack" : 16,
+		"defense" : 15,
+		"damage" : {
+			"min" : 20,
+			"max" : 24
 		},
-		"hitPoints": 110,
-		"speed": 9,
-		"growth": 2,
-		"fightValue": 1833,
-		"aiValue": 2300,
-		"cost": {
-			"gold": 1150
+		"hitPoints" : 110,
+		"speed" : 9,
+		"growth" : 2,
+		"fightValue" : 1833,
+		"aiValue" : 2300,
+		"cost" : {
+			"gold" : 1150
 		},
-		"doubleWide": true,
-		"graphics": {
-			"animationTime": {
-				"attack": 1,
-				"idle": 10,
-				"walk": 1
+		"doubleWide" : true,
+		"graphics" : {
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
 			},
-			"animation": "refugee/creatures/battle/REFGL6U.DEF",
-			"map": "refugee/creatures/map/AVWREFG12.DEF",
-			"iconSmall": "refugee/creatures/iconsSmall/CRRF012S.png",
-			"iconLarge": "refugee/creatures/iconsBig/CRRF012.png",
-			"timeBetweenFidgets": 1
+			"animation" : "refugee/creatures/battle/REFGL6U.DEF",
+			"map" : "refugee/creatures/map/AVWREFG12.DEF",
+			"iconSmall" : "refugee/creatures/iconsSmall/CRRF012S.png",
+			"iconLarge" : "refugee/creatures/iconsBig/CRRF012.png",
+			"timeBetweenFidgets" : 1
 		},
-		"sound": {
-			"attack": "WUNCATTK.wav",
-			"defend": "WUNCDFND.wav",
-			"killed": "WUNCKILL.wav",
-			"move": "WUNCMOVE.wav",
-			"shoot": "WUNCSHOT.wav",
-			"wince": "WUNCWNCE.wav"
+		"sound" : {
+			"attack" : "WUNCATTK.wav",
+			"defend" : "WUNCDFND.wav",
+			"killed" : "WUNCKILL.wav",
+			"move" : "WUNCMOVE.wav",
+			"shoot" : "WUNCSHOT.wav",
+			"wince" : "WUNCWNCE.wav"
 		},
-		"abilities": {
-			"fireShield": {
-				"type": "BATTLE_EVENT_TRIGGER",
-				"val": 30,
-				"subtype": "fireShield",
+		"abilities" : {
+			"fireShield" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"val" : 30,
+				"subtype" : "fireShield",
 				"stacking" : "fireShield"
 			},
-			"fireBreath": {
-				"type": "TWO_HEX_ATTACK_BREATH"
+			"fireBreath" : {
+				"type" : "TWO_HEX_ATTACK_BREATH"
 			},
-			"immuneToFire": {
-				"type": "SPELL_SCHOOL_IMMUNITY",
-				"subtype": "spellSchool.fire"
+			"immuneToFire" : {
+				"type" : "SPELL_SCHOOL_IMMUNITY",
+				"subtype" : "spellSchool.fire"
 			},
-			"immuneToMind": {
-				"type": "MIND_IMMUNITY"
+			"immuneToMind" : {
+				"type" : "MIND_IMMUNITY"
 			},
-			"deathStare": {
-				"type": "BATTLE_EVENT_TRIGGER",
-				"subtype": "deathStare",
-				"val": 10,
-				"addInfo": {
-					"situation": "melee"
+			"deathStare" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "deathStare",
+				"val" : 10,
+				"addInfo" : {
+					"situation" : "melee"
 				}
 			}
 		}

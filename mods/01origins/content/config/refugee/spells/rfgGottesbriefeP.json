@@ -1,141 +1,141 @@
 {
-	"rfgGottesbriefeP": {
-		"name": "Gottesbriefe",
-		"type": "combat",
-		"targetType": "CREATURE",
-		"targetCondition": {
-			"noneOf": {
-				"bonus.SIEGE_WEAPON": "absolute"
+	"rfgGottesbriefeP" : {
+		"name" : "Gottesbriefe",
+		"type" : "combat",
+		"targetType" : "CREATURE",
+		"targetCondition" : {
+			"noneOf" : {
+				"bonus.SIEGE_WEAPON" : "absolute"
 			}
 		},
-		"school": {
-			"air": false,
-			"earth": true,
-			"fire": true,
-			"water": false
+		"school" : {
+			"air" : false,
+			"earth" : true,
+			"fire" : true,
+			"water" : false
 		},
-		"level": 5,
-		"power": 10,
-		"defaultGainChance": 0,
-		"gainChance": {
-			"castle": 0,
-			"rampart": 0,
-			"refugee": 10
+		"level" : 5,
+		"power" : 10,
+		"defaultGainChance" : 0,
+		"gainChance" : {
+			"castle" : 0,
+			"rampart" : 0,
+			"refugee" : 10
 		},
-		"animation": {
-			"affect": [
+		"animation" : {
+			"affect" : [
 				"rfgSpells/GOTTESBRIEFE.def"
 			]
 		},
-		"sounds": {
-			"cast": "rfgSpells/GOTTESBRIEFE.WAV"
+		"sounds" : {
+			"cast" : "rfgSpells/GOTTESBRIEFE.WAV"
 		},
-		"flags": {
-			"negative": true
+		"flags" : {
+			"negative" : true
 		},
-		"graphics": {
-			"iconBook": "rfgSpells/Gottesbriefe0.png",
-			"iconScroll": "rfgSpells/Gottesbriefe1.png",
-			"iconScenarioBonus": "rfgSpells/Gottesbriefe2.png",
-			"iconEffect": "rfgSpells/Gottesbriefe3.png"
+		"graphics" : {
+			"iconBook" : "rfgSpells/Gottesbriefe0.png",
+			"iconScroll" : "rfgSpells/Gottesbriefe1.png",
+			"iconScenarioBonus" : "rfgSpells/Gottesbriefe2.png",
+			"iconEffect" : "rfgSpells/Gottesbriefe3.png"
 		},
-		"levels": {
-			"base": {
-				"power": 10,
-				"range": "0",
-				"targetModifier": {
-					"smart": true
+		"levels" : {
+			"base" : {
+				"power" : 10,
+				"range" : "0",
+				"targetModifier" : {
+					"smart" : true
 				}
 			},
-			"none": {
-				"description": "Reduces the morale and luck of the selected enemy's troop by 1.",
-				"cost": 18,
-				"battleEffects": {
-					"timed": {
-						"type": "core:timed",
-						"bonus": {
-							"luck": {
-								"type": "LUCK",
-								"val": -1,
-								"duration": "N_TURNS"
+			"none" : {
+				"description" : "Reduces the morale and luck of the selected enemy's troop by 1.",
+				"cost" : 18,
+				"battleEffects" : {
+					"timed" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"luck" : {
+								"type" : "LUCK",
+								"val" : -1,
+								"duration" : "N_TURNS"
 							},
-							"morale": {
-								"type": "MORALE",
-								"val": -1,
-								"duration": "N_TURNS"
+							"morale" : {
+								"type" : "MORALE",
+								"val" : -1,
+								"duration" : "N_TURNS"
 							}
 						}
 					}
 				}
 			},
-			"basic": {
-				"description": "Reduces the morale and luck of the selected enemy's troop by 1.",
-				"cost": 16,
-				"battleEffects": {
-					"timed": {
-						"type": "core:timed",
-						"bonus": {
-							"luck": {
-								"type": "LUCK",
-								"val": -1,
-								"duration": "N_TURNS"
+			"basic" : {
+				"description" : "Reduces the morale and luck of the selected enemy's troop by 1.",
+				"cost" : 16,
+				"battleEffects" : {
+					"timed" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"luck" : {
+								"type" : "LUCK",
+								"val" : -1,
+								"duration" : "N_TURNS"
 							},
-							"morale": {
-								"type": "MORALE",
-								"val": -1,
-								"duration": "N_TURNS"
+							"morale" : {
+								"type" : "MORALE",
+								"val" : -1,
+								"duration" : "N_TURNS"
 							}
 						}
 					}
 				}
 			},
-			"advanced": {
-				"description": "Reduces the morale and luck of the selected enemy's troop by 2.",
-				"cost": 20,
-				"battleEffects": {
-					"timed": {
-						"type": "core:timed",
-						"bonus": {
-							"luck": {
-								"type": "LUCK",
-								"val": -2,
-								"duration": "N_TURNS"
+			"advanced" : {
+				"description" : "Reduces the morale and luck of the selected enemy's troop by 2.",
+				"cost" : 20,
+				"battleEffects" : {
+					"timed" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"luck" : {
+								"type" : "LUCK",
+								"val" : -2,
+								"duration" : "N_TURNS"
 							},
-							"morale": {
-								"type": "MORALE",
-								"val": -2,
-								"duration": "N_TURNS"
+							"morale" : {
+								"type" : "MORALE",
+								"val" : -2,
+								"duration" : "N_TURNS"
 							}
 						}
 					}
 				}
 			},
-			"expert": {
-				"description": "Reduces the morale and luck of all enemy's troop by 2.",
-				"cost": 24,
-				"range": "X",
-				"battleEffects": {
-					"timed": {
-						"type": "core:timed",
-						"bonus": {
-							"luck": {
-								"type": "LUCK",
-								"val": -2,
-								"duration": "N_TURNS"
+			"expert" : {
+				"description" : "Reduces the morale and luck of all enemy's troop by 2.",
+				"cost" : 24,
+				"range" : "X",
+				"battleEffects" : {
+					"timed" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"luck" : {
+								"type" : "LUCK",
+								"val" : -2,
+								"duration" : "N_TURNS"
 							},
-							"morale": {
-								"type": "MORALE",
-								"val": -2,
-								"duration": "N_TURNS"
+							"morale" : {
+								"type" : "MORALE",
+								"val" : -2,
+								"duration" : "N_TURNS"
 							}
 						}
 					}
 				}
 			}
 		},
-		"counters": {
-			"spell.fortune": true,
-			"spell.sorrow": true
+		"counters" : {
+			"spell.fortune" : true,
+			"spell.sorrow" : true
 		}
 	}
 }

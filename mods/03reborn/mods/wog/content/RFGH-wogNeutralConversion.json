@@ -1,626 +1,626 @@
 {
-  "refugee-town.03reborn:rfghLeyla": {
-    "specialty": {
-      "bonuses": {
-        "conversionSorceress": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "refugee-town.03reborn:rfgcSorceress",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "wake-of-gods.creatures:wogSorceress",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "conversionHellSteed": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "refugee-town.03reborn:rfgcHorseFire",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "wake-of-gods.creatures:hellSteed",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "conversionNightmare": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "refugee-town.03reborn:rfgcHorseBlack",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "wake-of-gods.creatures:nightmare",
-              "includeUpgrades": false
-            }
-          ]
-        }
-      }
-    }
-  },
-  "refugee-town.03reborn:rfghNiusha": {
-    "specialty": {
-      "bonuses": {
-        "conversionSorceress": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "refugee-town.03reborn:rfgcSorceress",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "wake-of-gods.creatures:wogSorceress",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "conversionHellSteed": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "refugee-town.03reborn:rfgcHorseFire",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "wake-of-gods.creatures:hellSteed",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "conversionNightmare": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "refugee-town.03reborn:rfgcHorseBlack",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "wake-of-gods.creatures:nightmare",
-              "includeUpgrades": false
-            }
-          ]
-        }
-      }
-    }
-  },
-  "refugee-town.03reborn:rfghKiana": {
-    "specialty": {
-      "bonuses": {
-        "conversionSorceress": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "refugee-town.03reborn:rfgcSorceress",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "wake-of-gods.creatures:wogSorceress",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "conversionHellSteed": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "refugee-town.03reborn:rfgcHorseFire",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "wake-of-gods.creatures:hellSteed",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "conversionNightmare": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "refugee-town.03reborn:rfgcHorseBlack",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "wake-of-gods.creatures:nightmare",
-              "includeUpgrades": false
-            }
-          ]
-        }
-      }
-    }
-  },
-  "refugee-town.03reborn:rfghSoraya": {
-    "specialty": {
-      "bonuses": {
-        "conversionSorceress": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "refugee-town.03reborn:rfgcSorceress",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "wake-of-gods.creatures:wogSorceress",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "conversionHellSteed": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "refugee-town.03reborn:rfgcHorseFire",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "wake-of-gods.creatures:hellSteed",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "conversionNightmare": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "refugee-town.03reborn:rfgcHorseBlack",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "wake-of-gods.creatures:nightmare",
-              "includeUpgrades": false
-            }
-          ]
-        }
-      }
-    }
-  },
-  "refugee-town.03reborn:rfghAreman": {
-    "specialty": {
-      "bonuses": {
-        "conversionSorceress": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "refugee-town.03reborn:rfgcSorceress",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "wake-of-gods.creatures:wogSorceress",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "conversionHellSteed": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "refugee-town.03reborn:rfgcHorseFire",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "wake-of-gods.creatures:hellSteed",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "conversionNightmare": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "refugee-town.03reborn:rfgcHorseBlack",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "wake-of-gods.creatures:nightmare",
-              "includeUpgrades": false
-            }
-          ]
-        }
-      }
-    }
-  },
-  "refugee-town.03reborn:rfghShayan": {
-    "specialty": {
-      "bonuses": {
-        "conversionSorceress": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "refugee-town.03reborn:rfgcSorceress",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "wake-of-gods.creatures:wogSorceress",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "conversionHellSteed": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "refugee-town.03reborn:rfgcHorseFire",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "wake-of-gods.creatures:hellSteed",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "conversionNightmare": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "refugee-town.03reborn:rfgcHorseBlack",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "wake-of-gods.creatures:nightmare",
-              "includeUpgrades": false
-            }
-          ]
-        }
-      }
-    }
-  },
-  "refugee-town.03reborn:rfghMahyar": {
-    "specialty": {
-      "bonuses": {
-        "conversionSorceress": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "refugee-town.03reborn:rfgcSorceress",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "wake-of-gods.creatures:wogSorceress",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "conversionHellSteed": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "refugee-town.03reborn:rfgcHorseFire",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "wake-of-gods.creatures:hellSteed",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "conversionNightmare": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "refugee-town.03reborn:rfgcHorseBlack",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "wake-of-gods.creatures:nightmare",
-              "includeUpgrades": false
-            }
-          ]
-        }
-      }
-    }
-  },
-  "refugee-town.03reborn:rfghYemapel": {
-    "specialty": {
-      "bonuses": {
-        "conversionSorceress": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "refugee-town.03reborn:rfgcSorceress",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "wake-of-gods.creatures:wogSorceress",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "conversionHellSteed": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "refugee-town.03reborn:rfgcHorseFire",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "wake-of-gods.creatures:hellSteed",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "conversionNightmare": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "refugee-town.03reborn:rfgcHorseBlack",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "wake-of-gods.creatures:nightmare",
-              "includeUpgrades": false
-            }
-          ]
-        }
-      }
-    }
-  },
-  "refugee-town.03reborn:rfghMithra": {
-    "specialty": {
-      "bonuses": {
-        "conversionSorceress": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "refugee-town.03reborn:rfgcSorceress",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "wake-of-gods.creatures:wogSorceress",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "conversionHellSteed": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "refugee-town.03reborn:rfgcHorseFire",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "wake-of-gods.creatures:hellSteed",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "conversionNightmare": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "refugee-town.03reborn:rfgcHorseBlack",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "wake-of-gods.creatures:nightmare",
-              "includeUpgrades": false
-            }
-          ]
-        }
-      }
-    }
-  },
-  "refugee-town.03reborn:rfghAran": {
-    "specialty": {
-      "bonuses": {
-        "conversionSorceress": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "refugee-town.03reborn:rfgcSorceress",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "wake-of-gods.creatures:wogSorceress",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "conversionHellSteed": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "refugee-town.03reborn:rfgcHorseFire",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "wake-of-gods.creatures:hellSteed",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "conversionNightmare": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "refugee-town.03reborn:rfgcHorseBlack",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "wake-of-gods.creatures:nightmare",
-              "includeUpgrades": false
-            }
-          ]
-        }
-      }
-    }
-  },
-  "refugee-town.03reborn:rfghSierra": {
-    "specialty": {
-      "bonuses": {
-        "conversionSorceress": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "refugee-town.03reborn:rfgcSorceress",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "wake-of-gods.creatures:wogSorceress",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "conversionHellSteed": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "refugee-town.03reborn:rfgcHorseFire",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "wake-of-gods.creatures:hellSteed",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "conversionNightmare": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "refugee-town.03reborn:rfgcHorseBlack",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "wake-of-gods.creatures:nightmare",
-              "includeUpgrades": false
-            }
-          ]
-        }
-      }
-    }
-  },
-  "refugee-town.03reborn:rfghAria": {
-    "specialty": {
-      "bonuses": {
-        "conversionSorceress": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "refugee-town.03reborn:rfgcSorceress",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "wake-of-gods.creatures:wogSorceress",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "conversionHellSteed": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "refugee-town.03reborn:rfgcHorseFire",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "wake-of-gods.creatures:hellSteed",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "conversionNightmare": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "refugee-town.03reborn:rfgcHorseBlack",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "wake-of-gods.creatures:nightmare",
-              "includeUpgrades": false
-            }
-          ]
-        }
-      }
-    }
-  },
-  "refugee-town.03reborn:rfghAzar": {
-    "specialty": {
-      "bonuses": {
-        "conversionSorceress": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "refugee-town.03reborn:rfgcSorceress",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "wake-of-gods.creatures:wogSorceress",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "conversionHellSteed": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "refugee-town.03reborn:rfgcHorseFire",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "wake-of-gods.creatures:hellSteed",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "conversionNightmare": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "refugee-town.03reborn:rfgcHorseBlack",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "wake-of-gods.creatures:nightmare",
-              "includeUpgrades": false
-            }
-          ]
-        }
-      }
-    }
-  },
-  "refugee-town.03reborn:rfghKeyvan": {
-    "specialty": {
-      "bonuses": {
-        "conversionSorceress": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "refugee-town.03reborn:rfgcSorceress",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "wake-of-gods.creatures:wogSorceress",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "conversionHellSteed": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "refugee-town.03reborn:rfgcHorseFire",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "wake-of-gods.creatures:hellSteed",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "conversionNightmare": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "refugee-town.03reborn:rfgcHorseBlack",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "wake-of-gods.creatures:nightmare",
-              "includeUpgrades": false
-            }
-          ]
-        }
-      }
-    }
-  },
-  "refugee-town.03reborn:rfghBhemnesh": {
-    "specialty": {
-      "bonuses": {
-        "conversionSorceress": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "refugee-town.03reborn:rfgcSorceress",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "wake-of-gods.creatures:wogSorceress",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "conversionHellSteed": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "refugee-town.03reborn:rfgcHorseFire",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "wake-of-gods.creatures:hellSteed",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "conversionNightmare": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "refugee-town.03reborn:rfgcHorseBlack",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "wake-of-gods.creatures:nightmare",
-              "includeUpgrades": false
-            }
-          ]
-        }
-      }
-    }
-  },
-  "refugee-town.03reborn:rfghReza": {
-    "specialty": {
-      "bonuses": {
-        "conversionSorceress": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "refugee-town.03reborn:rfgcSorceress",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "wake-of-gods.creatures:wogSorceress",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "conversionHellSteed": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "refugee-town.03reborn:rfgcHorseFire",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "wake-of-gods.creatures:hellSteed",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "conversionNightmare": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "refugee-town.03reborn:rfgcHorseBlack",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "wake-of-gods.creatures:nightmare",
-              "includeUpgrades": false
-            }
-          ]
-        }
-      }
-    }
-  }
+	"refugee-town.03reborn:rfghLeyla" : {
+		"specialty" : {
+			"bonuses" : {
+				"conversionSorceress" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "refugee-town.03reborn:rfgcSorceress",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.creatures:wogSorceress",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"conversionHellSteed" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "refugee-town.03reborn:rfgcHorseFire",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.creatures:hellSteed",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"conversionNightmare" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "refugee-town.03reborn:rfgcHorseBlack",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.creatures:nightmare",
+							"includeUpgrades" : false
+						}
+					]
+				}
+			}
+		}
+	},
+	"refugee-town.03reborn:rfghNiusha" : {
+		"specialty" : {
+			"bonuses" : {
+				"conversionSorceress" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "refugee-town.03reborn:rfgcSorceress",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.creatures:wogSorceress",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"conversionHellSteed" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "refugee-town.03reborn:rfgcHorseFire",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.creatures:hellSteed",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"conversionNightmare" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "refugee-town.03reborn:rfgcHorseBlack",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.creatures:nightmare",
+							"includeUpgrades" : false
+						}
+					]
+				}
+			}
+		}
+	},
+	"refugee-town.03reborn:rfghKiana" : {
+		"specialty" : {
+			"bonuses" : {
+				"conversionSorceress" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "refugee-town.03reborn:rfgcSorceress",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.creatures:wogSorceress",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"conversionHellSteed" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "refugee-town.03reborn:rfgcHorseFire",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.creatures:hellSteed",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"conversionNightmare" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "refugee-town.03reborn:rfgcHorseBlack",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.creatures:nightmare",
+							"includeUpgrades" : false
+						}
+					]
+				}
+			}
+		}
+	},
+	"refugee-town.03reborn:rfghSoraya" : {
+		"specialty" : {
+			"bonuses" : {
+				"conversionSorceress" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "refugee-town.03reborn:rfgcSorceress",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.creatures:wogSorceress",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"conversionHellSteed" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "refugee-town.03reborn:rfgcHorseFire",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.creatures:hellSteed",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"conversionNightmare" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "refugee-town.03reborn:rfgcHorseBlack",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.creatures:nightmare",
+							"includeUpgrades" : false
+						}
+					]
+				}
+			}
+		}
+	},
+	"refugee-town.03reborn:rfghAreman" : {
+		"specialty" : {
+			"bonuses" : {
+				"conversionSorceress" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "refugee-town.03reborn:rfgcSorceress",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.creatures:wogSorceress",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"conversionHellSteed" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "refugee-town.03reborn:rfgcHorseFire",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.creatures:hellSteed",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"conversionNightmare" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "refugee-town.03reborn:rfgcHorseBlack",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.creatures:nightmare",
+							"includeUpgrades" : false
+						}
+					]
+				}
+			}
+		}
+	},
+	"refugee-town.03reborn:rfghShayan" : {
+		"specialty" : {
+			"bonuses" : {
+				"conversionSorceress" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "refugee-town.03reborn:rfgcSorceress",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.creatures:wogSorceress",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"conversionHellSteed" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "refugee-town.03reborn:rfgcHorseFire",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.creatures:hellSteed",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"conversionNightmare" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "refugee-town.03reborn:rfgcHorseBlack",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.creatures:nightmare",
+							"includeUpgrades" : false
+						}
+					]
+				}
+			}
+		}
+	},
+	"refugee-town.03reborn:rfghMahyar" : {
+		"specialty" : {
+			"bonuses" : {
+				"conversionSorceress" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "refugee-town.03reborn:rfgcSorceress",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.creatures:wogSorceress",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"conversionHellSteed" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "refugee-town.03reborn:rfgcHorseFire",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.creatures:hellSteed",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"conversionNightmare" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "refugee-town.03reborn:rfgcHorseBlack",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.creatures:nightmare",
+							"includeUpgrades" : false
+						}
+					]
+				}
+			}
+		}
+	},
+	"refugee-town.03reborn:rfghYemapel" : {
+		"specialty" : {
+			"bonuses" : {
+				"conversionSorceress" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "refugee-town.03reborn:rfgcSorceress",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.creatures:wogSorceress",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"conversionHellSteed" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "refugee-town.03reborn:rfgcHorseFire",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.creatures:hellSteed",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"conversionNightmare" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "refugee-town.03reborn:rfgcHorseBlack",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.creatures:nightmare",
+							"includeUpgrades" : false
+						}
+					]
+				}
+			}
+		}
+	},
+	"refugee-town.03reborn:rfghMithra" : {
+		"specialty" : {
+			"bonuses" : {
+				"conversionSorceress" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "refugee-town.03reborn:rfgcSorceress",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.creatures:wogSorceress",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"conversionHellSteed" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "refugee-town.03reborn:rfgcHorseFire",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.creatures:hellSteed",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"conversionNightmare" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "refugee-town.03reborn:rfgcHorseBlack",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.creatures:nightmare",
+							"includeUpgrades" : false
+						}
+					]
+				}
+			}
+		}
+	},
+	"refugee-town.03reborn:rfghAran" : {
+		"specialty" : {
+			"bonuses" : {
+				"conversionSorceress" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "refugee-town.03reborn:rfgcSorceress",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.creatures:wogSorceress",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"conversionHellSteed" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "refugee-town.03reborn:rfgcHorseFire",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.creatures:hellSteed",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"conversionNightmare" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "refugee-town.03reborn:rfgcHorseBlack",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.creatures:nightmare",
+							"includeUpgrades" : false
+						}
+					]
+				}
+			}
+		}
+	},
+	"refugee-town.03reborn:rfghSierra" : {
+		"specialty" : {
+			"bonuses" : {
+				"conversionSorceress" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "refugee-town.03reborn:rfgcSorceress",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.creatures:wogSorceress",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"conversionHellSteed" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "refugee-town.03reborn:rfgcHorseFire",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.creatures:hellSteed",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"conversionNightmare" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "refugee-town.03reborn:rfgcHorseBlack",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.creatures:nightmare",
+							"includeUpgrades" : false
+						}
+					]
+				}
+			}
+		}
+	},
+	"refugee-town.03reborn:rfghAria" : {
+		"specialty" : {
+			"bonuses" : {
+				"conversionSorceress" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "refugee-town.03reborn:rfgcSorceress",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.creatures:wogSorceress",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"conversionHellSteed" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "refugee-town.03reborn:rfgcHorseFire",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.creatures:hellSteed",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"conversionNightmare" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "refugee-town.03reborn:rfgcHorseBlack",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.creatures:nightmare",
+							"includeUpgrades" : false
+						}
+					]
+				}
+			}
+		}
+	},
+	"refugee-town.03reborn:rfghAzar" : {
+		"specialty" : {
+			"bonuses" : {
+				"conversionSorceress" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "refugee-town.03reborn:rfgcSorceress",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.creatures:wogSorceress",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"conversionHellSteed" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "refugee-town.03reborn:rfgcHorseFire",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.creatures:hellSteed",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"conversionNightmare" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "refugee-town.03reborn:rfgcHorseBlack",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.creatures:nightmare",
+							"includeUpgrades" : false
+						}
+					]
+				}
+			}
+		}
+	},
+	"refugee-town.03reborn:rfghKeyvan" : {
+		"specialty" : {
+			"bonuses" : {
+				"conversionSorceress" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "refugee-town.03reborn:rfgcSorceress",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.creatures:wogSorceress",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"conversionHellSteed" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "refugee-town.03reborn:rfgcHorseFire",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.creatures:hellSteed",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"conversionNightmare" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "refugee-town.03reborn:rfgcHorseBlack",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.creatures:nightmare",
+							"includeUpgrades" : false
+						}
+					]
+				}
+			}
+		}
+	},
+	"refugee-town.03reborn:rfghBhemnesh" : {
+		"specialty" : {
+			"bonuses" : {
+				"conversionSorceress" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "refugee-town.03reborn:rfgcSorceress",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.creatures:wogSorceress",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"conversionHellSteed" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "refugee-town.03reborn:rfgcHorseFire",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.creatures:hellSteed",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"conversionNightmare" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "refugee-town.03reborn:rfgcHorseBlack",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.creatures:nightmare",
+							"includeUpgrades" : false
+						}
+					]
+				}
+			}
+		}
+	},
+	"refugee-town.03reborn:rfghReza" : {
+		"specialty" : {
+			"bonuses" : {
+				"conversionSorceress" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "refugee-town.03reborn:rfgcSorceress",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.creatures:wogSorceress",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"conversionHellSteed" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "refugee-town.03reborn:rfgcHorseFire",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.creatures:hellSteed",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"conversionNightmare" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "refugee-town.03reborn:rfgcHorseBlack",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.creatures:nightmare",
+							"includeUpgrades" : false
+						}
+					]
+				}
+			}
+		}
+	}
 }

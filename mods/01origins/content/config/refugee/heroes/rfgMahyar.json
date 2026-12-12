@@ -1,28 +1,50 @@
 {
-	"rfgMahyar" :{
-		"class" :				"rfgWanderer",
-		"female" :				false,
-		"images" :{
-			"specialtySmall" :	"refugee/heroes/specs/spec-rfgSharp-small.png",
-			"specialtyLarge" :	"refugee/heroes/specs/spec-rfgSharp-large.png",
-			"small" : 			"refugee/heroes/portraits/rfgm6-small.png",
-			"large" : 			"refugee/heroes/portraits/rfgm6-large.png"},
+	"rfgMahyar" : {
+		"class" : "rfgWanderer",
+		"female" : false,
+		"images" : {
+			"specialtySmall" : "refugee/heroes/specs/spec-rfgSharp-small.png",
+			"specialtyLarge" : "refugee/heroes/specs/spec-rfgSharp-large.png",
+			"small" : "refugee/heroes/portraits/rfgm6-small.png",
+			"large" : "refugee/heroes/portraits/rfgm6-large.png"
+		},
 
-		"army" :[
-				{ "creature" :	"rfgSharp",	"min" :	2,	"max" :	6 },
-				{ "creature" :	"rfgSharp",	"min" :	2,	"max" :	4 },
-				{ "creature" :	"rfgSharp",	"min" :	1,	"max" :	4 }],
+		"army" : [
+			{
+				"creature" : "rfgSharp",
+				"min" : 2,
+				"max" : 6
+			},
+			{
+				"creature" : "rfgSharp",
+				"min" : 2,
+				"max" : 4
+			},
+			{
+				"creature" : "rfgSharp",
+				"min" : 1,
+				"max" : 4
+			}
+		],
 
-		"skills" :[	{	"level" :	"advanced",	"skill":	"archery" }],
-		"specialty":{	"creature":	"rfgSharp"},
+		"skills" : [
+			{
+				"level" : "advanced",
+				"skill" : "archery"
+			}
+		],
+		"specialty" : {
+			"creature" : "rfgSharp"
+		},
 
-		"texts":{
-			"name" :			"Mahyar",
-			"biography" :		"Mahyar, under construction...",
-			"specialty" :{
-				"name" :		"Sharpshooter",
-				"tooltip" :		"",
-				"description" :	"{Sharpshooter}\r\n\r\nIncreases the Attack and Defense skills of any Sharpshooter or Veteran Sharpshooter for each level attained after 5th level."
-		}}
+		"texts" : {
+			"name" : "Mahyar",
+			"biography" : "Mahyar, under construction...",
+			"specialty" : {
+				"name" : "Sharpshooter",
+				"tooltip" : "",
+				"description" : "{Sharpshooter}\r\n\r\nIncreases the Attack and Defense skills of any Sharpshooter or Veteran Sharpshooter for each level attained after 5th level."
+			}
+		}
 	}
 }

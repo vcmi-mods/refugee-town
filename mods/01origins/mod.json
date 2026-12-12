@@ -1,81 +1,81 @@
 {
-  "name": "01 – Origins (0.2)",
-  "description": "Refugee is a new town created by Yuya and inspired by WoG's Neutral Town. The common point of its creatures is their nonbelonging to the other factions. Thus, this castle sports concepts such as nomadism, motley armies and makeshift solutions. Official VCMI Forum https://forum.vcmi.eu/t/new-town-mod-refugee/5002",
-  "author": "Yuya Noboru (W.W.)",
-  "version": "0.2",
-  "contact": "mail: yuya.noboru@gmail.com",
-  "modType": "Town",
-  "changelog": {
-    "v0.1": [
-      "Initial release: Creatures & Heroes"
-    ],
-    "v0.1b": [
-      "See Refugee_Legacy_2.0.0_Players_Guide_EN.pdf in the collection root for the illustrated player guide, or the official VCMI forum thread: https://forum.vcmi.eu/t/new-town-mod-refugee/5002"
-    ]
-  },
-  "factions": [
-    "config/refugee/town/buildings.json",
-    "config/refugee/town/faction.json",
-    "config/refugee/town/puzzle.json",
-    "config/refugee/town/siege.json",
-    "config/refugee/town/structures.json"
-  ],
-  "creatures": [
-    "config/refugee/creatures/REFGL1L.json",
-    "config/refugee/creatures/REFGL1U.json",
-    "config/refugee/creatures/REFGL2L.json",
-    "config/refugee/creatures/REFGL2U.json",
-    "config/refugee/creatures/REFGL3L.json",
-    "config/refugee/creatures/REFGL3U.json",
-    "config/refugee/creatures/REFGL4L.json",
-    "config/refugee/creatures/REFGL4U.json",
-    "config/refugee/creatures/REFGL5L.json",
-    "config/refugee/creatures/REFGL5U.json",
-    "config/refugee/creatures/REFGL6L.json",
-    "config/refugee/creatures/REFGL6U.json",
-    "config/refugee/creatures/REFGL7L.json",
-    "config/refugee/creatures/REFGL7U.json",
-    "config/refugee/creatures/REFGCDR.json",
-    "config/wiki/creatureWiki.json"
-  ],
-  "heroClasses": [
-    "config/refugee/classes/rfgEnchanter.json",
-    "config/refugee/classes/rfgWanderer.json"
-  ],
-  "heroes": [
-    "config/refugee/heroes/rfgLeyla.json",
-    "config/refugee/heroes/rfgNiusha.json",
-    "config/refugee/heroes/rfgKiana.json",
-    "config/refugee/heroes/rfgSoraya.json",
-    "config/refugee/heroes/rfgAreman.json",
-    "config/refugee/heroes/rfgShayan.json",
-    "config/refugee/heroes/rfgMahyar.json",
-    "config/refugee/heroes/rfgYemapel.json",
-    "config/refugee/heroes/rfgMithra.json",
-    "config/refugee/heroes/rfgAran.json",
-    "config/refugee/heroes/rfgSierra.json",
-    "config/refugee/heroes/rfgAria.json",
-    "config/refugee/heroes/rfgAzar.json",
-    "config/refugee/heroes/rfgKeyvan.json",
-    "config/refugee/heroes/rfgBhemnesh.json",
-    "config/refugee/heroes/rfgReza.json"
-  ],
-  "spells": [
-    "config/refugee/spells/rfgSummon.json",
-    "config/refugee/spells/rfgGottesbriefe.json",
-    "config/refugee/spells/rfgGottesbriefeP.json",
-    "config/refugee/spells/moat.json"
-  ],
-  "objects": [
-    "config/refugee/dwellings.json"
-  ],
-  "keepDisabled": true,
-  "conflicts": [
-    "refugee-town.02renaissance",
-    "refugee-town.03reborn",
-    "refugee-town.04modern"
-  ],
-  "compatibility": {
-    "min": "1.8.0"
-  }
+	"name" : "01 – Origins (0.2)",
+	"description" : "Refugee is a new town created by Yuya and inspired by WoG's Neutral Town. The common point of its creatures is their nonbelonging to the other factions. Thus, this castle sports concepts such as nomadism, motley armies and makeshift solutions. Official VCMI Forum https://forum.vcmi.eu/t/new-town-mod-refugee/5002",
+	"author" : "Yuya Noboru (W.W.)",
+	"version" : "0.2",
+	"contact" : "mail: yuya.noboru@gmail.com",
+	"modType" : "Town",
+	"changelog" : {
+		"v0.1" : [
+			"Initial release: Creatures & Heroes"
+		],
+		"v0.1b" : [
+			"See Refugee_Legacy_2.0.0_Players_Guide_EN.pdf in the collection root for the illustrated player guide, or the official VCMI forum thread: https://forum.vcmi.eu/t/new-town-mod-refugee/5002"
+		]
+	},
+	"factions" : [
+		"config/refugee/town/buildings.json",
+		"config/refugee/town/faction.json",
+		"config/refugee/town/puzzle.json",
+		"config/refugee/town/siege.json",
+		"config/refugee/town/structures.json"
+	],
+	"creatures" : [
+		"config/refugee/creatures/REFGL1L.json",
+		"config/refugee/creatures/REFGL1U.json",
+		"config/refugee/creatures/REFGL2L.json",
+		"config/refugee/creatures/REFGL2U.json",
+		"config/refugee/creatures/REFGL3L.json",
+		"config/refugee/creatures/REFGL3U.json",
+		"config/refugee/creatures/REFGL4L.json",
+		"config/refugee/creatures/REFGL4U.json",
+		"config/refugee/creatures/REFGL5L.json",
+		"config/refugee/creatures/REFGL5U.json",
+		"config/refugee/creatures/REFGL6L.json",
+		"config/refugee/creatures/REFGL6U.json",
+		"config/refugee/creatures/REFGL7L.json",
+		"config/refugee/creatures/REFGL7U.json",
+		"config/refugee/creatures/REFGCDR.json",
+		"config/wiki/creatureWiki.json"
+	],
+	"heroClasses" : [
+		"config/refugee/classes/rfgEnchanter.json",
+		"config/refugee/classes/rfgWanderer.json"
+	],
+	"heroes" : [
+		"config/refugee/heroes/rfgLeyla.json",
+		"config/refugee/heroes/rfgNiusha.json",
+		"config/refugee/heroes/rfgKiana.json",
+		"config/refugee/heroes/rfgSoraya.json",
+		"config/refugee/heroes/rfgAreman.json",
+		"config/refugee/heroes/rfgShayan.json",
+		"config/refugee/heroes/rfgMahyar.json",
+		"config/refugee/heroes/rfgYemapel.json",
+		"config/refugee/heroes/rfgMithra.json",
+		"config/refugee/heroes/rfgAran.json",
+		"config/refugee/heroes/rfgSierra.json",
+		"config/refugee/heroes/rfgAria.json",
+		"config/refugee/heroes/rfgAzar.json",
+		"config/refugee/heroes/rfgKeyvan.json",
+		"config/refugee/heroes/rfgBhemnesh.json",
+		"config/refugee/heroes/rfgReza.json"
+	],
+	"spells" : [
+		"config/refugee/spells/rfgSummon.json",
+		"config/refugee/spells/rfgGottesbriefe.json",
+		"config/refugee/spells/rfgGottesbriefeP.json",
+		"config/refugee/spells/moat.json"
+	],
+	"objects" : [
+		"config/refugee/dwellings.json"
+	],
+	"keepDisabled" : true,
+	"conflicts" : [
+		"refugee-town.02renaissance",
+		"refugee-town.03reborn",
+		"refugee-town.04modern"
+	],
+	"compatibility" : {
+		"min" : "1.8.0"
+	}
 }

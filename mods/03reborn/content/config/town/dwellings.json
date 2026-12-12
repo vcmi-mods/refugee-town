@@ -1,68 +1,68 @@
 {
-	"core:creatureGeneratorCommon": {
-		"types": {
-			"refugeeLevel1": {
-				"name": "Rogue's Cavern",
-				"creatures": [
+	"core:creatureGeneratorCommon" : {
+		"types" : {
+			"refugeeLevel1" : {
+				"name" : "Rogue's Cavern",
+				"creatures" : [
 					[
 						"rfgcRogue"
 					]
 				],
-				"sounds": {
-					"ambient": [
+				"sounds" : {
+					"ambient" : [
 						"LOOPDEN.wav"
 					]
 				},
-				"templates": {
-					"default": {
-						"animation": "adventure-map/RFGD1",
-						"mask": [
+				"templates" : {
+					"default" : {
+						"animation" : "adventure-map/RFGD1",
+						"mask" : [
 							"VVV",
 							"VBB",
 							"BBA"
 						]
 					}
 				},
-				"bannedForRandomDwelling": true
+				"bannedForRandomDwelling" : true
 			},
-			"refugeeLevel2": {
-				"name": "Nomad's Camp",
-				"creatures": [
+			"refugeeLevel2" : {
+				"name" : "Nomad's Camp",
+				"creatures" : [
 					[
 						"rfgcVagabond"
 					]
 				],
-				"sounds": {
-					"ambient": [
+				"sounds" : {
+					"ambient" : [
 						"LOOPHORS"
 					]
 				},
-				"templates": {
-					"default": {
-						"animation": "adventure-map/RFGD2",
-						"mask": [
+				"templates" : {
+					"default" : {
+						"animation" : "adventure-map/RFGD2",
+						"mask" : [
 							"VBB",
 							"VBA"
 						]
 					}
 				}
 			},
-			"refugeeLevel3": {
-				"name": "Watchtower",
-				"creatures": [
+			"refugeeLevel3" : {
+				"name" : "Watchtower",
+				"creatures" : [
 					[
 						"rfgcSagit"
 					]
 				],
-				"sounds": {
-					"ambient": [
+				"sounds" : {
+					"ambient" : [
 						"LOOPARCH"
 					]
 				},
-				"templates": {
-					"default": {
-						"animation": "adventure-map/RFGD3",
-						"mask": [
+				"templates" : {
+					"default" : {
+						"animation" : "adventure-map/RFGD3",
+						"mask" : [
 							"VVV",
 							"VBB",
 							"VBA"
@@ -70,22 +70,22 @@
 					}
 				}
 			},
-			"refugeeLevel4": {
-				"name": "Golem Factory",
-				"creatures": [
+			"refugeeLevel4" : {
+				"name" : "Golem Factory",
+				"creatures" : [
 					[
 						"rfgcGoldGolem"
 					]
 				],
-				"sounds": {
-					"ambient": [
+				"sounds" : {
+					"ambient" : [
 						"LOOPFACT"
 					]
 				},
-				"templates": {
-					"default": {
-						"animation": "adventure-map/RFGD4",
-						"mask": [
+				"templates" : {
+					"default" : {
+						"animation" : "adventure-map/RFGD4",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VBB",
@@ -94,28 +94,28 @@
 					}
 				}
 			},
-			"refugeeLevel5": {
-				"name": "Enchanted Woods",
-				"creatures": [
+			"refugeeLevel5" : {
+				"name" : "Enchanted Woods",
+				"creatures" : [
 					[
 						"rfgcSorceress"
 					]
 				],
-				"sounds": {
-					"ambient": [
+				"sounds" : {
+					"ambient" : [
 						"LOOPMAGI"
 					]
 				},
-				"guards": [
+				"guards" : [
 					{
-						"amount": 9,
-						"type": "rfgcSorceress"
+						"amount" : 9,
+						"type" : "rfgcSorceress"
 					}
 				],
-				"templates": {
-					"default": {
-						"animation": "adventure-map/RFGD5",
-						"mask": [
+				"templates" : {
+					"default" : {
+						"animation" : "adventure-map/RFGD5",
+						"mask" : [
 							"VVV",
 							"VBB",
 							"VAB"
@@ -123,58 +123,58 @@
 					}
 				}
 			},
-			"refugeeLevel6": {
-				"name": "Skull Cave",
-				"creatures": [
+			"refugeeLevel6" : {
+				"name" : "Skull Cave",
+				"creatures" : [
 					[
 						"rfgcHorseFire"
 					]
 				],
-				"sounds": {
-					"ambient": [
+				"sounds" : {
+					"ambient" : [
 						"LOOPDEAD"
 					]
 				},
-				"guards": [
+				"guards" : [
 					{
-						"amount": 6,
-						"type": "rfgcHorseFire"
+						"amount" : 6,
+						"type" : "rfgcHorseFire"
 					}
 				],
-				"templates": {
-					"default": {
-						"animation": "adventure-map/RFGD6",
-						"mask": [
+				"templates" : {
+					"default" : {
+						"animation" : "adventure-map/RFGD6",
+						"mask" : [
 							"VVV",
 							"BBB",
 							"BAB"
 						]
 					}
 				},
-				"bannedForRandomDwelling": true
+				"bannedForRandomDwelling" : true
 			},
-			"refugeeLevel7": {
-				"name": "Door to Hell",
-				"creatures": [
+			"refugeeLevel7" : {
+				"name" : "Door to Hell",
+				"creatures" : [
 					[
 						"rfgcAngraMainyu"
 					]
 				],
-				"sounds": {
-					"ambient": [
+				"sounds" : {
+					"ambient" : [
 						"LOOPVOLC"
 					]
 				},
-				"guards": [
+				"guards" : [
 					{
-						"amount": 3,
-						"type": "rfgcAngraMainyu"
+						"amount" : 3,
+						"type" : "rfgcAngraMainyu"
 					}
 				],
-				"templates": {
-					"default": {
-						"animation": "adventure-map/RFGD7",
-						"mask": [
+				"templates" : {
+					"default" : {
+						"animation" : "adventure-map/RFGD7",
+						"mask" : [
 							"VVV",
 							"VBB",
 							"VAB"

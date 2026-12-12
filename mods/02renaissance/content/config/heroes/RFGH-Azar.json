@@ -1,32 +1,58 @@
 {
-	"rfghAzar" :{
-		"class" :				"rfghcEnchanter",
-		"female" :				false,
-		"images" :{
-			"specialtySmall" :	"heroes/specs/spec-rfgcHorse-small.png",
-			"specialtyLarge" :	"heroes/specs/spec-rfgcHorse-large.png",
-			"small" : 			"heroes/portraits/RFGH-Azar-small.png",
-			"large" : 			"heroes/portraits/RFGH-Azar-big.png"},
+	"rfghAzar" : {
+		"class" : "rfghcEnchanter",
+		"female" : false,
+		"images" : {
+			"specialtySmall" : "heroes/specs/spec-rfgcHorse-small.png",
+			"specialtyLarge" : "heroes/specs/spec-rfgcHorse-large.png",
+			"small" : "heroes/portraits/RFGH-Azar-small.png",
+			"large" : "heroes/portraits/RFGH-Azar-big.png"
+		},
 
-		"army" :[
-				{ "creature":	"rfgcRogue",		"min":	8,	"max" :	16 },
-				{ "creature":	"rfgcVagabond",	"min":	3,	"max" :	6 },
-				{ "creature" :	"rfgcSagit",		"min" :	2,	"max" :	3 }],
+		"army" : [
+			{
+				"creature" : "rfgcRogue",
+				"min" : 8,
+				"max" : 16
+			},
+			{
+				"creature" : "rfgcVagabond",
+				"min" : 3,
+				"max" : 6
+			},
+			{
+				"creature" : "rfgcSagit",
+				"min" : 2,
+				"max" : 3
+			}
+		],
 
-		"skills" :[
-				{ "level" :		"basic",	"skill" :	"fireMagic" },
-				{ "level" :		"basic",	"skill" :	"estates" }],
+		"skills" : [
+			{
+				"level" : "basic",
+				"skill" : "fireMagic"
+			},
+			{
+				"level" : "basic",
+				"skill" : "estates"
+			}
+		],
 
-		"spellbook" :[	"fireball" ],
-		"specialty" :{	"creature" : "rfgcHorseFire"},
+		"spellbook" : [
+			"fireball"
+		],
+		"specialty" : {
+			"creature" : "rfgcHorseFire"
+		},
 
-		"texts":{
-			"name" :			"Azar",
-			"biography" :		"Abandoned with unicorns in AvLee when he was a child, he grew up as a druid until he joined Shayan's kingdom. Hell steeds and Nightmares remind him of unicorns he once knew.",
-			"specialty" :{
-				"name" :		"Hell Steed",
-				"tooltip" :		"Specialty bonus: Hell Steed",
-				"description" :	"{Hell Steed}\r\n\r\nIncreases the Attack and Defense skills of any Hell Steed or Nightmare for each level attained after 5th level."
-		}}
+		"texts" : {
+			"name" : "Azar",
+			"biography" : "Abandoned with unicorns in AvLee when he was a child, he grew up as a druid until he joined Shayan's kingdom. Hell steeds and Nightmares remind him of unicorns he once knew.",
+			"specialty" : {
+				"name" : "Hell Steed",
+				"tooltip" : "Specialty bonus: Hell Steed",
+				"description" : "{Hell Steed}\r\n\r\nIncreases the Attack and Defense skills of any Hell Steed or Nightmare for each level attained after 5th level."
+			}
+		}
 	}
 }

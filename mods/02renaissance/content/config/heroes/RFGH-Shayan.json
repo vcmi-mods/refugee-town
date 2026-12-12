@@ -1,59 +1,59 @@
 {
-	"rfghShayan": {
-		"class": "rfghcWanderer",
-		"female": false,
-		"images": {
-			"specialtySmall": "heroes/specs/spec-rfgcMotleyArmy-small.png",
-			"specialtyLarge": "heroes/specs/spec-rfgcMotleyArmy-large.png",
-			"small": "heroes/portraits/RFGH-Shayan-small.png",
-			"large": "heroes/portraits/RFGH-Shayan-big.png"
+	"rfghShayan" : {
+		"class" : "rfghcWanderer",
+		"female" : false,
+		"images" : {
+			"specialtySmall" : "heroes/specs/spec-rfgcMotleyArmy-small.png",
+			"specialtyLarge" : "heroes/specs/spec-rfgcMotleyArmy-large.png",
+			"small" : "heroes/portraits/RFGH-Shayan-small.png",
+			"large" : "heroes/portraits/RFGH-Shayan-big.png"
 		},
-		"army": [
+		"army" : [
 			{
-				"creature": "rfgcRogue",
-				"min": 8,
-				"max": 16
+				"creature" : "rfgcRogue",
+				"min" : 8,
+				"max" : 16
 			},
 			{
-				"creature": "rfgcRogue",
-				"min": 8,
-				"max": 16
+				"creature" : "rfgcRogue",
+				"min" : 8,
+				"max" : 16
 			},
 			{
-				"creature": "rfgcSagit",
-				"min": 2,
-				"max": 3
+				"creature" : "rfgcSagit",
+				"min" : 2,
+				"max" : 3
 			}
 		],
-		"skills": [
+		"skills" : [
 			{
-				"level": "basic",
-				"skill": "diplomacy"
+				"level" : "basic",
+				"skill" : "diplomacy"
 			},
 			{
-				"level": "basic",
-				"skill": "tactics"
+				"level" : "basic",
+				"skill" : "tactics"
 			}
 		],
-		"spellbook": [
+		"spellbook" : [
 			"disguise"
 		],
-		"specialty": {
-			"bonuses": {
-				"selfMorale": {
-					"type": "MORALE",
-					"val": 0,
-					"valueType": "AT_LEAST"
+		"specialty" : {
+			"bonuses" : {
+				"selfMorale" : {
+					"type" : "MORALE",
+					"val" : 0,
+					"valueType" : "AT_LEAST"
 				}
 			}
 		},
-		"texts": {
-			"name": "Shayan",
-			"biography": "As illegitimate child, Shayan was rejected from the crown. Left to his own devices, he very quickly showed himself to be a charismatic warlord. His territory and then his kingdom experienced a dazzling expansion, rallying all the left behind to his cause.",
-			"specialty": {
-				"name": "Motley Army",
-				"tooltip": "Specialty bonus: Motley Army",
-				"description": "{Motley Army}\r\n\r\nAll creatures are unaffected by morale penalty."
+		"texts" : {
+			"name" : "Shayan",
+			"biography" : "As illegitimate child, Shayan was rejected from the crown. Left to his own devices, he very quickly showed himself to be a charismatic warlord. His territory and then his kingdom experienced a dazzling expansion, rallying all the left behind to his cause.",
+			"specialty" : {
+				"name" : "Motley Army",
+				"tooltip" : "Specialty bonus: Motley Army",
+				"description" : "{Motley Army}\r\n\r\nAll creatures are unaffected by morale penalty."
 			}
 		}
 	}

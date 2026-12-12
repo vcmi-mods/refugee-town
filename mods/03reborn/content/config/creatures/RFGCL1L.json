@@ -1,222 +1,222 @@
 {
-  "rfgcRogue": {
-    "name": {
-      "plural": "Rogues",
-      "singular": "Rogue"
-    },
-    "advMapAmount": {
-      "min": 18,
-      "max": 40
-    },
-    "faction": "refugee",
-    "upgrades": [
-      "rfgcSpy"
-    ],
-    "level": 1,
-    "attack": 8,
-    "defense": 3,
-    "damage": {
-      "min": 2,
-      "max": 4
-    },
-    "hitPoints": 10,
-    "speed": 6,
-    "growth": 8,
-    "fightValue": 135,
-    "aiValue": 140,
-    "cost": {
-      "gold": 85
-    },
-    "doubleWide": false,
-    "graphics": {
-      "animationTime": {
-        "attack": 1,
-        "idle": 10,
-        "walk": 1
-      },
-      "animation": "creatures/battle/RFGCL1L.def",
-      "map": "creatures/map/RFGCA-L1L.def",
-      "iconSmall": "creatures/icons/RFGC1L-PS.png",
-      "iconLarge": "creatures/icons/RFGC1L-PB.png",
-      "timeBetweenFidgets": 1
-    },
-    "sound": {
-      "attack": "ROGUATTK.wav",
-      "defend": "ROGUDFND.wav",
-      "killed": "ROGUKILL.wav",
-      "move": "ROGUMOVE.wav",
-      "wince": "ROGUWNCE.wav"
-    },
-    "abilities": {
-      "visionsMonsters": {
-        "type": "VISIONS",
-        "subtype": "visionsMonsters",
-        "val": 2,
-        "valueType": "AT_LEAST",
-        "propagator": "HERO"
-      },
-      "visionsHeroes": {
-        "type": "VISIONS",
-        "subtype": "visionsHeroes",
-        "val": 2,
-        "valueType": "AT_LEAST",
-        "propagator": "HERO"
-      },
-      "visionsTowns": {
-        "type": "VISIONS",
-        "subtype": "visionsTowns",
-        "val": 2,
-        "valueType": "AT_LEAST",
-        "propagator": "HERO"
-      }
-    },
-    "stackExperience": [
-      {
-        "bonus": {
-          "subtype": "attack",
-          "type": "PRIMARY_SKILL"
-        },
-        "values": [
-          0,
-          1,
-          1,
-          2,
-          2,
-          2,
-          3,
-          3,
-          3,
-          4
-        ]
-      },
-      {
-        "bonus": {
-          "subtype": "defence",
-          "type": "PRIMARY_SKILL"
-        },
-        "values": [
-          0,
-          1,
-          1,
-          2,
-          2,
-          3,
-          3,
-          3,
-          4,
-          4
-        ]
-      },
-      {
-        "bonus": {
-          "subtype": "creatureDamageMax",
-          "type": "CREATURE_DAMAGE"
-        },
-        "values": [
-          0,
-          1,
-          1,
-          1,
-          2,
-          2,
-          2,
-          3,
-          3,
-          4
-        ]
-      },
-      {
-        "bonus": {
-          "subtype": "creatureDamageMin",
-          "type": "CREATURE_DAMAGE"
-        },
-        "values": [
-          0,
-          0,
-          1,
-          1,
-          1,
-          2,
-          2,
-          3,
-          3,
-          3
-        ]
-      },
-      {
-        "bonus": {
-          "valueType": "PERCENT_TO_BASE",
-          "type": "STACK_HEALTH"
-        },
-        "values": [
-          5,
-          10,
-          15,
-          20,
-          25,
-          30,
-          35,
-          40,
-          45,
-          50
-        ]
-      },
-      {
-        "bonus": {
-          "type": "STACKS_SPEED"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          2
-        ]
-      },
-      {
-        "bonus": {
-          "type": "BLOCKS_RETALIATION"
-        },
-        "values": [
-          false,
-          false,
-          false,
-          false,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true
-        ]
-      },
-      {
-        "bonus": {
-          "type": "SPELL_AFTER_ATTACK",
-          "subtype": "spell.poison",
-          "addInfo": [
-            3,
-            2
-          ]
-        },
-        "values": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          20,
-          30,
-          40,
-          50
-        ]
-      }
-    ]
-  }
+	"rfgcRogue" : {
+		"name" : {
+			"plural" : "Rogues",
+			"singular" : "Rogue"
+		},
+		"advMapAmount" : {
+			"min" : 18,
+			"max" : 40
+		},
+		"faction" : "refugee",
+		"upgrades" : [
+			"rfgcSpy"
+		],
+		"level" : 1,
+		"attack" : 8,
+		"defense" : 3,
+		"damage" : {
+			"min" : 2,
+			"max" : 4
+		},
+		"hitPoints" : 10,
+		"speed" : 6,
+		"growth" : 8,
+		"fightValue" : 135,
+		"aiValue" : 140,
+		"cost" : {
+			"gold" : 85
+		},
+		"doubleWide" : false,
+		"graphics" : {
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
+			},
+			"animation" : "creatures/battle/RFGCL1L.def",
+			"map" : "creatures/map/RFGCA-L1L.def",
+			"iconSmall" : "creatures/icons/RFGC1L-PS.png",
+			"iconLarge" : "creatures/icons/RFGC1L-PB.png",
+			"timeBetweenFidgets" : 1
+		},
+		"sound" : {
+			"attack" : "ROGUATTK.wav",
+			"defend" : "ROGUDFND.wav",
+			"killed" : "ROGUKILL.wav",
+			"move" : "ROGUMOVE.wav",
+			"wince" : "ROGUWNCE.wav"
+		},
+		"abilities" : {
+			"visionsMonsters" : {
+				"type" : "VISIONS",
+				"subtype" : "visionsMonsters",
+				"val" : 2,
+				"valueType" : "AT_LEAST",
+				"propagator" : "HERO"
+			},
+			"visionsHeroes" : {
+				"type" : "VISIONS",
+				"subtype" : "visionsHeroes",
+				"val" : 2,
+				"valueType" : "AT_LEAST",
+				"propagator" : "HERO"
+			},
+			"visionsTowns" : {
+				"type" : "VISIONS",
+				"subtype" : "visionsTowns",
+				"val" : 2,
+				"valueType" : "AT_LEAST",
+				"propagator" : "HERO"
+			}
+		},
+		"stackExperience" : [
+			{
+				"bonus" : {
+					"subtype" : "attack",
+					"type" : "PRIMARY_SKILL"
+				},
+				"values" : [
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "defence",
+					"type" : "PRIMARY_SKILL"
+				},
+				"values" : [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4,
+					4
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "creatureDamageMax",
+					"type" : "CREATURE_DAMAGE"
+				},
+				"values" : [
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "creatureDamageMin",
+					"type" : "CREATURE_DAMAGE"
+				},
+				"values" : [
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3
+				]
+			},
+			{
+				"bonus" : {
+					"valueType" : "PERCENT_TO_BASE",
+					"type" : "STACK_HEALTH"
+				},
+				"values" : [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACKS_SPEED"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "BLOCKS_RETALIATION"
+				},
+				"values" : [
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "SPELL_AFTER_ATTACK",
+					"subtype" : "spell.poison",
+					"addInfo" : [
+						3,
+						2
+					]
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					20,
+					30,
+					40,
+					50
+				]
+			}
+		]
+	}
 }

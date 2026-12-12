@@ -1,27 +1,27 @@
 {
-  "refugee-town.03reborn:rfghAreman": {
-    "specialty": {
-      "stepSize": 20
-    }
-  },
-  "refugee-town.03reborn:rfghMahyar": {
-    "specialty": {
-      "stepSize": 20
-    }
-  },
-  "refugee-town.03reborn:rfghMithra": {
-    "specialty": {
-      "stepSize": 20
-    }
-  },
-  "refugee-town.03reborn:rfghAzar": {
-    "specialty": {
-      "stepSize": 20
-    }
-  },
-  "refugee-town.03reborn:rfghReza": {
-    "specialty": {
-      "stepSize": 20
-    }
-  }
+	"refugee-town.03reborn:rfghAreman" : {
+		"specialty" : {
+			"stepSize" : 20
+		}
+	},
+	"refugee-town.03reborn:rfghMahyar" : {
+		"specialty" : {
+			"stepSize" : 20
+		}
+	},
+	"refugee-town.03reborn:rfghMithra" : {
+		"specialty" : {
+			"stepSize" : 20
+		}
+	},
+	"refugee-town.03reborn:rfghAzar" : {
+		"specialty" : {
+			"stepSize" : 20
+		}
+	},
+	"refugee-town.03reborn:rfghReza" : {
+		"specialty" : {
+			"stepSize" : 20
+		}
+	}
 }

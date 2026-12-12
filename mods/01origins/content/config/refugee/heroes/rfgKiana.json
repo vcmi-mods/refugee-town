@@ -1,28 +1,50 @@
 {
-	"rfgKiana" :{
-		"class" :				"rfgWanderer",
-		"female" :				true,
-		"images" :{
-			"specialtySmall" :	"refugee/heroes/specs/spec-artillery-small.png",
-			"specialtyLarge" :	"refugee/heroes/specs/spec-artillery-large.png",
-			"small" : 			"refugee/heroes/portraits/rfgf5-small.png",
-			"large" : 			"refugee/heroes/portraits/rfgf5-large.png"},
+	"rfgKiana" : {
+		"class" : "rfgWanderer",
+		"female" : true,
+		"images" : {
+			"specialtySmall" : "refugee/heroes/specs/spec-artillery-small.png",
+			"specialtyLarge" : "refugee/heroes/specs/spec-artillery-large.png",
+			"small" : "refugee/heroes/portraits/rfgf5-small.png",
+			"large" : "refugee/heroes/portraits/rfgf5-large.png"
+		},
 
-		"army" :[
-				{ "creature" :	"rfgRogue",	"min" :	5,	"max" :	9 },
-				{ "creature" :	"rfgBoar",	"min" :	3,	"max" :	9 },
-				{ "creature" :	"ballista",	"min" :	1,	"max" :	1 }],
+		"army" : [
+			{
+				"creature" : "rfgRogue",
+				"min" : 5,
+				"max" : 9
+			},
+			{
+				"creature" : "rfgBoar",
+				"min" : 3,
+				"max" : 9
+			},
+			{
+				"creature" : "ballista",
+				"min" : 1,
+				"max" : 1
+			}
+		],
 
-		"skills" :[{ 	"level" : "advanced",	"skill" : "artillery" }],
-		"specialty" :{	"creature" : "ballista"	},
+		"skills" : [
+			{
+				"level" : "advanced",
+				"skill" : "artillery"
+			}
+		],
+		"specialty" : {
+			"creature" : "ballista"
+		},
 
-		"texts":{
-			"name" :			"Kiana",
-			"biography" :		"Kiana, under construction...",
-			"specialty" :{
-				"name" :		"Ballista",
-				"tooltip" :		"speciality : Ballista",
-				"description" :	"{Ballista}\r\n\r\nIncreases the Attack and Defense skills of any Ballista by 5% for every 5 levels (rounded up)."
-		}}
+		"texts" : {
+			"name" : "Kiana",
+			"biography" : "Kiana, under construction...",
+			"specialty" : {
+				"name" : "Ballista",
+				"tooltip" : "speciality : Ballista",
+				"description" : "{Ballista}\r\n\r\nIncreases the Attack and Defense skills of any Ballista by 5% for every 5 levels (rounded up)."
+			}
+		}
 	}
 }

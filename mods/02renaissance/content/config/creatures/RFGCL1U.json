@@ -1,85 +1,85 @@
 {
-	"rfgcSpy": {
-		"name": {
-			"plural": "Spies",
-			"singular": "Spy"
+	"rfgcSpy" : {
+		"name" : {
+			"plural" : "Spies",
+			"singular" : "Spy"
 		},
-		"advMapAmount": {
-			"min": 18,
-			"max": 30
+		"advMapAmount" : {
+			"min" : 18,
+			"max" : 30
 		},
-		"faction": "refugee",
-		"level": 1,
-		"attack": 8,
-		"defense": 3,
-		"damage": {
-			"min": 2,
-			"max": 4
+		"faction" : "refugee",
+		"level" : 1,
+		"attack" : 8,
+		"defense" : 3,
+		"damage" : {
+			"min" : 2,
+			"max" : 4
 		},
-		"hitPoints": 10,
-		"speed": 7,
-		"growth": 8,
-		"fightValue": 148,
-		"aiValue": 155,
-		"cost": {
-			"gold": 105
+		"hitPoints" : 10,
+		"speed" : 7,
+		"growth" : 8,
+		"fightValue" : 148,
+		"aiValue" : 155,
+		"cost" : {
+			"gold" : 105
 		},
-		"doubleWide": false,
-		"graphics": {
-			"animationTime": {
-				"attack": 1,
-				"idle": 10,
-				"walk": 1
+		"doubleWide" : false,
+		"graphics" : {
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
 			},
-			"animation": "creatures/battle/RFGCL1U.def",
-			"map": "creatures/map/AVWREFG02.def",
-			"iconSmall": "creatures/icons/RFGC1U-PS.png",
-			"iconLarge": "creatures/icons/RFGC1U-PB.png",
-			"timeBetweenFidgets": 1
+			"animation" : "creatures/battle/RFGCL1U.def",
+			"map" : "creatures/map/AVWREFG02.def",
+			"iconSmall" : "creatures/icons/RFGC1U-PS.png",
+			"iconLarge" : "creatures/icons/RFGC1U-PB.png",
+			"timeBetweenFidgets" : 1
 		},
-		"sound": {
-			"attack": "ROGUATTK.wav",
-			"defend": "ROGUDFND.wav",
-			"killed": "ROGUKILL.wav",
-			"move": "ROGUMOVE.wav",
-			"wince": "ROGUWNCE.wav",
-			"startMoving": "creatures/SPYMOVESTART.wav",
-			"endMoving": "creatures/SPYMOVESTOP.wav"
+		"sound" : {
+			"attack" : "ROGUATTK.wav",
+			"defend" : "ROGUDFND.wav",
+			"killed" : "ROGUKILL.wav",
+			"move" : "ROGUMOVE.wav",
+			"wince" : "ROGUWNCE.wav",
+			"startMoving" : "creatures/SPYMOVESTART.wav",
+			"endMoving" : "creatures/SPYMOVESTOP.wav"
 		},
-		"abilities": {
-			"teleports": {
-				"type": "FLYING",
-				"subtype": "movementTeleporting"
+		"abilities" : {
+			"teleports" : {
+				"type" : "FLYING",
+				"subtype" : "movementTeleporting"
 			},
-			"visionsMonsters": {
-				"type": "VISIONS",
-				"subtype": "visionsMonsters",
-				"val": 3,
-				"valueType": "AT_LEAST",
-				"propagator": "HERO"
+			"visionsMonsters" : {
+				"type" : "VISIONS",
+				"subtype" : "visionsMonsters",
+				"val" : 3,
+				"valueType" : "AT_LEAST",
+				"propagator" : "HERO"
 			},
-			"visionsHeroes": {
-				"type": "VISIONS",
-				"subtype": "visionsHeroes",
-				"val": 3,
-				"valueType": "AT_LEAST",
-				"propagator": "HERO"
+			"visionsHeroes" : {
+				"type" : "VISIONS",
+				"subtype" : "visionsHeroes",
+				"val" : 3,
+				"valueType" : "AT_LEAST",
+				"propagator" : "HERO"
 			},
-			"visionsTowns": {
-				"type": "VISIONS",
-				"subtype": "visionsTowns",
-				"val": 3,
-				"valueType": "AT_LEAST",
-				"propagator": "HERO"
+			"visionsTowns" : {
+				"type" : "VISIONS",
+				"subtype" : "visionsTowns",
+				"val" : 3,
+				"valueType" : "AT_LEAST",
+				"propagator" : "HERO"
 			}
 		},
-		"stackExperience": [
+		"stackExperience" : [
 			{
-				"bonus": {
-					"type": "PRIMARY_SKILL",
-					"subtype": "primarySkill.attack"
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "primarySkill.attack"
 				},
-				"values": [
+				"values" : [
 					0,
 					1,
 					1,
@@ -93,11 +93,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "PRIMARY_SKILL",
-					"subtype": "primarySkill.defence"
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "primarySkill.defence"
 				},
-				"values": [
+				"values" : [
 					1,
 					1,
 					1,
@@ -111,11 +111,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "CREATURE_DAMAGE",
-					"subtype": "creatureDamageMax"
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageMax"
 				},
-				"values": [
+				"values" : [
 					0,
 					1,
 					1,
@@ -129,11 +129,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "CREATURE_DAMAGE",
-					"subtype": "creatureDamageMin"
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageMin"
 				},
-				"values": [
+				"values" : [
 					0,
 					0,
 					1,
@@ -147,11 +147,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"valueType": "PERCENT_TO_BASE",
-					"type": "STACK_HEALTH"
+				"bonus" : {
+					"valueType" : "PERCENT_TO_BASE",
+					"type" : "STACK_HEALTH"
 				},
-				"values": [
+				"values" : [
 					5,
 					10,
 					15,
@@ -165,10 +165,10 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "STACKS_SPEED"
+				"bonus" : {
+					"type" : "STACKS_SPEED"
 				},
-				"values": [
+				"values" : [
 					0,
 					0,
 					0,
@@ -182,10 +182,10 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "RETURN_AFTER_STRIKE"
+				"bonus" : {
+					"type" : "RETURN_AFTER_STRIKE"
 				},
-				"values": [
+				"values" : [
 					false,
 					false,
 					true,
@@ -199,10 +199,10 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "BLOCKS_RETALIATION"
+				"bonus" : {
+					"type" : "BLOCKS_RETALIATION"
 				},
-				"values": [
+				"values" : [
 					false,
 					false,
 					false,
@@ -216,15 +216,15 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "SPELL_AFTER_ATTACK",
-					"subtype": "spell.poison",
-					"addInfo": [
+				"bonus" : {
+					"type" : "SPELL_AFTER_ATTACK",
+					"subtype" : "spell.poison",
+					"addInfo" : [
 						3,
 						2
 					]
 				},
-				"values": [
+				"values" : [
 					0,
 					0,
 					0,

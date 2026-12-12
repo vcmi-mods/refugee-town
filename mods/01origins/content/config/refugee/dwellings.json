@@ -1,53 +1,53 @@
 {
-	"core:creatureGeneratorCommon": {
-		"types": {
-			"refugeeLevel1": {
-				"name": "Mound",
-				"creatures": [
+	"core:creatureGeneratorCommon" : {
+		"types" : {
+			"refugeeLevel1" : {
+				"name" : "Mound",
+				"creatures" : [
 					[
 						"rfgPeasant"
 					]
 				],
-				"templates": {
-					"default": {
-						"animation": "refugee/creatures/dwellings/AVWCATH01",
-						"mask": [
+				"templates" : {
+					"default" : {
+						"animation" : "refugee/creatures/dwellings/AVWCATH01",
+						"mask" : [
 							"VVV",
 							"VBB",
 							"BBA"
 						]
 					}
 				},
-				"bannedForRandomDwelling": true
+				"bannedForRandomDwelling" : true
 			},
-			"refugeeLevel2": {
-				"name": "Execution Ground",
-				"creatures": [
+			"refugeeLevel2" : {
+				"name" : "Execution Ground",
+				"creatures" : [
 					[
 						"rfgBoar"
 					]
 				],
-				"templates": {
-					"default": {
-						"animation": "refugee/creatures/dwellings/AVWCATH02",
-						"mask": [
+				"templates" : {
+					"default" : {
+						"animation" : "refugee/creatures/dwellings/AVWCATH02",
+						"mask" : [
 							"VBB",
 							"VBA"
 						]
 					}
 				}
 			},
-			"refugeeLevel3": {
-				"name": "Hunters' Guild",
-				"creatures": [
+			"refugeeLevel3" : {
+				"name" : "Hunters' Guild",
+				"creatures" : [
 					[
 						"rfgSharp"
 					]
 				],
-				"templates": {
-					"default": {
-						"animation": "refugee/creatures/dwellings/AVWCATH03",
-						"mask": [
+				"templates" : {
+					"default" : {
+						"animation" : "refugee/creatures/dwellings/AVWCATH03",
+						"mask" : [
 							"VVV",
 							"VBB",
 							"VBA"
@@ -55,17 +55,17 @@
 					}
 				}
 			},
-			"refugeeLevel4": {
-				"name": "Refuse Dump",
-				"creatures": [
+			"refugeeLevel4" : {
+				"name" : "Refuse Dump",
+				"creatures" : [
 					[
 						"rfgSorceress"
 					]
 				],
-				"templates": {
-					"default": {
-						"animation": "refugee/creatures/dwellings/AVWCATH04",
-						"mask": [
+				"templates" : {
+					"default" : {
+						"animation" : "refugee/creatures/dwellings/AVWCATH04",
+						"mask" : [
 							"VVV",
 							"VBB",
 							"VAB"
@@ -73,23 +73,23 @@
 					}
 				}
 			},
-			"refugeeLevel5": {
-				"name": "Auditorium",
-				"creatures": [
+			"refugeeLevel5" : {
+				"name" : "Auditorium",
+				"creatures" : [
 					[
 						"rfgGoldGolem"
 					]
 				],
-				"guards": [
+				"guards" : [
 					{
-						"amount": 9,
-						"type": "rfgGoldGolem"
+						"amount" : 9,
+						"type" : "rfgGoldGolem"
 					}
 				],
-				"templates": {
-					"default": {
-						"animation": "refugee/creatures/dwellings/AVWCATH05",
-						"mask": [
+				"templates" : {
+					"default" : {
+						"animation" : "refugee/creatures/dwellings/AVWCATH05",
+						"mask" : [
 							"VVV",
 							"VBB",
 							"VAB"
@@ -97,48 +97,48 @@
 					}
 				}
 			},
-			"refugeeLevel6": {
-				"name": "Order of Templars",
-				"creatures": [
+			"refugeeLevel6" : {
+				"name" : "Order of Templars",
+				"creatures" : [
 					[
 						"rfgHorseFire"
 					]
 				],
-				"guards": [
+				"guards" : [
 					{
-						"amount": 6,
-						"type": "rfgHorseFire"
+						"amount" : 6,
+						"type" : "rfgHorseFire"
 					}
 				],
-				"templates": {
-					"default": {
-						"animation": "refugee/creatures/dwellings/AVWCATH06",
-						"mask": [
+				"templates" : {
+					"default" : {
+						"animation" : "refugee/creatures/dwellings/AVWCATH06",
+						"mask" : [
 							"VVV",
 							"BBB",
 							"BAB"
 						]
 					}
 				},
-				"bannedForRandomDwelling": true
+				"bannedForRandomDwelling" : true
 			},
-			"refugeeLevel7": {
-				"name": "Cursed Shrine",
-				"creatures": [
+			"refugeeLevel7" : {
+				"name" : "Cursed Shrine",
+				"creatures" : [
 					[
 						"rfgAngraMainyu"
 					]
 				],
-				"guards": [
+				"guards" : [
 					{
-						"amount": 3,
-						"type": "rfgAngraMainyu"
+						"amount" : 3,
+						"type" : "rfgAngraMainyu"
 					}
 				],
-				"templates": {
-					"default": {
-						"animation": "refugee/creatures/dwellings/AVWCATH07",
-						"mask": [
+				"templates" : {
+					"default" : {
+						"animation" : "refugee/creatures/dwellings/AVWCATH07",
+						"mask" : [
 							"VVV",
 							"VBB",
 							"VAB"

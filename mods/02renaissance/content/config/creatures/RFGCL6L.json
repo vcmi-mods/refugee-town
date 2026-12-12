@@ -1,84 +1,84 @@
 {
-	"rfgcHorseFire": {
-		"name": {
-			"plural": "Hell Steeds",
-			"singular": "Hell Steed"
+	"rfgcHorseFire" : {
+		"name" : {
+			"plural" : "Hell Steeds",
+			"singular" : "Hell Steed"
 		},
-		"advMapAmount": {
-			"min": 5,
-			"max": 12
+		"advMapAmount" : {
+			"min" : 5,
+			"max" : 12
 		},
-		"faction": "refugee",
-		"upgrades": [
+		"faction" : "refugee",
+		"upgrades" : [
 			"rfgcHorseBlack"
 		],
-		"level": 6,
-		"attack": 15,
-		"defense": 15,
-		"damage": {
-			"min": 18,
-			"max": 24
+		"level" : 6,
+		"attack" : 15,
+		"defense" : 15,
+		"damage" : {
+			"min" : 18,
+			"max" : 24
 		},
-		"hitPoints": 100,
-		"speed": 8,
-		"growth": 2,
-		"fightValue": 1533,
-		"aiValue": 1830,
-		"cost": {
-			"gold": 1100
+		"hitPoints" : 100,
+		"speed" : 8,
+		"growth" : 2,
+		"fightValue" : 1533,
+		"aiValue" : 1830,
+		"cost" : {
+			"gold" : 1100
 		},
-		"doubleWide": true,
-		"graphics": {
-			"animationTime": {
-				"attack": 1,
-				"idle": 10,
-				"walk": 1
+		"doubleWide" : true,
+		"graphics" : {
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
 			},
-			"animation": "creatures/battle/RFGCL6L.def",
-			"map": "creatures/map/AVWREFG11.def",
-			"iconSmall": "creatures/icons/RFGC6L-PS.png",
-			"iconLarge": "creatures/icons/RFGC6L-PB.png",
-			"timeBetweenFidgets": 2
+			"animation" : "creatures/battle/RFGCL6L.def",
+			"map" : "creatures/map/AVWREFG11.def",
+			"iconSmall" : "creatures/icons/RFGC6L-PS.png",
+			"iconLarge" : "creatures/icons/RFGC6L-PB.png",
+			"timeBetweenFidgets" : 2
 		},
-		"sound": {
-			"attack": "UNICATTK.wav",
-			"defend": "UNICDFND.wav",
-			"killed": "UNICKILL.wav",
-			"move": "UNICMOVE.wav",
-			"shoot": "WUNCSHOT.wav",
-			"wince": "UNICWNCE.wav"
+		"sound" : {
+			"attack" : "UNICATTK.wav",
+			"defend" : "UNICDFND.wav",
+			"killed" : "UNICKILL.wav",
+			"move" : "UNICMOVE.wav",
+			"shoot" : "WUNCSHOT.wav",
+			"wince" : "UNICWNCE.wav"
 		},
-		"abilities": {
-			"fireShield": {
-				"type": "BATTLE_EVENT_TRIGGER",
-				"val": 30,
-				"subtype": "fireShield",
+		"abilities" : {
+			"fireShield" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"val" : 30,
+				"subtype" : "fireShield",
 				"stacking" : "fireShield"
 			},
-			"fireBreath": {
-				"type": "TWO_HEX_ATTACK_BREATH"
+			"fireBreath" : {
+				"type" : "TWO_HEX_ATTACK_BREATH"
 			},
-			"immuneToFire": {
-				"type": "SPELL_SCHOOL_IMMUNITY",
-				"subtype": "fire"
+			"immuneToFire" : {
+				"type" : "SPELL_SCHOOL_IMMUNITY",
+				"subtype" : "fire"
 			},
-			"castCurse": {
-				"type": "SPELL_BEFORE_ATTACK",
-				"subtype": "spell.curse",
-				"val": 20,
-				"addInfo": [
+			"castCurse" : {
+				"type" : "SPELL_BEFORE_ATTACK",
+				"subtype" : "spell.curse",
+				"val" : 20,
+				"addInfo" : [
 					1,
 					2
 				]
 			}
 		},
-		"stackExperience": [
+		"stackExperience" : [
 			{
-				"bonus": {
-					"type": "PRIMARY_SKILL",
-					"subtype": "primarySkill.attack"
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "primarySkill.attack"
 				},
-				"values": [
+				"values" : [
 					1,
 					2,
 					3,
@@ -92,11 +92,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "PRIMARY_SKILL",
-					"subtype": "primarySkill.defence"
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "primarySkill.defence"
 				},
-				"values": [
+				"values" : [
 					1,
 					2,
 					2,
@@ -110,11 +110,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "CREATURE_DAMAGE",
-					"subtype": "creatureDamageMax"
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageMax"
 				},
-				"values": [
+				"values" : [
 					1,
 					2,
 					3,
@@ -128,11 +128,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "CREATURE_DAMAGE",
-					"subtype": "creatureDamageMin"
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageMin"
 				},
-				"values": [
+				"values" : [
 					0,
 					1,
 					2,
@@ -146,11 +146,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "STACK_HEALTH",
-					"valueType": "PERCENT_TO_BASE"
+				"bonus" : {
+					"type" : "STACK_HEALTH",
+					"valueType" : "PERCENT_TO_BASE"
 				},
-				"values": [
+				"values" : [
 					5,
 					10,
 					15,
@@ -164,10 +164,10 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "STACKS_SPEED"
+				"bonus" : {
+					"type" : "STACKS_SPEED"
 				},
-				"values": [
+				"values" : [
 					0,
 					0,
 					0,
@@ -181,13 +181,13 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "FEARFUL",
-					"valueType": "AT_MOST",
-					"val": 0,
-					"description": "Immune to Fear."
+				"bonus" : {
+					"type" : "FEARFUL",
+					"valueType" : "AT_MOST",
+					"val" : 0,
+					"description" : "Immune to Fear."
 				},
-				"values": [
+				"values" : [
 					false,
 					false,
 					false,
@@ -201,10 +201,10 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "RECEPTIVE"
+				"bonus" : {
+					"type" : "RECEPTIVE"
 				},
-				"values": [
+				"values" : [
 					false,
 					false,
 					false,
@@ -218,15 +218,15 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "SPELL_AFTER_ATTACK",
-					"subtype": "spell.fireball",
-					"addInfo": [
+				"bonus" : {
+					"type" : "SPELL_AFTER_ATTACK",
+					"subtype" : "spell.fireball",
+					"addInfo" : [
 						3,
 						2
 					]
 				},
-				"values": [
+				"values" : [
 					5,
 					10,
 					15,

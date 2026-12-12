@@ -1,203 +1,203 @@
 {
-	"rfghDebug": {
-		"class": "rfghcEnchanterF",
-		"female": true,
-		"images": {
-			"specialtySmall": "heroes/specs/spec-rfgNecrolem-small.png",
-			"specialtyLarge": "heroes/specs/spec-rfgNecrolem-large.png",
-			"small": "heroes/portraits/RFGH-debug-small.png",
-			"large": "heroes/portraits/RFGH-debug-big.png"
+	"rfghDebug" : {
+		"class" : "rfghcEnchanterF",
+		"female" : true,
+		"images" : {
+			"specialtySmall" : "heroes/specs/spec-rfgNecrolem-small.png",
+			"specialtyLarge" : "heroes/specs/spec-rfgNecrolem-large.png",
+			"small" : "heroes/portraits/RFGH-debug-small.png",
+			"large" : "heroes/portraits/RFGH-debug-big.png"
 		},
-		"army": [
+		"army" : [
 			{
-				"creature": "rfgcFleshGolem",
-				"min": 12,
-				"max": 18
+				"creature" : "rfgcFleshGolem",
+				"min" : 12,
+				"max" : 18
 			},
 			{
-				"creature": "rfgcSorceress",
-				"min": 3,
-				"max": 5
+				"creature" : "rfgcSorceress",
+				"min" : 3,
+				"max" : 5
 			},
 			{
-				"creature": "rfgcAngraMainyu",
-				"min": 1,
-				"max": 1
+				"creature" : "rfgcAngraMainyu",
+				"min" : 1,
+				"max" : 1
 			}
 		],
-		"skills": [
+		"skills" : [
 			{
-				"level": "expert",
-				"skill": "necromancy"
+				"level" : "expert",
+				"skill" : "necromancy"
 			},
 			{
-				"level": "expert",
-				"skill": "wisdom"
+				"level" : "expert",
+				"skill" : "wisdom"
 			}
 		],
-		"spellbook": [
+		"spellbook" : [
 			"rfgsAmad",
 			"rfgsMet",
 			"rfgsEmet",
 			"rfgsSiguP",
 			"rfgsNamburbi"
 		],
-		"specialty": {
-			"creature": "rfgcFleshGolem",
-			"bonuses": {
-				"conversionRogue": {
-					"type": "SPECIAL_UPGRADE",
-					"addInfo": "creature.rfgcRogue",
-					"limiters": [
+		"specialty" : {
+			"creature" : "rfgcFleshGolem",
+			"bonuses" : {
+				"conversionRogue" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "creature.rfgcRogue",
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "creature.rogue",
-							"includeUpgrades": false
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "creature.rogue",
+							"includeUpgrades" : false
 						}
 					]
 				},
-				"conversionNomad": {
-					"type": "SPECIAL_UPGRADE",
-					"addInfo": "creature.rfgcNomad",
-					"limiters": [
+				"conversionNomad" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "creature.rfgcNomad",
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "creature.nomad",
-							"includeUpgrades": false
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "creature.nomad",
+							"includeUpgrades" : false
 						}
 					]
 				},
-				"conversionSharpshooter": {
-					"type": "SPECIAL_UPGRADE",
-					"addInfo": "creature.rfgcSharp",
-					"limiters": [
+				"conversionSharpshooter" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "creature.rfgcSharp",
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "creature.sharpshooter",
-							"includeUpgrades": false
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "creature.sharpshooter",
+							"includeUpgrades" : false
 						}
 					]
 				},
-				"conversionEnchanter": {
-					"type": "SPECIAL_UPGRADE",
-					"addInfo": "creature.rfgcEnchanter",
-					"limiters": [
+				"conversionEnchanter" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "creature.rfgcEnchanter",
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "creature.enchanter",
-							"includeUpgrades": false
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "creature.enchanter",
+							"includeUpgrades" : false
 						}
 					]
 				},
-				"conversionGoldGolem": {
-					"type": "SPECIAL_UPGRADE",
-					"addInfo": "creature.rfgcGoldGolem",
-					"limiters": [
+				"conversionGoldGolem" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "creature.rfgcGoldGolem",
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "creature.goldGolem",
-							"includeUpgrades": false
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "creature.goldGolem",
+							"includeUpgrades" : false
 						}
 					]
 				},
-				"conversionDiamondGolem": {
-					"type": "SPECIAL_UPGRADE",
-					"addInfo": "creature.rfgcDiamondGolem",
-					"limiters": [
+				"conversionDiamondGolem" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "creature.rfgcDiamondGolem",
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "creature.diamondGolem",
-							"includeUpgrades": false
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "creature.diamondGolem",
+							"includeUpgrades" : false
 						}
 					]
 				},
-				"reversionRogue": {
-					"type": "SPECIAL_UPGRADE",
-					"addInfo": "creature.rogue",
-					"limiters": [
+				"reversionRogue" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "creature.rogue",
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "creature.rfgcRogue",
-							"includeUpgrades": false
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "creature.rfgcRogue",
+							"includeUpgrades" : false
 						}
 					]
 				},
-				"reversionNomad": {
-					"type": "SPECIAL_UPGRADE",
-					"addInfo": "creature.nomad",
-					"limiters": [
+				"reversionNomad" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "creature.nomad",
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "creature.rfgcNomad",
-							"includeUpgrades": false
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "creature.rfgcNomad",
+							"includeUpgrades" : false
 						}
 					]
 				},
-				"reversionSharpshooter": {
-					"type": "SPECIAL_UPGRADE",
-					"addInfo": "creature.sharpshooter",
-					"limiters": [
+				"reversionSharpshooter" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "creature.sharpshooter",
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "creature.rfgcSharp",
-							"includeUpgrades": false
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "creature.rfgcSharp",
+							"includeUpgrades" : false
 						}
 					]
 				},
-				"reversionEnchanter": {
-					"type": "SPECIAL_UPGRADE",
-					"addInfo": "creature.enchanter",
-					"limiters": [
+				"reversionEnchanter" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "creature.enchanter",
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "creature.rfgcEnchanter",
-							"includeUpgrades": false
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "creature.rfgcEnchanter",
+							"includeUpgrades" : false
 						}
 					]
 				},
-				"reversionGoldGolem": {
-					"type": "SPECIAL_UPGRADE",
-					"addInfo": "creature.goldGolem",
-					"limiters": [
+				"reversionGoldGolem" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "creature.goldGolem",
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "creature.rfgcGoldGolem",
-							"includeUpgrades": false
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "creature.rfgcGoldGolem",
+							"includeUpgrades" : false
 						}
 					]
 				},
-				"reversionDiamondGolem": {
-					"type": "SPECIAL_UPGRADE",
-					"addInfo": "creature.diamondGolem",
-					"limiters": [
+				"reversionDiamondGolem" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "creature.diamondGolem",
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "creature.rfgcDiamondGolem",
-							"includeUpgrades": false
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "creature.rfgcDiamondGolem",
+							"includeUpgrades" : false
 						}
 					]
 				},
-				"knowledge": {
-					"type": "PRIMARY_SKILL",
-					"subtype": "knowledge",
-					"val": 10
+				"knowledge" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "knowledge",
+					"val" : 10
 				},
-				"nonevil": {
-					"type": "NONEVIL_ALIGNMENT_MIX"
+				"nonevil" : {
+					"type" : "NONEVIL_ALIGNMENT_MIX"
 				},
-				"necrolem": {
-					"type": "IMPROVED_NECROMANCY",
-					"subtype": "creature.rfgcFleshGolem"
+				"necrolem" : {
+					"type" : "IMPROVED_NECROMANCY",
+					"subtype" : "creature.rfgcFleshGolem"
 				}
 			}
 		},
-		"texts": {
-			"name": "Debug",
-			"biography": "Debug isn't meant to be playable. If you read this in-game, something's definitely wrong.",
-			"specialty": {
-				"name": "Necrolem",
-				"tooltip": "speciality : Necrolem",
-				"description": "{Necrolem}\r\n\r\nIncreases the Attack and Defense skills of any Flesh Golem for each level attained after 5th level."
+		"texts" : {
+			"name" : "Debug",
+			"biography" : "Debug isn't meant to be playable. If you read this in-game, something's definitely wrong.",
+			"specialty" : {
+				"name" : "Necrolem",
+				"tooltip" : "speciality : Necrolem",
+				"description" : "{Necrolem}\r\n\r\nIncreases the Attack and Defense skills of any Flesh Golem for each level attained after 5th level."
 			}
 		}
 	}

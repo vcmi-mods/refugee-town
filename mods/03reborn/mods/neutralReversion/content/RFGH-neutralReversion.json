@@ -1,1154 +1,1154 @@
 {
-  "refugee-town.03reborn:rfghLeyla": {
-    "specialty": {
-      "bonuses": {
-        "reversionRogue": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:rogue",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcRogue",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionNomad": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:nomad",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcNomad",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionSharpshooter": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:sharpshooter",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcSharp",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionEnchanter": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:enchanter",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcEnchanter",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionGoldGolem": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:goldGolem",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcGoldGolem",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionDiamondGolem": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:diamondGolem",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcDiamondGolem",
-              "includeUpgrades": false
-            }
-          ]
-        }
-      }
-    }
-  },
-  "refugee-town.03reborn:rfghNiusha": {
-    "specialty": {
-      "bonuses": {
-        "reversionRogue": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:rogue",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcRogue",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionNomad": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:nomad",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcNomad",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionSharpshooter": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:sharpshooter",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcSharp",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionEnchanter": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:enchanter",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcEnchanter",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionGoldGolem": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:goldGolem",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcGoldGolem",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionDiamondGolem": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:diamondGolem",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcDiamondGolem",
-              "includeUpgrades": false
-            }
-          ]
-        }
-      }
-    }
-  },
-  "refugee-town.03reborn:rfghKiana": {
-    "specialty": {
-      "bonuses": {
-        "reversionRogue": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:rogue",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcRogue",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionNomad": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:nomad",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcNomad",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionSharpshooter": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:sharpshooter",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcSharp",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionEnchanter": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:enchanter",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcEnchanter",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionGoldGolem": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:goldGolem",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcGoldGolem",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionDiamondGolem": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:diamondGolem",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcDiamondGolem",
-              "includeUpgrades": false
-            }
-          ]
-        }
-      }
-    }
-  },
-  "refugee-town.03reborn:rfghSoraya": {
-    "specialty": {
-      "bonuses": {
-        "reversionRogue": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:rogue",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcRogue",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionNomad": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:nomad",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcNomad",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionSharpshooter": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:sharpshooter",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcSharp",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionEnchanter": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:enchanter",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcEnchanter",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionGoldGolem": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:goldGolem",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcGoldGolem",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionDiamondGolem": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:diamondGolem",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcDiamondGolem",
-              "includeUpgrades": false
-            }
-          ]
-        }
-      }
-    }
-  },
-  "refugee-town.03reborn:rfghAreman": {
-    "specialty": {
-      "bonuses": {
-        "reversionRogue": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:rogue",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcRogue",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionNomad": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:nomad",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcNomad",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionSharpshooter": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:sharpshooter",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcSharp",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionEnchanter": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:enchanter",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcEnchanter",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionGoldGolem": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:goldGolem",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcGoldGolem",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionDiamondGolem": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:diamondGolem",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcDiamondGolem",
-              "includeUpgrades": false
-            }
-          ]
-        }
-      }
-    }
-  },
-  "refugee-town.03reborn:rfghShayan": {
-    "specialty": {
-      "bonuses": {
-        "reversionRogue": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:rogue",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcRogue",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionNomad": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:nomad",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcNomad",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionSharpshooter": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:sharpshooter",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcSharp",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionEnchanter": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:enchanter",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcEnchanter",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionGoldGolem": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:goldGolem",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcGoldGolem",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionDiamondGolem": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:diamondGolem",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcDiamondGolem",
-              "includeUpgrades": false
-            }
-          ]
-        }
-      }
-    }
-  },
-  "refugee-town.03reborn:rfghMahyar": {
-    "specialty": {
-      "bonuses": {
-        "reversionRogue": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:rogue",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcRogue",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionNomad": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:nomad",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcNomad",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionSharpshooter": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:sharpshooter",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcSharp",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionEnchanter": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:enchanter",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcEnchanter",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionGoldGolem": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:goldGolem",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcGoldGolem",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionDiamondGolem": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:diamondGolem",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcDiamondGolem",
-              "includeUpgrades": false
-            }
-          ]
-        }
-      }
-    }
-  },
-  "refugee-town.03reborn:rfghYemapel": {
-    "specialty": {
-      "bonuses": {
-        "reversionRogue": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:rogue",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcRogue",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionNomad": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:nomad",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcNomad",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionSharpshooter": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:sharpshooter",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcSharp",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionEnchanter": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:enchanter",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcEnchanter",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionGoldGolem": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:goldGolem",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcGoldGolem",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionDiamondGolem": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:diamondGolem",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcDiamondGolem",
-              "includeUpgrades": false
-            }
-          ]
-        }
-      }
-    }
-  },
-  "refugee-town.03reborn:rfghMithra": {
-    "specialty": {
-      "bonuses": {
-        "reversionRogue": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:rogue",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcRogue",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionNomad": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:nomad",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcNomad",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionSharpshooter": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:sharpshooter",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcSharp",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionEnchanter": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:enchanter",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcEnchanter",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionGoldGolem": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:goldGolem",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcGoldGolem",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionDiamondGolem": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:diamondGolem",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcDiamondGolem",
-              "includeUpgrades": false
-            }
-          ]
-        }
-      }
-    }
-  },
-  "refugee-town.03reborn:rfghAran": {
-    "specialty": {
-      "bonuses": {
-        "reversionRogue": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:rogue",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcRogue",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionNomad": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:nomad",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcNomad",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionSharpshooter": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:sharpshooter",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcSharp",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionEnchanter": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:enchanter",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcEnchanter",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionGoldGolem": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:goldGolem",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcGoldGolem",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionDiamondGolem": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:diamondGolem",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcDiamondGolem",
-              "includeUpgrades": false
-            }
-          ]
-        }
-      }
-    }
-  },
-  "refugee-town.03reborn:rfghSierra": {
-    "specialty": {
-      "bonuses": {
-        "reversionRogue": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:rogue",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcRogue",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionNomad": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:nomad",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcNomad",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionSharpshooter": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:sharpshooter",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcSharp",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionEnchanter": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:enchanter",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcEnchanter",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionGoldGolem": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:goldGolem",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcGoldGolem",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionDiamondGolem": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:diamondGolem",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcDiamondGolem",
-              "includeUpgrades": false
-            }
-          ]
-        }
-      }
-    }
-  },
-  "refugee-town.03reborn:rfghAria": {
-    "specialty": {
-      "bonuses": {
-        "reversionRogue": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:rogue",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcRogue",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionNomad": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:nomad",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcNomad",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionSharpshooter": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:sharpshooter",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcSharp",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionEnchanter": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:enchanter",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcEnchanter",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionGoldGolem": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:goldGolem",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcGoldGolem",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionDiamondGolem": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:diamondGolem",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcDiamondGolem",
-              "includeUpgrades": false
-            }
-          ]
-        }
-      }
-    }
-  },
-  "refugee-town.03reborn:rfghAzar": {
-    "specialty": {
-      "bonuses": {
-        "reversionRogue": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:rogue",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcRogue",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionNomad": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:nomad",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcNomad",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionSharpshooter": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:sharpshooter",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcSharp",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionEnchanter": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:enchanter",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcEnchanter",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionGoldGolem": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:goldGolem",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcGoldGolem",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionDiamondGolem": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:diamondGolem",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcDiamondGolem",
-              "includeUpgrades": false
-            }
-          ]
-        }
-      }
-    }
-  },
-  "refugee-town.03reborn:rfghKeyvan": {
-    "specialty": {
-      "bonuses": {
-        "reversionRogue": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:rogue",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcRogue",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionNomad": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:nomad",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcNomad",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionSharpshooter": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:sharpshooter",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcSharp",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionEnchanter": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:enchanter",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcEnchanter",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionGoldGolem": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:goldGolem",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcGoldGolem",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionDiamondGolem": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:diamondGolem",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcDiamondGolem",
-              "includeUpgrades": false
-            }
-          ]
-        }
-      }
-    }
-  },
-  "refugee-town.03reborn:rfghBhemnesh": {
-    "specialty": {
-      "bonuses": {
-        "reversionRogue": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:rogue",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcRogue",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionNomad": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:nomad",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcNomad",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionSharpshooter": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:sharpshooter",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcSharp",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionEnchanter": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:enchanter",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcEnchanter",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionGoldGolem": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:goldGolem",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcGoldGolem",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionDiamondGolem": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:diamondGolem",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcDiamondGolem",
-              "includeUpgrades": false
-            }
-          ]
-        }
-      }
-    }
-  },
-  "refugee-town.03reborn:rfghReza": {
-    "specialty": {
-      "bonuses": {
-        "reversionRogue": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:rogue",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcRogue",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionNomad": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:nomad",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcNomad",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionSharpshooter": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:sharpshooter",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcSharp",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionEnchanter": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:enchanter",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcEnchanter",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionGoldGolem": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:goldGolem",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcGoldGolem",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "reversionDiamondGolem": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "core:diamondGolem",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "refugee-town.03reborn:rfgcDiamondGolem",
-              "includeUpgrades": false
-            }
-          ]
-        }
-      }
-    }
-  }
+	"refugee-town.03reborn:rfghLeyla" : {
+		"specialty" : {
+			"bonuses" : {
+				"reversionRogue" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:rogue",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcRogue",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionNomad" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:nomad",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcNomad",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionSharpshooter" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:sharpshooter",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcSharp",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionEnchanter" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:enchanter",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcEnchanter",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionGoldGolem" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:goldGolem",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcGoldGolem",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionDiamondGolem" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:diamondGolem",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcDiamondGolem",
+							"includeUpgrades" : false
+						}
+					]
+				}
+			}
+		}
+	},
+	"refugee-town.03reborn:rfghNiusha" : {
+		"specialty" : {
+			"bonuses" : {
+				"reversionRogue" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:rogue",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcRogue",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionNomad" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:nomad",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcNomad",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionSharpshooter" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:sharpshooter",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcSharp",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionEnchanter" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:enchanter",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcEnchanter",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionGoldGolem" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:goldGolem",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcGoldGolem",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionDiamondGolem" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:diamondGolem",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcDiamondGolem",
+							"includeUpgrades" : false
+						}
+					]
+				}
+			}
+		}
+	},
+	"refugee-town.03reborn:rfghKiana" : {
+		"specialty" : {
+			"bonuses" : {
+				"reversionRogue" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:rogue",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcRogue",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionNomad" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:nomad",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcNomad",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionSharpshooter" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:sharpshooter",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcSharp",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionEnchanter" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:enchanter",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcEnchanter",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionGoldGolem" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:goldGolem",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcGoldGolem",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionDiamondGolem" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:diamondGolem",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcDiamondGolem",
+							"includeUpgrades" : false
+						}
+					]
+				}
+			}
+		}
+	},
+	"refugee-town.03reborn:rfghSoraya" : {
+		"specialty" : {
+			"bonuses" : {
+				"reversionRogue" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:rogue",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcRogue",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionNomad" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:nomad",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcNomad",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionSharpshooter" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:sharpshooter",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcSharp",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionEnchanter" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:enchanter",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcEnchanter",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionGoldGolem" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:goldGolem",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcGoldGolem",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionDiamondGolem" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:diamondGolem",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcDiamondGolem",
+							"includeUpgrades" : false
+						}
+					]
+				}
+			}
+		}
+	},
+	"refugee-town.03reborn:rfghAreman" : {
+		"specialty" : {
+			"bonuses" : {
+				"reversionRogue" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:rogue",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcRogue",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionNomad" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:nomad",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcNomad",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionSharpshooter" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:sharpshooter",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcSharp",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionEnchanter" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:enchanter",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcEnchanter",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionGoldGolem" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:goldGolem",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcGoldGolem",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionDiamondGolem" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:diamondGolem",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcDiamondGolem",
+							"includeUpgrades" : false
+						}
+					]
+				}
+			}
+		}
+	},
+	"refugee-town.03reborn:rfghShayan" : {
+		"specialty" : {
+			"bonuses" : {
+				"reversionRogue" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:rogue",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcRogue",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionNomad" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:nomad",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcNomad",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionSharpshooter" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:sharpshooter",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcSharp",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionEnchanter" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:enchanter",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcEnchanter",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionGoldGolem" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:goldGolem",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcGoldGolem",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionDiamondGolem" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:diamondGolem",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcDiamondGolem",
+							"includeUpgrades" : false
+						}
+					]
+				}
+			}
+		}
+	},
+	"refugee-town.03reborn:rfghMahyar" : {
+		"specialty" : {
+			"bonuses" : {
+				"reversionRogue" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:rogue",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcRogue",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionNomad" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:nomad",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcNomad",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionSharpshooter" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:sharpshooter",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcSharp",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionEnchanter" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:enchanter",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcEnchanter",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionGoldGolem" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:goldGolem",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcGoldGolem",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionDiamondGolem" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:diamondGolem",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcDiamondGolem",
+							"includeUpgrades" : false
+						}
+					]
+				}
+			}
+		}
+	},
+	"refugee-town.03reborn:rfghYemapel" : {
+		"specialty" : {
+			"bonuses" : {
+				"reversionRogue" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:rogue",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcRogue",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionNomad" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:nomad",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcNomad",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionSharpshooter" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:sharpshooter",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcSharp",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionEnchanter" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:enchanter",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcEnchanter",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionGoldGolem" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:goldGolem",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcGoldGolem",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionDiamondGolem" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:diamondGolem",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcDiamondGolem",
+							"includeUpgrades" : false
+						}
+					]
+				}
+			}
+		}
+	},
+	"refugee-town.03reborn:rfghMithra" : {
+		"specialty" : {
+			"bonuses" : {
+				"reversionRogue" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:rogue",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcRogue",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionNomad" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:nomad",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcNomad",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionSharpshooter" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:sharpshooter",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcSharp",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionEnchanter" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:enchanter",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcEnchanter",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionGoldGolem" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:goldGolem",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcGoldGolem",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionDiamondGolem" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:diamondGolem",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcDiamondGolem",
+							"includeUpgrades" : false
+						}
+					]
+				}
+			}
+		}
+	},
+	"refugee-town.03reborn:rfghAran" : {
+		"specialty" : {
+			"bonuses" : {
+				"reversionRogue" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:rogue",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcRogue",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionNomad" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:nomad",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcNomad",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionSharpshooter" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:sharpshooter",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcSharp",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionEnchanter" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:enchanter",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcEnchanter",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionGoldGolem" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:goldGolem",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcGoldGolem",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionDiamondGolem" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:diamondGolem",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcDiamondGolem",
+							"includeUpgrades" : false
+						}
+					]
+				}
+			}
+		}
+	},
+	"refugee-town.03reborn:rfghSierra" : {
+		"specialty" : {
+			"bonuses" : {
+				"reversionRogue" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:rogue",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcRogue",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionNomad" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:nomad",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcNomad",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionSharpshooter" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:sharpshooter",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcSharp",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionEnchanter" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:enchanter",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcEnchanter",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionGoldGolem" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:goldGolem",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcGoldGolem",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionDiamondGolem" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:diamondGolem",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcDiamondGolem",
+							"includeUpgrades" : false
+						}
+					]
+				}
+			}
+		}
+	},
+	"refugee-town.03reborn:rfghAria" : {
+		"specialty" : {
+			"bonuses" : {
+				"reversionRogue" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:rogue",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcRogue",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionNomad" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:nomad",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcNomad",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionSharpshooter" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:sharpshooter",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcSharp",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionEnchanter" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:enchanter",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcEnchanter",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionGoldGolem" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:goldGolem",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcGoldGolem",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionDiamondGolem" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:diamondGolem",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcDiamondGolem",
+							"includeUpgrades" : false
+						}
+					]
+				}
+			}
+		}
+	},
+	"refugee-town.03reborn:rfghAzar" : {
+		"specialty" : {
+			"bonuses" : {
+				"reversionRogue" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:rogue",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcRogue",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionNomad" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:nomad",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcNomad",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionSharpshooter" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:sharpshooter",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcSharp",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionEnchanter" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:enchanter",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcEnchanter",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionGoldGolem" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:goldGolem",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcGoldGolem",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionDiamondGolem" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:diamondGolem",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcDiamondGolem",
+							"includeUpgrades" : false
+						}
+					]
+				}
+			}
+		}
+	},
+	"refugee-town.03reborn:rfghKeyvan" : {
+		"specialty" : {
+			"bonuses" : {
+				"reversionRogue" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:rogue",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcRogue",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionNomad" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:nomad",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcNomad",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionSharpshooter" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:sharpshooter",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcSharp",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionEnchanter" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:enchanter",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcEnchanter",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionGoldGolem" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:goldGolem",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcGoldGolem",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionDiamondGolem" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:diamondGolem",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcDiamondGolem",
+							"includeUpgrades" : false
+						}
+					]
+				}
+			}
+		}
+	},
+	"refugee-town.03reborn:rfghBhemnesh" : {
+		"specialty" : {
+			"bonuses" : {
+				"reversionRogue" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:rogue",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcRogue",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionNomad" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:nomad",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcNomad",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionSharpshooter" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:sharpshooter",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcSharp",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionEnchanter" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:enchanter",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcEnchanter",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionGoldGolem" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:goldGolem",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcGoldGolem",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionDiamondGolem" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:diamondGolem",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcDiamondGolem",
+							"includeUpgrades" : false
+						}
+					]
+				}
+			}
+		}
+	},
+	"refugee-town.03reborn:rfghReza" : {
+		"specialty" : {
+			"bonuses" : {
+				"reversionRogue" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:rogue",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcRogue",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionNomad" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:nomad",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcNomad",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionSharpshooter" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:sharpshooter",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcSharp",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionEnchanter" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:enchanter",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcEnchanter",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionGoldGolem" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:goldGolem",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcGoldGolem",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"reversionDiamondGolem" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:diamondGolem",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.03reborn:rfgcDiamondGolem",
+							"includeUpgrades" : false
+						}
+					]
+				}
+			}
+		}
+	}
 }

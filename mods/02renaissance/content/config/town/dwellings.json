@@ -1,88 +1,188 @@
-{"core:creatureGeneratorCommon" :{
-	"types" : {
-		"refugeeLevel1" :{
-			"name" :				"Rogue's Headquarter",
-			"creatures" :			[[ "rfgcRogue" ]],
-			"sounds": {
-				"ambient": ["dwellings/rfgdwl1.wav"]
-			},
-			"templates" :{
-				"default" :{
-					"animation" :	"creatures/dwellings/AVWCATH01",
-					"mask" :		["VVV","VVV","VAV"]}}},
-
-		"refugeeLevel2" : {
-			"name" :				"Camp",
-			"creatures" :			[[ "rfgcVagabond" ]],
-			"sounds": {
-				"ambient": ["dwellings/rfgdwl2.wav"]
-			},
-			"templates" : {
-				"default" : {
-					"animation" :	"creatures/dwellings/AVWCATH02",
-					"mask" :		["VAV"]}}},
-
-		"refugeeLevel3" : {
-			"name" :				"Watchtower",
-			"creatures" :			[[ "rfgcSharp" ]],
-			"sounds": {
-				"ambient": ["dwellings/rfgdwl3.wav"]
-			},
-			"templates" : {
-				"default" : {
-					"animation" : 	"creatures/dwellings/AVWCATH03",
-					"mask" :		["VVV","VVV","VAA"]}}},
-
-		"refugeeLevel4" : {
-			"name" : 				"Golem Factory",
-			"creatures" : 			[[ "rfgcGoldGolem" ]],
-			"sounds": {
-				"ambient": ["dwellings/rfgdwl4.wav"]
-			},
-			"templates" : {
-				"default" : {
-					"animation" : 	"creatures/dwellings/AVWCATH04",
-					"mask" : 		["VVV","VVV","VBB","VAB" ]}}},
-
-		"refugeeLevel5" : {
-			"name" : 				"Enchanted Woods",
-			"creatures" : 			[[ "rfgcSorceress" ]],
-			"sounds": {
-				"ambient": ["dwellings/rfgdwl5.wav"]
-			},
-			"guards" : [			{"amount" : 9, "type" : "rfgcSorceress" }],
-			"templates" : {
-				"default" : {
-					"animation" :	"creatures/dwellings/AVWCATH05",
-					"mask" : 		["VVV","VBB","VAB" ]}}},
-
-            "refugeeLevel6" : {
-                "name" : "Skull Cave",
-                "creatures" : [[ "rfgcHorseFire" ]],
-				"sounds": {
-					"ambient": ["dwellings/rfgdwl6.wav"]
+{
+	"core:creatureGeneratorCommon" : {
+		"types" : {
+			"refugeeLevel1" : {
+				"name" : "Rogue's Headquarter",
+				"creatures" : [
+					[
+						"rfgcRogue"
+					]
+				],
+				"sounds" : {
+					"ambient" : [
+						"dwellings/rfgdwl1.wav"
+					]
 				},
-                "guards" : [
-                    { "amount" : 6, "type" : "rfgcHorseFire" }
-                ],
-                "templates" : {
-                    "default" : {
-                        "animation" : "creatures/dwellings/AVWCATH06",
-                        "mask" : ["VVV","VAB" ]
-                    }
-                }
-            },
-            "refugeeLevel7" : {
-                "name" : "Door to Hell",
-                "creatures" : [[ "rfgcAngraMainyu" ]],
-				"sounds": {
-					"ambient": ["dwellings/rfgdwl7.wav"]
+				"templates" : {
+					"default" : {
+						"animation" : "creatures/dwellings/AVWCATH01",
+						"mask" : [
+							"VVV",
+							"VVV",
+							"VAV"
+						]
+					}
+				}
+			},
+
+			"refugeeLevel2" : {
+				"name" : "Camp",
+				"creatures" : [
+					[
+						"rfgcVagabond"
+					]
+				],
+				"sounds" : {
+					"ambient" : [
+						"dwellings/rfgdwl2.wav"
+					]
 				},
-                "guards" : [
-                    { "amount" : 3, "type" : "rfgcAngraMainyu" }
-                ],
-                "templates" : {
-                    "default" : {
-                        "animation" : "creatures/dwellings/AVWCATH07",
-                        "mask" : ["VVV","VBB","VAB" ]}}}
-}}}
+				"templates" : {
+					"default" : {
+						"animation" : "creatures/dwellings/AVWCATH02",
+						"mask" : [
+							"VAV"
+						]
+					}
+				}
+			},
+
+			"refugeeLevel3" : {
+				"name" : "Watchtower",
+				"creatures" : [
+					[
+						"rfgcSharp"
+					]
+				],
+				"sounds" : {
+					"ambient" : [
+						"dwellings/rfgdwl3.wav"
+					]
+				},
+				"templates" : {
+					"default" : {
+						"animation" : "creatures/dwellings/AVWCATH03",
+						"mask" : [
+							"VVV",
+							"VVV",
+							"VAA"
+						]
+					}
+				}
+			},
+
+			"refugeeLevel4" : {
+				"name" : "Golem Factory",
+				"creatures" : [
+					[
+						"rfgcGoldGolem"
+					]
+				],
+				"sounds" : {
+					"ambient" : [
+						"dwellings/rfgdwl4.wav"
+					]
+				},
+				"templates" : {
+					"default" : {
+						"animation" : "creatures/dwellings/AVWCATH04",
+						"mask" : [
+							"VVV",
+							"VVV",
+							"VBB",
+							"VAB"
+						]
+					}
+				}
+			},
+
+			"refugeeLevel5" : {
+				"name" : "Enchanted Woods",
+				"creatures" : [
+					[
+						"rfgcSorceress"
+					]
+				],
+				"sounds" : {
+					"ambient" : [
+						"dwellings/rfgdwl5.wav"
+					]
+				},
+				"guards" : [
+					{
+						"amount" : 9,
+						"type" : "rfgcSorceress"
+					}
+				],
+				"templates" : {
+					"default" : {
+						"animation" : "creatures/dwellings/AVWCATH05",
+						"mask" : [
+							"VVV",
+							"VBB",
+							"VAB"
+						]
+					}
+				}
+			},
+
+			"refugeeLevel6" : {
+				"name" : "Skull Cave",
+				"creatures" : [
+					[
+						"rfgcHorseFire"
+					]
+				],
+				"sounds" : {
+					"ambient" : [
+						"dwellings/rfgdwl6.wav"
+					]
+				},
+				"guards" : [
+					{
+						"amount" : 6,
+						"type" : "rfgcHorseFire"
+					}
+				],
+				"templates" : {
+					"default" : {
+						"animation" : "creatures/dwellings/AVWCATH06",
+						"mask" : [
+							"VVV",
+							"VAB"
+						]
+					}
+				}
+			},
+			"refugeeLevel7" : {
+				"name" : "Door to Hell",
+				"creatures" : [
+					[
+						"rfgcAngraMainyu"
+					]
+				],
+				"sounds" : {
+					"ambient" : [
+						"dwellings/rfgdwl7.wav"
+					]
+				},
+				"guards" : [
+					{
+						"amount" : 3,
+						"type" : "rfgcAngraMainyu"
+					}
+				],
+				"templates" : {
+					"default" : {
+						"animation" : "creatures/dwellings/AVWCATH07",
+						"mask" : [
+							"VVV",
+							"VBB",
+							"VAB"
+						]
+					}
+				}
+			}
+		}
+	}
+}

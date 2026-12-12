@@ -1,52 +1,52 @@
 {
-	"rfgBoar": {
-		"name": {
-			"plural": "Boars",
-			"singular": "Boar"
+	"rfgBoar" : {
+		"name" : {
+			"plural" : "Boars",
+			"singular" : "Boar"
 		},
-		"advMapAmount": {
-			"min": 16,
-			"max": 25
+		"advMapAmount" : {
+			"min" : 16,
+			"max" : 25
 		},
-		"faction": "refugee",
-		"upgrades": [
+		"faction" : "refugee",
+		"upgrades" : [
 			"rfgNomad"
 		],
-		"level": 2,
-		"attack": 6,
-		"defense": 5,
-		"damage": {
-			"min": 2,
-			"max": 4
+		"level" : 2,
+		"attack" : 6,
+		"defense" : 5,
+		"damage" : {
+			"min" : 2,
+			"max" : 4
 		},
-		"hitPoints": 15,
-		"speed": 6,
-		"growth": 8,
-		"horde": 6,
-		"fightValue": 145,
-		"aiValue": 165,
-		"cost": {
-			"gold": 120
+		"hitPoints" : 15,
+		"speed" : 6,
+		"growth" : 8,
+		"horde" : 6,
+		"fightValue" : 145,
+		"aiValue" : 165,
+		"cost" : {
+			"gold" : 120
 		},
-		"doubleWide": true,
-		"graphics": {
-			"animationTime": {
-				"attack": 1,
-				"idle": 10,
-				"walk": 1
+		"doubleWide" : true,
+		"graphics" : {
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
 			},
-			"animation": "refugee/creatures/battle/REFGL2L.def",
-			"map": "refugee/creatures/map/AVWREFG03.def",
-			"iconSmall": "refugee/creatures/iconsSmall/CRRF003S.png",
-			"iconLarge": "refugee/creatures/iconsBig/CRRF003.png",
-			"timeBetweenFidgets": 1
+			"animation" : "refugee/creatures/battle/REFGL2L.def",
+			"map" : "refugee/creatures/map/AVWREFG03.def",
+			"iconSmall" : "refugee/creatures/iconsSmall/CRRF003S.png",
+			"iconLarge" : "refugee/creatures/iconsBig/CRRF003.png",
+			"timeBetweenFidgets" : 1
 		},
-		"sound": {
-			"attack": "BOARATTK.wav",
-			"defend": "BOARDFND.wav",
-			"killed": "BOARKILL.wav",
-			"move": "BOARMOVE.wav",
-			"wince": "BOARWNCE.wav"
+		"sound" : {
+			"attack" : "BOARATTK.wav",
+			"defend" : "BOARDFND.wav",
+			"killed" : "BOARKILL.wav",
+			"move" : "BOARMOVE.wav",
+			"wince" : "BOARWNCE.wav"
 		}
 	}
 }

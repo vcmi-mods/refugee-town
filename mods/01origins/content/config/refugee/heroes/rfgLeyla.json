@@ -1,42 +1,42 @@
 {
-	"rfgLeyla": {
-		"class": "rfgWanderer",
-		"female": true,
-		"images": {
-			"specialtySmall": "refugee/heroes/specs/spec-slayer-small.png",
-			"specialtyLarge": "refugee/heroes/specs/spec-slayer-large.png",
-			"small": "refugee/heroes/portraits/rfgf1-small.png",
-			"large": "refugee/heroes/portraits/rfgf1-large.png"
+	"rfgLeyla" : {
+		"class" : "rfgWanderer",
+		"female" : true,
+		"images" : {
+			"specialtySmall" : "refugee/heroes/specs/spec-slayer-small.png",
+			"specialtyLarge" : "refugee/heroes/specs/spec-slayer-large.png",
+			"small" : "refugee/heroes/portraits/rfgf1-small.png",
+			"large" : "refugee/heroes/portraits/rfgf1-large.png"
 		},
-		"army": [
+		"army" : [
 			{
-				"creature": "rfgRogue",
-				"min": 5,
-				"max": 9
+				"creature" : "rfgRogue",
+				"min" : 5,
+				"max" : 9
 			},
 			{
-				"creature": "rfgBoar",
-				"min": 3,
-				"max": 9
+				"creature" : "rfgBoar",
+				"min" : 3,
+				"max" : 9
 			}
 		],
-		"skills": [
+		"skills" : [
 			{
-				"level": "basic",
-				"skill": "ballistics"
+				"level" : "basic",
+				"skill" : "ballistics"
 			},
 			{
-				"level": "basic",
-				"skill": "diplomacy"
+				"level" : "basic",
+				"skill" : "diplomacy"
 			}
 		],
-		"spellbook": [
+		"spellbook" : [
 			"slayer"
 		],
-		"specialty": {
-			"bonuses": {
-				"slayer": {
-					"addInfo": [
+		"specialty" : {
+			"bonuses" : {
+				"slayer" : {
+					"addInfo" : [
 						4,
 						3,
 						2,
@@ -45,18 +45,18 @@
 						0,
 						0
 					],
-					"subtype": "spell.slayer",
-					"type": "SPECIAL_PECULIAR_ENCHANT"
+					"subtype" : "spell.slayer",
+					"type" : "SPECIAL_PECULIAR_ENCHANT"
 				}
 			}
 		},
-		"texts": {
-			"name": "Leyla",
-			"biography": "Leyla, under construction...",
-			"specialty": {
-				"name": "Slayer",
-				"tooltip": "speciality : Slayer",
-				"description": "{Slayer}\r\n\r\nCasts Slayer spell with increased effect, based on the level of the target."
+		"texts" : {
+			"name" : "Leyla",
+			"biography" : "Leyla, under construction...",
+			"specialty" : {
+				"name" : "Slayer",
+				"tooltip" : "speciality : Slayer",
+				"description" : "{Slayer}\r\n\r\nCasts Slayer spell with increased effect, based on the level of the target."
 			}
 		}
 	}

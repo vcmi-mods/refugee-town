@@ -1,109 +1,109 @@
 {
-	"rfgSummon": {
-		"name": "Namburbi",
-		"type": "combat",
-		"targetType": "NO_TARGET",
-		"school": {
-			"air": true,
-			"earth": false,
-			"fire": false,
-			"water": true
+	"rfgSummon" : {
+		"name" : "Namburbi",
+		"type" : "combat",
+		"targetType" : "NO_TARGET",
+		"school" : {
+			"air" : true,
+			"earth" : false,
+			"fire" : false,
+			"water" : true
 		},
-		"level": 4,
-		"power": 50,
-		"defaultGainChance": 0,
-		"gainChance": {
-			"castle": 0,
-			"rampart": 0,
-			"refugee": 10
+		"level" : 4,
+		"power" : 50,
+		"defaultGainChance" : 0,
+		"gainChance" : {
+			"castle" : 0,
+			"rampart" : 0,
+			"refugee" : 10
 		},
-		"animation": {
-			"cast": [
+		"animation" : {
+			"cast" : [
 				2
 			]
 		},
-		"sounds": {
-			"cast": "SUMNELM"
+		"sounds" : {
+			"cast" : "SUMNELM"
 		},
-		"flags": {
-			"indifferent": true
+		"flags" : {
+			"indifferent" : true
 		},
-		"graphics": {
-			"iconBook": "rfgSpells/Namburbi0.png",
-			"iconScroll": "rfgSpells/Namburbi1.png",
-			"iconScenarioBonus": "rfgSpells/Namburbi2.png",
-			"iconEffect": "rfgSpells/Namburbi3.png"
+		"graphics" : {
+			"iconBook" : "rfgSpells/Namburbi0.png",
+			"iconScroll" : "rfgSpells/Namburbi1.png",
+			"iconScenarioBonus" : "rfgSpells/Namburbi2.png",
+			"iconEffect" : "rfgSpells/Namburbi3.png"
 		},
-		"levels": {
-			"none": {
-				"description": "Summons Gold Golems to fight on your side on battle field.",
-				"cost": 16,
-				"power": 50,
-				"range": "X",
-				"targetModifier": {
-					"smart": true
+		"levels" : {
+			"none" : {
+				"description" : "Summons Gold Golems to fight on your side on battle field.",
+				"cost" : 16,
+				"power" : 50,
+				"range" : "X",
+				"targetModifier" : {
+					"smart" : true
 				},
-				"battleEffects": {
-					"summon": {
-						"exclusive": true,
-						"id": "refugee-town.01origins:rfgGoldGolem",
-						"permanent": false,
-						"type": "core:summon",
-						"summonByHealth": true
+				"battleEffects" : {
+					"summon" : {
+						"exclusive" : true,
+						"id" : "refugee-town.01origins:rfgGoldGolem",
+						"permanent" : false,
+						"type" : "core:summon",
+						"summonByHealth" : true
 					}
 				}
 			},
-			"basic": {
-				"description": "Summons Gold Golems to fight on your side on battle field.",
-				"cost": 16,
-				"power": 100,
-				"range": "X",
-				"targetModifier": {
-					"smart": true
+			"basic" : {
+				"description" : "Summons Gold Golems to fight on your side on battle field.",
+				"cost" : 16,
+				"power" : 100,
+				"range" : "X",
+				"targetModifier" : {
+					"smart" : true
 				},
-				"battleEffects": {
-					"summon": {
-						"exclusive": true,
-						"id": "refugee-town.01origins:rfgGoldGolem",
-						"permanent": false,
-						"type": "core:summon",
-						"summonByHealth": true
+				"battleEffects" : {
+					"summon" : {
+						"exclusive" : true,
+						"id" : "refugee-town.01origins:rfgGoldGolem",
+						"permanent" : false,
+						"type" : "core:summon",
+						"summonByHealth" : true
 					}
 				}
 			},
-			"advanced": {
-				"description": "Summons Gold Golems to fight on your side on battle field.",
-				"cost": 16,
-				"power": 150,
-				"range": "X",
-				"targetModifier": {
-					"smart": true
+			"advanced" : {
+				"description" : "Summons Gold Golems to fight on your side on battle field.",
+				"cost" : 16,
+				"power" : 150,
+				"range" : "X",
+				"targetModifier" : {
+					"smart" : true
 				},
-				"battleEffects": {
-					"summon": {
-						"exclusive": true,
-						"id": "refugee-town.01origins:rfgGoldGolem",
-						"permanent": false,
-						"type": "core:summon",
-						"summonByHealth": true
+				"battleEffects" : {
+					"summon" : {
+						"exclusive" : true,
+						"id" : "refugee-town.01origins:rfgGoldGolem",
+						"permanent" : false,
+						"type" : "core:summon",
+						"summonByHealth" : true
 					}
 				}
 			},
-			"expert": {
-				"description": "Summons Diamond Golems to fight on your side on battle field.",
-				"cost": 18,
-				"power": 180,
-				"range": "X",
-				"targetModifier": {
-					"smart": true
+			"expert" : {
+				"description" : "Summons Diamond Golems to fight on your side on battle field.",
+				"cost" : 18,
+				"power" : 180,
+				"range" : "X",
+				"targetModifier" : {
+					"smart" : true
 				},
-				"battleEffects": {
-					"summon": {
-						"exclusive": true,
-						"id": "refugee-town.01origins:rfgDiamondGolem",
-						"permanent": false,
-						"type": "core:summon",
-						"summonByHealth": true
+				"battleEffects" : {
+					"summon" : {
+						"exclusive" : true,
+						"id" : "refugee-town.01origins:rfgDiamondGolem",
+						"permanent" : false,
+						"type" : "core:summon",
+						"summonByHealth" : true
 					}
 				}
 			}

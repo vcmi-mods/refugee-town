@@ -1,20 +1,20 @@
 {
-	"name": "Refuge alternate music theme",
-	"description": "Replace the Refugee's town theme with the theme used in version 0.1 - 0.7.",
-	"author": "Yuya Noboru",
-	"contact": "yuya.noboru@gmail.com",
-	"version": "1.30",
-	"modType": "Music",
-	"compatibility": {
-		"min": "1.8.0"
+	"name" : "Refuge alternate music theme",
+	"description" : "Replace the Refugee's town theme with the theme used in version 0.1 - 0.7.",
+	"author" : "Yuya Noboru",
+	"contact" : "yuya.noboru@gmail.com",
+	"version" : "1.30",
+	"modType" : "Music",
+	"compatibility" : {
+		"min" : "1.8.0"
 	},
-	"keepDisabled": true,
-	"czech": {
-		"name": "Útočiště – alternativní hudba",
-		"description": "Nahradí hudební motiv města Útočiště motivem používaným ve verzích 0.1–0.7."
+	"keepDisabled" : true,
+	"czech" : {
+		"name" : "Útočiště – alternativní hudba",
+		"description" : "Nahradí hudební motiv města Útočiště motivem používaným ve verzích 0.1–0.7."
 	},
-	"polish": {
-		"name": "Alternatywny motyw muzyczny Enklawy",
-		"description": "Zastępuje motyw muzyczny Enklawy motywem używanym w wersjach 0.1–0.7."
+	"polish" : {
+		"name" : "Alternatywny motyw muzyczny Enklawy",
+		"description" : "Zastępuje motyw muzyczny Enklawy motywem używanym w wersjach 0.1–0.7."
 	}
 }

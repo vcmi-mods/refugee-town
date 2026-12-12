@@ -1,37 +1,37 @@
 {
-  "refugee-town.04modern:rfghAreman": {
-    "specialty": {
-      "stepSize": 20
-    }
-  },
-  "refugee-town.04modern:rfghMahyar": {
-    "specialty": {
-      "stepSize": 20
-    }
-  },
-  "refugee-town.04modern:rfghMithra": {
-    "specialty": {
-      "stepSize": 20
-    }
-  },
-  "refugee-town.04modern:rfghSierra": {
-    "specialty": {
-      "stepSize": 20
-    }
-  },
-  "refugee-town.04modern:rfghAzar": {
-    "specialty": {
-      "stepSize": 20
-    }
-  },
-  "refugee-town.04modern:rfghReza": {
-    "specialty": {
-      "stepSize": 20
-    }
-  },
-  "refugee-town.04modern:rfghOmid": {
-    "specialty": {
-      "stepSize": 20
-    }
-  }
+	"refugee-town.04modern:rfghAreman" : {
+		"specialty" : {
+			"stepSize" : 20
+		}
+	},
+	"refugee-town.04modern:rfghMahyar" : {
+		"specialty" : {
+			"stepSize" : 20
+		}
+	},
+	"refugee-town.04modern:rfghMithra" : {
+		"specialty" : {
+			"stepSize" : 20
+		}
+	},
+	"refugee-town.04modern:rfghSierra" : {
+		"specialty" : {
+			"stepSize" : 20
+		}
+	},
+	"refugee-town.04modern:rfghAzar" : {
+		"specialty" : {
+			"stepSize" : 20
+		}
+	},
+	"refugee-town.04modern:rfghReza" : {
+		"specialty" : {
+			"stepSize" : 20
+		}
+	},
+	"refugee-town.04modern:rfghOmid" : {
+		"specialty" : {
+			"stepSize" : 20
+		}
+	}
 }

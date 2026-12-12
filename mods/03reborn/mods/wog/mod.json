@@ -1,19 +1,19 @@
 {
-  "name": "WoG supports",
-  "description": "Enable this submod if you're using In The Wake of Gods expansion.",
-  "author": "Yuya Noboru",
-  "contact": "yuya.noboru@gmail.com",
-  "version": "1.0",
-  "modType": "Compatibility",
-  "depends": [
-    "wake-of-gods",
-    "wake-of-gods.creatures"
-  ],
-  "compatibility": {
-    "min": "1.8.0"
-  },
-  "keepDisabled": true,
-  "heroes": [
-    "RFGH-wogNeutralConversion.json"
-  ]
+	"name" : "WoG supports",
+	"description" : "Enable this submod if you're using In The Wake of Gods expansion.",
+	"author" : "Yuya Noboru",
+	"contact" : "yuya.noboru@gmail.com",
+	"version" : "1.0",
+	"modType" : "Compatibility",
+	"depends" : [
+		"wake-of-gods",
+		"wake-of-gods.creatures"
+	],
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
+	"keepDisabled" : true,
+	"heroes" : [
+		"RFGH-wogNeutralConversion.json"
+	]
 }

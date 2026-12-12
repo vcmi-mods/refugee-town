@@ -1,272 +1,272 @@
 {
-  "rfgcEnchanter": {
-    "name": {
-      "plural": "Enchanters",
-      "singular": "Enchanter"
-    },
-    "advMapAmount": {
-      "min": 8,
-      "max": 12
-    },
-    "faction": "refugee",
-    "level": 5,
-    "attack": 17,
-    "defense": 12,
-    "damage": {
-      "min": 14,
-      "max": 14
-    },
-    "hitPoints": 30,
-    "speed": 9,
-    "shots": 32,
-    "growth": 2,
-    "fightValue": 1080,
-    "aiValue": 1075,
-    "cost": {
-      "gold": 750
-    },
-    "doubleWide": false,
-    "graphics": {
-      "animationTime": {
-        "attack": 1,
-        "idle": 10,
-        "walk": 1
-      },
-      "animation": "creatures/battle/RFGCL5U.def",
-      "map": "creatures/map/RFGCA-L5U.def",
-      "iconSmall": "creatures/icons/RFGC5U-PS.png",
-      "iconLarge": "creatures/icons/RFGC5U-PB.png",
-      "timeBetweenFidgets": 1,
-      "missile": {
-        "projectile": "creatures/projectile/CPRZEAX.def",
-        "attackClimaxFrame": 4,
-        "offset": {
-          "lowerX": 62,
-          "lowerY": -93,
-          "middleX": 62,
-          "middleY": -93,
-          "upperX": 62,
-          "upperY": -93
-        },
-        "frameAngles": [
-          90,
-          72,
-          45,
-          27,
-          0,
-          -27,
-          -45,
-          -72,
-          -90,
-          0,
-          0,
-          0
-        ]
-      }
-    },
-    "sound": {
-      "attack": "ENCHATTK.wav",
-      "defend": "ENCHDFND.wav",
-      "killed": "ENCHKILL.wav",
-      "move": "ENCHMOVE.wav",
-      "shoot": "ENCHSHOT.wav",
-      "wince": "ENCHWNCE.wav"
-    },
-    "abilities": {
-      "canShoot": {
-        "type": "SHOOTER"
-      },
-      "noPenalty": {
-        "type": "NO_WALL_PENALTY"
-      },
-      "casts": {
-        "type": "CASTS",
-        "val": 5
-      },
-      "castsAirShield": {
-        "type": "ENCHANTER",
-        "subtype": "spell.airShield",
-        "val": 3,
-        "addInfo": 3
-      },
-      "castsBless": {
-        "type": "ENCHANTER",
-        "subtype": "spell.bless",
-        "val": 3,
-        "addInfo": 3
-      },
-      "castsWeakness": {
-        "type": "ENCHANTER",
-        "subtype": "spell.weakness",
-        "val": 3,
-        "addInfo": 3
-      },
-      "castsStoneSkin": {
-        "type": "ENCHANTER",
-        "subtype": "spell.stoneSkin",
-        "val": 3,
-        "addInfo": 3
-      },
-      "castsSlow": {
-        "type": "ENCHANTER",
-        "subtype": "spell.slow",
-        "val": 3,
-        "addInfo": 3
-      },
-      "castsHaste": {
-        "type": "ENCHANTER",
-        "subtype": "spell.haste",
-        "val": 3,
-        "addInfo": 3
-      }
-    },
-    "stackExperience": [
-      {
-        "bonus": {
-          "subtype": "attack",
-          "type": "PRIMARY_SKILL"
-        },
-        "values": [
-          1,
-          2,
-          3,
-          4,
-          4,
-          5,
-          6,
-          7,
-          8,
-          9
-        ]
-      },
-      {
-        "bonus": {
-          "subtype": "defence",
-          "type": "PRIMARY_SKILL"
-        },
-        "values": [
-          1,
-          2,
-          2,
-          3,
-          4,
-          5,
-          6,
-          7,
-          8,
-          9
-        ]
-      },
-      {
-        "bonus": {
-          "subtype": "creatureDamageMax",
-          "type": "CREATURE_DAMAGE"
-        },
-        "values": [
-          1,
-          2,
-          2,
-          3,
-          4,
-          4,
-          5,
-          6,
-          7,
-          7
-        ]
-      },
-      {
-        "bonus": {
-          "subtype": "creatureDamageMin",
-          "type": "CREATURE_DAMAGE"
-        },
-        "values": [
-          0,
-          1,
-          2,
-          3,
-          4,
-          5,
-          5,
-          6,
-          7,
-          8
-        ]
-      },
-      {
-        "bonus": {
-          "valueType": "PERCENT_TO_BASE",
-          "type": "STACK_HEALTH"
-        },
-        "values": [
-          5,
-          10,
-          15,
-          20,
-          25,
-          30,
-          35,
-          40,
-          45,
-          50
-        ]
-      },
-      {
-        "bonus": {
-          "type": "STACKS_SPEED"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          2
-        ]
-      },
-      {
-        "bonus": {
-          "type": "LEVEL_SPELL_IMMUNITY"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          1,
-          1,
-          2,
-          2,
-          3,
-          3,
-          4
-        ]
-      },
-      {
-        "bonus": {
-          "type": "SPELL_BEFORE_ATTACK",
-          "subtype": "spell.clone",
-          "addInfo": [
-            3,
-            1
-          ]
-        },
-        "values": [
-          0,
-          0,
-          5,
-          5,
-          10,
-          10,
-          15,
-          20,
-          20,
-          25
-        ]
-      }
-    ]
-  }
+	"rfgcEnchanter" : {
+		"name" : {
+			"plural" : "Enchanters",
+			"singular" : "Enchanter"
+		},
+		"advMapAmount" : {
+			"min" : 8,
+			"max" : 12
+		},
+		"faction" : "refugee",
+		"level" : 5,
+		"attack" : 17,
+		"defense" : 12,
+		"damage" : {
+			"min" : 14,
+			"max" : 14
+		},
+		"hitPoints" : 30,
+		"speed" : 9,
+		"shots" : 32,
+		"growth" : 2,
+		"fightValue" : 1080,
+		"aiValue" : 1075,
+		"cost" : {
+			"gold" : 750
+		},
+		"doubleWide" : false,
+		"graphics" : {
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
+			},
+			"animation" : "creatures/battle/RFGCL5U.def",
+			"map" : "creatures/map/RFGCA-L5U.def",
+			"iconSmall" : "creatures/icons/RFGC5U-PS.png",
+			"iconLarge" : "creatures/icons/RFGC5U-PB.png",
+			"timeBetweenFidgets" : 1,
+			"missile" : {
+				"projectile" : "creatures/projectile/CPRZEAX.def",
+				"attackClimaxFrame" : 4,
+				"offset" : {
+					"lowerX" : 62,
+					"lowerY" : -93,
+					"middleX" : 62,
+					"middleY" : -93,
+					"upperX" : 62,
+					"upperY" : -93
+				},
+				"frameAngles" : [
+					90,
+					72,
+					45,
+					27,
+					0,
+					-27,
+					-45,
+					-72,
+					-90,
+					0,
+					0,
+					0
+				]
+			}
+		},
+		"sound" : {
+			"attack" : "ENCHATTK.wav",
+			"defend" : "ENCHDFND.wav",
+			"killed" : "ENCHKILL.wav",
+			"move" : "ENCHMOVE.wav",
+			"shoot" : "ENCHSHOT.wav",
+			"wince" : "ENCHWNCE.wav"
+		},
+		"abilities" : {
+			"canShoot" : {
+				"type" : "SHOOTER"
+			},
+			"noPenalty" : {
+				"type" : "NO_WALL_PENALTY"
+			},
+			"casts" : {
+				"type" : "CASTS",
+				"val" : 5
+			},
+			"castsAirShield" : {
+				"type" : "ENCHANTER",
+				"subtype" : "spell.airShield",
+				"val" : 3,
+				"addInfo" : 3
+			},
+			"castsBless" : {
+				"type" : "ENCHANTER",
+				"subtype" : "spell.bless",
+				"val" : 3,
+				"addInfo" : 3
+			},
+			"castsWeakness" : {
+				"type" : "ENCHANTER",
+				"subtype" : "spell.weakness",
+				"val" : 3,
+				"addInfo" : 3
+			},
+			"castsStoneSkin" : {
+				"type" : "ENCHANTER",
+				"subtype" : "spell.stoneSkin",
+				"val" : 3,
+				"addInfo" : 3
+			},
+			"castsSlow" : {
+				"type" : "ENCHANTER",
+				"subtype" : "spell.slow",
+				"val" : 3,
+				"addInfo" : 3
+			},
+			"castsHaste" : {
+				"type" : "ENCHANTER",
+				"subtype" : "spell.haste",
+				"val" : 3,
+				"addInfo" : 3
+			}
+		},
+		"stackExperience" : [
+			{
+				"bonus" : {
+					"subtype" : "attack",
+					"type" : "PRIMARY_SKILL"
+				},
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "defence",
+					"type" : "PRIMARY_SKILL"
+				},
+				"values" : [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "creatureDamageMax",
+					"type" : "CREATURE_DAMAGE"
+				},
+				"values" : [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					7
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "creatureDamageMin",
+					"type" : "CREATURE_DAMAGE"
+				},
+				"values" : [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus" : {
+					"valueType" : "PERCENT_TO_BASE",
+					"type" : "STACK_HEALTH"
+				},
+				"values" : [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACKS_SPEED"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "LEVEL_SPELL_IMMUNITY"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "SPELL_BEFORE_ATTACK",
+					"subtype" : "spell.clone",
+					"addInfo" : [
+						3,
+						1
+					]
+				},
+				"values" : [
+					0,
+					0,
+					5,
+					5,
+					10,
+					10,
+					15,
+					20,
+					20,
+					25
+				]
+			}
+		]
+	}
 }

@@ -1,62 +1,62 @@
 {
-	"rfghKeyvan": {
-		"class": "rfghcEnchanter",
-		"female": false,
-		"images": {
-			"specialtySmall": "heroes/specs/spec-rfgcSpellNG-small.png",
-			"specialtyLarge": "heroes/specs/spec-rfgcSpellNG-large.png",
-			"small": "heroes/portraits/RFGH-Keyvan-small.png",
-			"large": "heroes/portraits/RFGH-Keyvan-big.png"
+	"rfghKeyvan" : {
+		"class" : "rfghcEnchanter",
+		"female" : false,
+		"images" : {
+			"specialtySmall" : "heroes/specs/spec-rfgcSpellNG-small.png",
+			"specialtyLarge" : "heroes/specs/spec-rfgcSpellNG-large.png",
+			"small" : "heroes/portraits/RFGH-Keyvan-small.png",
+			"large" : "heroes/portraits/RFGH-Keyvan-big.png"
 		},
-		"army": [
+		"army" : [
 			{
-				"creature": "rfgcRogue",
-				"min": 8,
-				"max": 16
+				"creature" : "rfgcRogue",
+				"min" : 8,
+				"max" : 16
 			},
 			{
-				"creature": "rfgcVagabond",
-				"min": 3,
-				"max": 6
+				"creature" : "rfgcVagabond",
+				"min" : 3,
+				"max" : 6
 			},
 			{
-				"creature": "rfgcSagit",
-				"min": 2,
-				"max": 3
+				"creature" : "rfgcSagit",
+				"min" : 2,
+				"max" : 3
 			}
 		],
-		"skills": [
+		"skills" : [
 			{
-				"level": "basic",
-				"skill": "wisdom"
+				"level" : "basic",
+				"skill" : "wisdom"
 			},
 			{
-				"level": "basic",
-				"skill": "sorcery"
+				"level" : "basic",
+				"skill" : "sorcery"
 			}
 		],
-		"spellbook": [
+		"spellbook" : [
 			"rfgsNamburbi",
 			"rfgsSiguP"
 		],
-		"specialty": {
-			"bonuses": {
-				"rfgsNamburbi": {
-					"subtype": "spell.rfgsNamburbi",
-					"type": "SPECIAL_SPELL_SCALING",
-					"val": 3
+		"specialty" : {
+			"bonuses" : {
+				"rfgsNamburbi" : {
+					"subtype" : "spell.rfgsNamburbi",
+					"type" : "SPECIAL_SPELL_SCALING",
+					"val" : 3
 				}
 			},
-			"spellScalingPercentage": "rfgsSiguP",
-			"spellScalingVal": 3
+			"spellScalingPercentage" : "rfgsSiguP",
+			"spellScalingVal" : 3
 		},
-		"texts": {
-			"name": "Keyvan",
-			"biography": "Unlike his brother, Keyvan always had bad relationships with people and tend to resolve his issues with magic. Rumors say he can control the course of battles with his spells.",
-			"specialty": {
-				"name": "Alkephobos",
-				"tooltip": "Specialty bonus: Namburbi and Gottesbriefe spells",
-				"description": "{Alkephobos}\r\n\r\nKeyvan starts with the Namburbi and Gottesbriefe spells."
+		"texts" : {
+			"name" : "Keyvan",
+			"biography" : "Unlike his brother, Keyvan always had bad relationships with people and tend to resolve his issues with magic. Rumors say he can control the course of battles with his spells.",
+			"specialty" : {
+				"name" : "Alkephobos",
+				"tooltip" : "Specialty bonus: Namburbi and Gottesbriefe spells",
+				"description" : "{Alkephobos}\r\n\r\nKeyvan starts with the Namburbi and Gottesbriefe spells."
 			}
 		}
 	}

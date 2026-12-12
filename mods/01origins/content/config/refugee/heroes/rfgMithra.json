@@ -1,32 +1,58 @@
 {
-	"rfgMithra" :{
-		"class" :				"rfgEnchanter",
-		"female" :				true,
-		"images" :{
-			"specialtySmall" :	"refugee/heroes/specs/spec-rfgEnch-small.png",
-			"specialtyLarge" :	"refugee/heroes/specs/spec-rfgEnch-large.png",
-			"small" : 			"refugee/heroes/portraits/rfgf2-small.png",
-			"large" : 			"refugee/heroes/portraits/rfgf2-large.png"},
+	"rfgMithra" : {
+		"class" : "rfgEnchanter",
+		"female" : true,
+		"images" : {
+			"specialtySmall" : "refugee/heroes/specs/spec-rfgEnch-small.png",
+			"specialtyLarge" : "refugee/heroes/specs/spec-rfgEnch-large.png",
+			"small" : "refugee/heroes/portraits/rfgf2-small.png",
+			"large" : "refugee/heroes/portraits/rfgf2-large.png"
+		},
 
-		"army" :[
-				{ "creature" :	"rfgRogue",	"min" :	6,	"max" :	9 },
-				{ "creature" :	"rfgBoar",	"min" :	3,	"max" :	6 },
-				{ "creature" :	"rfgSharp",	"min" :	1,	"max" :	3 }],
+		"army" : [
+			{
+				"creature" : "rfgRogue",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "rfgBoar",
+				"min" : 3,
+				"max" : 6
+			},
+			{
+				"creature" : "rfgSharp",
+				"min" : 1,
+				"max" : 3
+			}
+		],
 
-		"skills" :[
-				{ "level" :		"basic",	"skill" :	"airMagic" },
-				{ "level" :		"basic",	"skill" :	"waterMagic" }],
+		"skills" : [
+			{
+				"level" : "basic",
+				"skill" : "airMagic"
+			},
+			{
+				"level" : "basic",
+				"skill" : "waterMagic"
+			}
+		],
 
-		"spellbook" :[	"destroyUndead" ],
-		"specialty" :{	"creature" : "rfgSorceress"	},
+		"spellbook" : [
+			"destroyUndead"
+		],
+		"specialty" : {
+			"creature" : "rfgSorceress"
+		},
 
-		"texts":{
-			"name" :			"Mithra",
-			"biography" :		"Mithra, under construction...",
-			"specialty" :{
-				"name" :		"Sorceress",
-				"tooltip" :		"",
-				"description" :	"{Sorceress}\r\n\r\nIncreases the Attack and Defense skills of any Sorceress or Enchanters for each level attained after 5th level."
-		}}
+		"texts" : {
+			"name" : "Mithra",
+			"biography" : "Mithra, under construction...",
+			"specialty" : {
+				"name" : "Sorceress",
+				"tooltip" : "",
+				"description" : "{Sorceress}\r\n\r\nIncreases the Attack and Defense skills of any Sorceress or Enchanters for each level attained after 5th level."
+			}
+		}
 	}
 }

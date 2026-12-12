@@ -1,19 +1,19 @@
 {
-	"name": "Reversion - WoG units",
-	"description": "Allows to convert Refugee's units into its Neutral WoG counterpart. Warning, using Hillfort upgrade tool will convert selected units into neutral instead of upgrading it.",
-	"author": "Yuya Noboru",
-	"contact": "yuya.noboru@gmail.com",
-	"version": "1.0",
-	"modType": "Compatibility",
-	"depends": [
+	"name" : "Reversion - WoG units",
+	"description" : "Allows to convert Refugee's units into its Neutral WoG counterpart. Warning, using Hillfort upgrade tool will convert selected units into neutral instead of upgrading it.",
+	"author" : "Yuya Noboru",
+	"contact" : "yuya.noboru@gmail.com",
+	"version" : "1.0",
+	"modType" : "Compatibility",
+	"depends" : [
 		"wake-of-gods",
 		"wake-of-gods.creatures"
 	],
-	"compatibility": {
-		"min": "1.8.0"
+	"compatibility" : {
+		"min" : "1.8.0"
 	},
-	"keepDisabled": true,
-	"heroes": [
+	"keepDisabled" : true,
+	"heroes" : [
 		"RFGH-wogNeutralReversion.json"
 	]
 }

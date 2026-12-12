@@ -1,23 +1,23 @@
 {
-	"name": "Refuge Heroes : Bhemnesh",
-	"description": "This submod enable Bhemnesh, a Refuge's hero with a necromancy-like specialty that raises Flesh Golems.",
-	"author": "Yuya Noboru",
-	"contact": "yuya.noboru@gmail.com",
-	"version": "1.26",
-	"modType": "Heroes",
-	"compatibility": {
-		"min": "1.8.0"
+	"name" : "Refuge Heroes : Bhemnesh",
+	"description" : "This submod enable Bhemnesh, a Refuge's hero with a necromancy-like specialty that raises Flesh Golems.",
+	"author" : "Yuya Noboru",
+	"contact" : "yuya.noboru@gmail.com",
+	"version" : "1.26",
+	"modType" : "Heroes",
+	"compatibility" : {
+		"min" : "1.8.0"
 	},
-	"keepDisabled": false,
-	"heroes": [
+	"keepDisabled" : false,
+	"heroes" : [
 		"RFGH-Bhemnesh.json"
 	],
-	"czech": {
-		"name": "Útočiště – hrdina: Bhemnesh",
-		"description": "Tento submod zpřístupní Bhemneshe, hrdinu Útočiště se specializací podobnou nekromancii, která oživuje padlé nepřátele jako sešité golemy."
+	"czech" : {
+		"name" : "Útočiště – hrdina: Bhemnesh",
+		"description" : "Tento submod zpřístupní Bhemneshe, hrdinu Útočiště se specializací podobnou nekromancii, která oživuje padlé nepřátele jako sešité golemy."
 	},
-	"polish": {
-		"name": "Bohaterowie Enklawy: Bhemnesh",
-		"description": "Ten submod włącza Bhemnesha, bohatera Enklawy ze specjalizacją przypominającą Nekromancję, który potrafi wskrzeszać mięsne golemy."
+	"polish" : {
+		"name" : "Bohaterowie Enklawy: Bhemnesh",
+		"description" : "Ten submod włącza Bhemnesha, bohatera Enklawy ze specjalizacją przypominającą Nekromancję, który potrafi wskrzeszać mięsne golemy."
 	}
 }

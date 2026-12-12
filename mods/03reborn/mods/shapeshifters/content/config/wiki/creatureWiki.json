@@ -1,5 +1,5 @@
 {
-  "shapeshifterFeral": {
-    "description": "{Shapeshifter}\n\nSpecial or neutral creature; not part of standard town recruitment. Creature : Shapeshiters (Neutral).\n\n{gold|Special abilities}\nNon-living: not a valid target for effects restricted to living creatures.\nCharge: the historical configuration has no explicit positive damage multiplier.\nImmune to mind spells.\n1 additional retaliation(s) per round.\nIgnores 60% of enemy Defense.\n20% chance to cast Stone Gaze (unskilled) after a melee attack, if eligible.\nCan cast Resurrection at expert mastery.\nCreature spell power: 1 per creature.\n1 spell uses per battle (shared by casting abilities)."
-  }
+	"shapeshifterFeral" : {
+		"description" : "{Shapeshifter}\n\nSpecial or neutral creature; not part of standard town recruitment. Creature : Shapeshiters (Neutral).\n\n{gold|Special abilities}\nNon-living: not a valid target for effects restricted to living creatures.\nCharge: the historical configuration has no explicit positive damage multiplier.\nImmune to mind spells.\n1 additional retaliation(s) per round.\nIgnores 60% of enemy Defense.\n20% chance to cast Stone Gaze (unskilled) after a melee attack, if eligible.\nCan cast Resurrection at expert mastery.\nCreature spell power: 1 per creature.\n1 spell uses per battle (shared by casting abilities)."
+	}
 }
